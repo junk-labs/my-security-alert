@@ -1,0 +1,259 @@
+{
+  "CVE-2024-10441": {
+    "cve_id": "CVE-2024-10441",
+    "vendor": "Synology",
+    "product": "DiskStation Manager (DSM)",
+    "date_added": "2026-11-18",
+    "due_date": "2026-11-21",
+    "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
+    "badges": "👑 **Root/Admin**",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "epss": 2.15,
+    "epss_max": 2.15,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "Synology DiskStation Manager (DSM) (`7.2.2 〜 < 7.2.2-72806-1, 7.2.1 〜 < 7.2.1-69057-6, 7.2 〜 < 7.2-64570-4, 7.1 〜 < 7.1.1-42962-7`)",
+      "Synology BeeStation OS (BSM) (`1.1 〜 < 1.1-65374, 1.0 〜 < 1.1-65374`)"
+    ],
+    "cpes": [
+      "`cpe:2.3:o:synology:beestation_os:1.0:-:*:*:*:*:*:*`",
+      "`cpe:2.3:o:synology:beestation_os:1.0:65145:*:*:*:*:*:*`",
+      "`cpe:2.3:o:synology:beestation_os:1.0:65149:*:*:*:*:*:*`",
+      "`cpe:2.3:o:synology:beestation_os:1.0:65162:*:*:*:*:*:*`",
+      "`cpe:2.3:o:synology:beestation_os:1.0.1:65210:*:*:*:*:*:*`",
+      "`cpe:2.3:o:synology:beestation_os:1.0.2:65233:*:*:*:*:*:*`",
+      "`cpe:2.3:o:synology:beestation_os:1.0.2:65235:*:*:*:*:*:*`",
+      "`cpe:2.3:o:synology:beestation_os:1.1:-:*:*:*:*:*:*`",
+      "`cpe:2.3:o:synology:beestation_os:1.1:65373:*:*:*:*:*:*`",
+      "`cpe:2.3:o:synology:diskstation_manager:*:*:*:*:*:*:*:*` (>= 7.2, < 7.2-64570-4)",
+      "`cpe:2.3:o:synology:diskstation_manager:*:*:*:*:*:*:*:*` (>= 7.2.1-69057, < 7.2.1-69057-6)",
+      "`cpe:2.3:o:synology:diskstation_manager:*:*:*:*:*:*:*:*` (>= 7.2.2, < 7.2.2-72806-1)"
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-20T22:37:28+09:00",
+    "last_updated": "2026-11-20T22:37:28+09:00"
+  },
+  "CVE-2026-90817": {
+    "cve_id": "CVE-2026-90817",
+    "vendor": "Vanderbilt University",
+    "product": "Research Electronic Data Capture (REDCap)",
+    "date_added": "2026-11-18",
+    "due_date": "2026-11-21",
+    "desc": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended controller route from a public survey context and supply a crafted file-path or stream parameter during data import processing. Exploitation requires knowledge of a valid public survey hash.",
+    "badges": "🔓 **Unauthenticated**",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "epss": 25.19,
+    "epss_max": 25.19,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "Vanderbilt University REDCap (`13.3.0`)"
+    ],
+    "cpes": [
+      "`cpe:2.3:a:vanderbilt:redcap:*:*:*:*:*:*:*:*` (>= 13.3.0, < 16.0.49)",
+      "`cpe:2.3:a:vanderbilt:redcap:*:*:*:*:*:*:*:*` (>= 16.1.0, < 17.3.10)",
+      "`cpe:2.3:a:vanderbilt:redcap:*:*:*:*:*:*:*:*` (>= 17.4.0, < 17.4.4)"
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-20T22:37:28+09:00",
+    "last_updated": "2026-11-20T22:37:28+09:00"
+  },
+  "CVE-2026-90436": {
+    "cve_id": "CVE-2026-90436",
+    "vendor": "Apache",
+    "product": "Axis",
+    "date_added": "2026-11-18",
+    "due_date": "2026-11-21",
+    "desc": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
+    "badges": "🔓 **Unauthenticated**",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "epss": 1.77,
+    "epss_max": 1.77,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "Apache Software Foundation Apache Axis 1.x (EOL) (`0 〜 <= 1.4`)",
+      "Apache Software Foundation Apache Axis 1.x (EOL) (`aac718c6035435d96b39d6aebb9c078a13af7cc8 〜 < 41f3b4e8d04e310ca81f86b92630ab2c11d608bd`)"
+    ],
+    "cpes": [
+      "`cpe:2.3:a:apache:axis:*:*:*:*:*:*:*:*`"
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-20T22:37:28+09:00",
+    "last_updated": "2026-11-20T22:37:28+09:00"
+  },
+  "CVE-2026-116606": {
+    "cve_id": "CVE-2026-116606",
+    "vendor": "Barracuda Networks",
+    "product": "Barracuda Email Security Gateway (ESG)",
+    "date_added": "2026-11-10",
+    "due_date": "2026-11-13",
+    "desc": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.",
+    "badges": "🔓 **Unauthenticated**",
+    "cvss_score": 9.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "epss": 10.95,
+    "epss_max": 10.95,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "Barracuda Networks Barracuda Email Security Gateway (ESG) (`0 〜 < 9.4.0.030`)"
+    ],
+    "cpes": [
+      "`cpe:2.3:o:barracuda:email_security_gateway_300_firmware:*:*:*:*:*:*:*:*` (< 9.4.0.030)",
+      "`cpe:2.3:o:barracuda:email_security_gateway_400_firmware:*:*:*:*:*:*:*:*` (< 9.4.0.030)",
+      "`cpe:2.3:o:barracuda:email_security_gateway_600_firmware:*:*:*:*:*:*:*:*` (< 9.4.0.030)",
+      "`cpe:2.3:o:barracuda:email_security_gateway_800_firmware:*:*:*:*:*:*:*:*` (< 9.4.0.030)",
+      "`cpe:2.3:o:barracuda:email_security_gateway_900_firmware:*:*:*:*:*:*:*:*` (< 9.4.0.030)"
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-20T22:37:28+09:00",
+    "last_updated": "2026-11-20T22:37:28+09:00"
+  },
+  "CVE-2026-125350": {
+    "cve_id": "CVE-2026-125350",
+    "vendor": "Google",
+    "product": "Chromium",
+    "date_added": "2026-11-10",
+    "due_date": "2026-11-24",
+    "desc": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+    "badges": "💥 Full Compromise (AV:N/PR:N)",
+    "cvss_score": 8.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "epss": 0.96,
+    "epss_max": 0.96,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "Google Chrome (`157.0.8103.50 〜 < 157.0.8103.50`)"
+    ],
+    "cpes": [
+      "`cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*` (< 157.0.8103.50)"
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-20T22:37:28+09:00",
+    "last_updated": "2026-11-20T23:00:55+09:00"
+  },
+  "CVE-2026-102895": {
+    "cve_id": "CVE-2026-102895",
+    "vendor": "GPUStack",
+    "product": "GPUStack",
+    "date_added": "2026-11-09",
+    "due_date": "2026-11-12",
+    "desc": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.",
+    "badges": "🔓 **Unauthenticated** 👑 **Root/Admin**",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "epss": 5.73,
+    "epss_max": 5.73,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "gpustack gpustack (`< 2.2.0`)"
+    ],
+    "cpes": [
+      "`cpe:2.3:a:gpustack:gpustack:*:*:*:*:*:*:*:*` (< 2.2.0)"
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-20T22:37:28+09:00",
+    "last_updated": "2026-11-20T23:00:55+09:00"
+  },
+  "CVE-2026-123158": {
+    "cve_id": "CVE-2026-123158",
+    "vendor": "OpenBSD",
+    "product": "OpenSSH",
+    "date_added": "2026-11-09",
+    "due_date": "2026-11-12",
+    "desc": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
+    "badges": "💥 Full Compromise (AV:N/PR:N)",
+    "cvss_score": 8.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "epss": 18.9,
+    "epss_max": 18.9,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "OpenBSD OpenSSH (`0 〜 < 10.6p2`)"
+    ],
+    "cpes": [
+      "`cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*` (< 10.6)",
+      "`cpe:2.3:a:openbsd:openssh:10.6:-:*:*:*:*:*:*`",
+      "`cpe:2.3:a:openbsd:openssh:10.6:p1:*:*:*:*:*:*`"
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-20T22:37:28+09:00",
+    "last_updated": "2026-11-20T22:37:28+09:00"
+  },
+  "CVE-2026-116779": {
+    "cve_id": "CVE-2026-116779",
+    "vendor": "SignalWire",
+    "product": "FreeSwitch",
+    "date_added": "2026-11-09",
+    "due_date": "2026-11-12",
+    "desc": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
+    "badges": "💥 Full Compromise (AV:N/PR:N)",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "epss": 22.08,
+    "epss_max": 22.08,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "signalwire freeswitch (`< 1.11.3`)"
+    ],
+    "cpes": [
+      "`cpe:2.3:a:freeswitch:freeswitch:*:*:*:*:*:*:*:*` (< 1.11.3)"
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-20T22:37:28+09:00",
+    "last_updated": "2026-11-20T23:00:55+09:00"
+  },
+  "CVE-2026-123218": {
+    "cve_id": "CVE-2026-123218",
+    "vendor": "IBM",
+    "product": "Aspera Faspex",
+    "date_added": "2026-11-09",
+    "due_date": "2026-11-12",
+    "desc": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.",
+    "badges": "💥 Full Compromise (AV:N/PR:N)",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "epss": 0.53,
+    "epss_max": 0.53,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "IBM Aspera Faspex (`5.0.0 〜 <= 5.0.19`)"
+    ],
+    "cpes": [],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-20T22:37:28+09:00",
+    "last_updated": "2026-11-20T22:37:28+09:00"
+  },
+  "CVE-2026-119977": {
+    "cve_id": "CVE-2026-119977",
+    "vendor": "WordPress",
+    "product": "WordPress Core",
+    "date_added": "2026-11-03",
+    "due_date": "2026-11-06",
+    "desc": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.",
+    "badges": "🔓 **Unauthenticated**",
+    "cvss_score": 8.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "epss": 1.59,
+    "epss_max": 1.59,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "WordPress Foundation WordPress (`4.7.0 〜 <= 4.7.38, 4.8.0 〜 <= 4.8.33, 4.9.0 〜 <= 4.9.34, 5.0.0 〜 <= 5.0.30, 5.1.0 〜 <= 5.1.27, 5.2.0 〜 <= 5.2.29, 5.3.0 〜 <= 5.3.26, 5.4.0 〜 <= 5.4.24, 5.5.0 〜 <= 5.5.23, 5.6.0 〜 <= 5.6.22, 5.7.0 〜 <= 5.7.20, 5.8.0 〜 <= 5.8.18, 5.9.0 〜 <= 5.9.19, 6.0.0 〜 <= 6.0.17, 6.1.0 〜 <= 6.1.15, 6.2.0 〜 <= 6.2.14, 6.3.0 〜 <= 6.3.13, 6.4.0 〜 <= 6.4.13, 6.5.0 〜 <= 6.5.13, 6.6.0 〜 <= 6.6.10, 6.7.0 〜 <= 6.7.10, 6.8.0 〜 <= 6.8.11, 6.9.0 〜 <= 6.9.10, 7.0.0 〜 <= 7.0.7, 7.1.0 〜 <= 7.1.3`)"
+    ],
+    "cpes": [],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-20T22:37:28+09:00",
+    "last_updated": "2026-11-20T22:37:28+09:00"
+  }
+}
