@@ -33,6 +33,12 @@
 <body>
   <p><a href="{{ .Site.BaseURL }}">← トップへ戻る</a></p>
   <h1>{{ .Title }}</h1>
+{{ if .TableOfContents }}
+  <aside class="toc">
+    <h2>🔖目次</h2>
+    {{ .TableOfContents }}
+  </aside>
+{{ end }}
   {{ .Content }}
 
   <div>
