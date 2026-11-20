@@ -28,7 +28,7 @@ jobs:
           if [[ -n $(git status --porcelain content/posts/alert-*.md) ]]; then
             git config user.name "RPE Watchdog"
             git config user.email "actions@github.com"
-            git add content/posts/alert-*.md seen_cves.txt
+            git add content/posts/alert-*.md static/data/*.json
             git commit -m "🚨 Wake up! New RPE-grade KEV detected ($(date +'%Y-%m-%d'))"
             git push
           fi
