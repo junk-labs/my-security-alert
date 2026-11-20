@@ -58,7 +58,7 @@ def is_rpe_grade(vector):
 
 def get_epss(cve_id):
     try:
-        data = fetch_json(f"{EPSS_API}{cve_id}")
+        data = fetch_json(f"{EPSS_API}?cve={cve_id}")
         if data.get("data"):
             score = float(data["data"][0]["epss"]) * 100
             return f"{score:.2f}%"
