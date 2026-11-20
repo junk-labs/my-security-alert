@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Title }} | {{ .Site.Title }}</title>
+  <meta name="description" content="{{ .Summary | plainify | truncate 120 }}">
+
+  <!-- OGP / Twitter Card -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="{{ .Site.Title }}">
+  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:description" content="{{ .Summary | plainify | truncate 120 }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ .Site.Params.ogpImage | absURL }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ .Title }}">
+  <meta name="twitter:description" content="{{ .Summary | plainify | truncate 120 }}">
+  <meta name="twitter:image" content="{{ .Site.Params.ogpImage | absURL }}">
+
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0d1117; color: #c9d1d9; max-width: 800px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; }
+    h1 { color: #ff7b72; }
+    h2 { color: #79c0ff; border-bottom: 1px solid #30363d; padding-bottom: .3rem; margin-top: 2rem; }
+    h3 { color: #ffa657; background: #161b22; padding: .5rem .8rem; border-left: 4px solid #ff7b72; border-radius: 4px; }
+    code { background: #21262d; padding: 0.2em 0.4em; border-radius: 4px; font-size: 0.9em; }
+    a { color: #58a6ff; }
+    hr { border: 0; border-top: 1px solid #30363d; margin: 2rem 0; }
+    .share-btn { display: inline-block; margin-top: 2rem; background: #21262d; color: #f0f6fc; border: 1px solid #30363d; padding: .6rem 1.2rem; border-radius: 6px; text-decoration: none; font-weight: bold; }
+    .share-btn:hover { background: #30363d; }
+  </style>
+</head>
+<body>
+  <p><a href="{{ .Site.BaseURL }}">← トップへ戻る</a></p>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+
+  <div>
+    <a class="share-btn" target="_blank" rel="noopener"
+       href="https://twitter.com{{ printf "🚨 起きろ、本当にヤバいRPE級の実悪用脆弱性が出たぞ\n%s\n" .Title | urlquery }}&url={{ .Permalink | urlquery }}">
+      𝕏 このアラートをポストして警鐘を鳴らす
+    </a>
+  </div>
+</body>
+</html>
