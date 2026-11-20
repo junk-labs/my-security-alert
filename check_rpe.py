@@ -244,7 +244,7 @@ def render_markdown(ym, month_data):
             title_badges.append("🆕 日本語補完")
 
         header_suffix = f" {' '.join(title_badges)}" if title_badges else ""
-        lines.append(f"### 🚨 {cve_id} - {item['vendor']} {item['product']}{header_suffix}")
+        lines.append(f"## 🚨 {cve_id} - {item['vendor']} {item['product']}{header_suffix}")
         lines.append(f"- **判定タグ**: {item['badges']}")
         lines.append(f"- **CVSS**: `{item['cvss_score']}` (`{item['cvss_vector']}`)")
 

@@ -40,6 +40,8 @@ draft: false
 * **30日以内の悪用確率**: [FIRST EPSS API](https://api.first.org/epss/)
 * **日本語解説の自動補完**: [JVN iPedia (MyJVN API)](https://jvn.jp)
 
+---
+
 ## 🤖 Powered by Gemini
 本サイトの抽出ロジック、各種API連携スクリプト、およびフロントエンドの設計・実装は **Google Gemini** とのペアプログラミングによって構築されています。
 
