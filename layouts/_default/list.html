@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Site.Title }} | 実悪用・一撃全掌握アラート</title>
+  <meta name="description" content="{{ .Site.Params.description }}">
+
+  <!-- OGP / Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ .Site.Title }}">
+  <meta property="og:title" content="💀 {{ .Site.Title }}（実悪用・一撃全掌握アラート）">
+  <meta property="og:description" content="{{ .Site.Params.description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ .Site.Params.ogpImage | absURL }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="💀 {{ .Site.Title }}（実悪用・一撃全掌握アラート）">
+  <meta name="twitter:description" content="{{ .Site.Params.description }}">
+  <meta name="twitter:image" content="{{ .Site.Params.ogpImage | absURL }}">
+
+  <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ "index.xml" | absURL }}">
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0d1117; color: #c9d1d9; max-width: 800px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; }
+    h1 { color: #ff7b72; border-bottom: 1px solid #30363d; padding-bottom: .5rem; }
+    .desc { color: #8b949e; margin-bottom: 2rem; }
+    .post-list { list-style: none; padding: 0; }
+    .post-list li { background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 1rem; margin-bottom: 1rem; }
+    a { color: #58a6ff; text-decoration: none; font-weight: bold; }
+    a:hover { text-decoration: underline; }
+    .empty { background: #161b22; border: 1px dashed #30363d; padding: 2rem; text-align: center; border-radius: 6px; color: #7ee787; font-size: 1.1rem; }
+    footer { margin-top: 3rem; font-size: 0.85rem; color: #8b949e; border-top: 1px solid #30363d; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>💀 {{ .Site.Title }}</h1>
+  <p class="desc">{{ .Site.Params.description }}</p>
+
+  {{ if .Pages }}
+    <ul class="post-list">
+      {{ range .Pages.ByDate.Reverse }}
+        <li>
+          <a href="{{ .Permalink }}">{{ .Title }}</a>
+          <div style="font-size:0.85rem; color:#8b949e;">最終更新: {{ .Lastmod.Format "2006-01-02 15:04" }}</div>
+        </li>
+      {{ end }}
+    </ul>
+  {{ else }}
+    <div class="empty">😴 現在、起きるべきRPE級の実悪用脆弱性はありません。<br><span style="font-size:0.85rem; color:#8b949e;">（CVSS 9.8の単発RCE程度で騒がずおやすみなさい）</span></div>
+  {{ end }}
+
+  <footer>
+    <a href="{{ "index.xml" | absURL }}">📡 RSSフィード購読</a> | 監視ソース: CISA KEV + CVEProject + FIRST EPSS
+  </footer>
+</body>
+</html>
