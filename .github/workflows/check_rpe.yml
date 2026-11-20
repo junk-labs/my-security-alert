@@ -2,7 +2,8 @@ name: RPE Watchdog
 
 on:
   schedule:
-    - cron: '0 */6 * * *' # 6時間ごとに巡回
+    - cron: '7 */6 * * *' # 6時間ごとに巡回
+      timezone: 'Asia/Tokyo'
   workflow_dispatch:
 
 permissions:
