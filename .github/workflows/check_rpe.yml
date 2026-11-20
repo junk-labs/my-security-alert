@@ -1,0 +1,34 @@
+name: RPE Watchdog
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # 6時間ごとに巡回
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Check RPE vulnerabilities
+        run: python check_rpe.py
+
+      - name: Commit if new alert found
+        run: |
+          if [[ -n $(git status --porcelain content/posts/alert-*.md) ]]; then
+            git config user.name "RPE Watchdog"
+            git config user.email "actions@github.com"
+            git add content/posts/alert-*.md seen_cves.txt
+            git commit -m "🚨 Wake up! New RPE-grade KEV detected ($(date +'%Y-%m-%d'))"
+            git push
+          fi
