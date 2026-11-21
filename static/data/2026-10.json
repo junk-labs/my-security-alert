@@ -9,9 +9,9 @@
     "badges": "🔓 **Unauthenticated**",
     "cvss_score": 10,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "epss": 69.29,
-    "epss_max": 69.29,
-    "epss_up_diff": 0.0,
+    "epss": 74.31,
+    "epss_max": 74.31,
+    "epss_up_diff": 5.02,
     "affected": [
       "GitLab GitLab (`19.2 〜 < 19.2.8, 19.3 〜 < 19.3.5, 19.4 〜 < 19.4.2`)"
     ],
@@ -21,7 +21,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T22:37:28+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-111497": {
     "cve_id": "CVE-2026-111497",
@@ -33,9 +33,9 @@
     "badges": "🔓 **Unauthenticated**",
     "cvss_score": 9.2,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "epss": 82.37,
-    "epss_max": 82.37,
-    "epss_up_diff": 0.0,
+    "epss": 99.93,
+    "epss_max": 99.93,
+    "epss_up_diff": 17.56,
     "affected": [
       "Google Brotli (`1.0.3 〜 < 1.0.10, 1.1.0 〜 < 1.1.1, 1.2.0 〜 < 1.2.1`)",
       "Siemens blueplanet 100 NX3 M8",
@@ -212,7 +212,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T22:37:28+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-109618": {
     "cve_id": "CVE-2026-109618",
@@ -1323,8 +1323,8 @@
     "badges": "🔥 **RCE**",
     "cvss_score": 9.2,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "epss": 73.31,
-    "epss_max": 73.31,
+    "epss": 76.15,
+    "epss_max": 76.15,
     "epss_up_diff": 0.0,
     "affected": [
       "Collabora Collabora Online - Built-in CODE Server (`0 〜 < 26.4.303`)"
@@ -1335,6 +1335,6 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T22:37:28+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   }
 }

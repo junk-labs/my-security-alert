@@ -9,8 +9,8 @@
     "badges": "👑 **Root/Admin**",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 2.42,
-    "epss_max": 2.42,
+    "epss": 3.13,
+    "epss_max": 3.13,
     "epss_up_diff": 0.0,
     "affected": [
       "Synology DiskStation Manager (DSM) (`7.2.2 〜 < 7.2.2-72806-1, 7.2.1 〜 < 7.2.1-69057-6, 7.2 〜 < 7.2-64570-4, 7.1 〜 < 7.1.1-42962-7`)",
@@ -33,7 +33,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-21T07:54:49+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-90817": {
     "cve_id": "CVE-2026-90817",
@@ -45,9 +45,9 @@
     "badges": "🔓 **Unauthenticated**",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 25.66,
-    "epss_max": 25.66,
-    "epss_up_diff": 0.0,
+    "epss": 33.4,
+    "epss_max": 33.4,
+    "epss_up_diff": 7.74,
     "affected": [
       "Vanderbilt University REDCap (`13.3.0`)"
     ],
@@ -59,7 +59,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-21T07:54:49+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -71,8 +71,8 @@
     "badges": "🔓 **Unauthenticated**",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 1.83,
-    "epss_max": 1.83,
+    "epss": 3.81,
+    "epss_max": 3.81,
     "epss_up_diff": 0.0,
     "affected": [
       "Apache Software Foundation Apache Axis 1.x (EOL) (`0 〜 <= 1.4`)",
@@ -84,7 +84,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-21T07:54:49+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-116606": {
     "cve_id": "CVE-2026-116606",
@@ -96,9 +96,9 @@
     "badges": "🔓 **Unauthenticated**",
     "cvss_score": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "epss": 10.95,
-    "epss_max": 10.95,
-    "epss_up_diff": 0.0,
+    "epss": 74.52,
+    "epss_max": 74.52,
+    "epss_up_diff": 63.57,
     "affected": [
       "Barracuda Networks Barracuda Email Security Gateway (ESG) (`0 〜 < 9.4.0.030`)"
     ],
@@ -112,7 +112,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T22:37:28+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-125350": {
     "cve_id": "CVE-2026-125350",
@@ -124,8 +124,8 @@
     "badges": "💥 Full Compromise (AV:N/PR:N)",
     "cvss_score": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "epss": 0.96,
-    "epss_max": 0.96,
+    "epss": 1.89,
+    "epss_max": 1.89,
     "epss_up_diff": 0.0,
     "affected": [
       "Google Chrome (`157.0.8103.50 〜 < 157.0.8103.50`)"
@@ -136,7 +136,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T23:00:55+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-102895": {
     "cve_id": "CVE-2026-102895",
@@ -148,9 +148,9 @@
     "badges": "🔓 **Unauthenticated** 👑 **Root/Admin**",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 5.73,
-    "epss_max": 5.73,
-    "epss_up_diff": 0.0,
+    "epss": 18.79,
+    "epss_max": 18.79,
+    "epss_up_diff": 13.06,
     "affected": [
       "gpustack gpustack (`< 2.2.0`)"
     ],
@@ -160,7 +160,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T23:00:55+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
@@ -172,9 +172,9 @@
     "badges": "💥 Full Compromise (AV:N/PR:N)",
     "cvss_score": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 18.9,
-    "epss_max": 18.9,
-    "epss_up_diff": 0.0,
+    "epss": 87.68,
+    "epss_max": 87.68,
+    "epss_up_diff": 68.78,
     "affected": [
       "OpenBSD OpenSSH (`0 〜 < 10.6p2`)"
     ],
@@ -186,7 +186,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T22:37:28+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -198,9 +198,9 @@
     "badges": "💥 Full Compromise (AV:N/PR:N)",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 22.08,
-    "epss_max": 22.08,
-    "epss_up_diff": 0.0,
+    "epss": 44.11,
+    "epss_max": 44.11,
+    "epss_up_diff": 22.03,
     "affected": [
       "signalwire freeswitch (`< 1.11.3`)"
     ],
@@ -210,7 +210,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T23:00:55+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-123218": {
     "cve_id": "CVE-2026-123218",
@@ -222,8 +222,8 @@
     "badges": "💥 Full Compromise (AV:N/PR:N)",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 0.53,
-    "epss_max": 0.53,
+    "epss": 1.01,
+    "epss_max": 1.01,
     "epss_up_diff": 0.0,
     "affected": [
       "IBM Aspera Faspex (`5.0.0 〜 <= 5.0.19`)"
@@ -234,7 +234,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T23:30:09+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-119977": {
     "cve_id": "CVE-2026-119977",
@@ -246,9 +246,9 @@
     "badges": "🔓 **Unauthenticated**",
     "cvss_score": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 1.59,
-    "epss_max": 1.59,
-    "epss_up_diff": 0.0,
+    "epss": 8.05,
+    "epss_max": 8.05,
+    "epss_up_diff": 6.46,
     "affected": [
       "WordPress Foundation WordPress (`4.7.0 〜 <= 4.7.38, 4.8.0 〜 <= 4.8.33, 4.9.0 〜 <= 4.9.34, 5.0.0 〜 <= 5.0.30, 5.1.0 〜 <= 5.1.27, 5.2.0 〜 <= 5.2.29, 5.3.0 〜 <= 5.3.26, 5.4.0 〜 <= 5.4.24, 5.5.0 〜 <= 5.5.23, 5.6.0 〜 <= 5.6.22, 5.7.0 〜 <= 5.7.20, 5.8.0 〜 <= 5.8.18, 5.9.0 〜 <= 5.9.19, 6.0.0 〜 <= 6.0.17, 6.1.0 〜 <= 6.1.15, 6.2.0 〜 <= 6.2.14, 6.3.0 〜 <= 6.3.13, 6.4.0 〜 <= 6.4.13, 6.5.0 〜 <= 6.5.13, 6.6.0 〜 <= 6.6.10, 6.7.0 〜 <= 6.7.10, 6.8.0 〜 <= 6.8.11, 6.9.0 〜 <= 6.9.10, 7.0.0 〜 <= 7.0.7, 7.1.0 〜 <= 7.1.3`)"
     ],
@@ -282,7 +282,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T23:30:09+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -294,8 +294,8 @@
     "badges": "🔓 **Unauthenticated**",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 1.19,
-    "epss_max": 1.19,
+    "epss": 5.46,
+    "epss_max": 5.46,
     "epss_up_diff": 0.0,
     "affected": [
       "Apache Software Foundation Apache Roller (`4.0.0 〜 < 6.1.5`)"
@@ -306,7 +306,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-21T07:54:49+09:00",
-    "last_updated": "2026-11-21T07:54:49+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-123890": {
     "cve_id": "CVE-2026-123890",
@@ -318,8 +318,8 @@
     "badges": "🔓 **Unauthenticated** 👑 **Root/Admin**",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 0.84,
-    "epss_max": 0.84,
+    "epss": 2.99,
+    "epss_max": 2.99,
     "epss_up_diff": 0.0,
     "affected": [
       "VMware VMware vCenter (`9.1.x 〜 < 9.1.1.0200, 9.0.x 〜 < 9.0.2.0200, 8.0 〜 < 8.0 U3m, 5.x 〜 < 5.2.5`)",
@@ -365,7 +365,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-21T07:54:49+09:00",
-    "last_updated": "2026-11-21T07:54:49+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -377,8 +377,8 @@
     "badges": "🔓 **Unauthenticated** 👑 **Root/Admin**",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 0.42,
-    "epss_max": 0.42,
+    "epss": 2.19,
+    "epss_max": 2.19,
     "epss_up_diff": 0.0,
     "affected": [
       "Cisco Cisco TelePresence Video Communication Server (VCS) Expressway (`X8.11.2, X8.6, X8.11.3, X8.2.2, X8.8.3, X8.11.0, X12.5.2, X8.1.1, X8.9, X12.5.1, X12.5.6, X8.7.3, X12.6.0, X8.11.1, X8.5, X8.9.1, X8.10.2, X8.8.2, X8.5.3, X8.1, X8.9.2, X8.11.4, X12.5.4, X8.8.1, X8.2.1, X8.5.1, X8.6.1, X8.1.2, X8.8, X8.10.0, X12.5.3, X8.10.1, X12.5.7, X8.10.3, X8.7.1, X8.2, X12.5.8, X8.7, X8.5.2, X12.5.9, X12.5.0, X8.10.4, X8.7.2, X12.5.5, X12.6.1, X12.6.2, X12.6.3, X12.6.4, X12.7.0, X12.7.1, X14.0.0, X14.0.1, X14.0.2, X14.0.3, X14.0.4, X14.0.5, X14.0.6, X14.0.7, X14.0.8, X14.2.0, X14.0.9, X14.2.1, X14.2.2, X14.0.11, X14.2.5, X14.0.10, X14.2.6, X14.2.7, X14.3.0, X14.3.1, X14.3.2, X14.3.3, X15.0.0, X14.3.4, X14.3.5, X15.0.1, X15.0.2, X15.0.3, X14.3.6, X15.2.0, X15.2.1, X15.2.2, X15.2.3, X14.3.7, X15.2.4., X15.2.4, X15.3.0, X15.3.1, X15.3.2, X15.4.0, X15.5.0, X15.5.1, X15.5.2, X15.5.3`)"
@@ -389,6 +389,6 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-21T07:54:49+09:00",
-    "last_updated": "2026-11-21T07:54:49+09:00"
+    "last_updated": "2026-11-22T05:52:39+09:00"
   }
 }
