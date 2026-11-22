@@ -80,7 +80,7 @@ def get_nvd_cpes(cve_id):
 def get_cve_details(cve_id):
     parts = cve_id.split("-")
     if len(parts) != 3:
-        return [], [], []
+        return [], [], [], None
     year, num = parts[1], parts[2]
     folder = f"{num[:-3]}xxx" if len(num) > 3 else "0xxx"
     url = f"{CVE_JSON_BASE}/{year}/{folder}/{cve_id}.json"
@@ -88,11 +88,12 @@ def get_cve_details(cve_id):
     try:
         data = fetch_json(url)
     except Exception:
-        return [], [], []
+        return [], [], [], None
 
     vectors = []
     affected_list = []
     cpes_found = []
+    ssvc_info = None
 
     containers = data.get("containers", {})
     sources = [containers.get("cna", {})] + containers.get("adp", [])
@@ -102,6 +103,16 @@ def get_cve_details(cve_id):
             for key in ("cvssV3_1", "cvssV3_0", "cvssV4_0"):
                 if key in metric and "vectorString" in metric[key]:
                     vectors.append((metric[key]["vectorString"], metric[key].get("baseScore", "N/A")))
+
+            other = metric.get("other", {})
+            if other.get("type") == "ssvc":
+                options = other.get("content", {}).get("options", [])
+                parsed_ssvc = {}
+                for opt in options:
+                    for k, v in opt.items():
+                        parsed_ssvc[k] = v
+                if parsed_ssvc:
+                    ssvc_info = parsed_ssvc
 
         for item in src.get("affected", []):
             vendor = item.get("vendor", "")
@@ -135,7 +146,7 @@ def get_cve_details(cve_id):
     if not cpes_found:
         cpes_found = get_nvd_cpes(cve_id)
 
-    return vectors, affected_list, cpes_found
+    return vectors, affected_list, cpes_found, ssvc_info
 
 
 def is_rpe_grade(vector):
@@ -238,6 +249,8 @@ def render_markdown(ym, month_data):
     for item in items:
         cve_id = item["cve_id"]
         title_badges = []
+        if item.get("ransomware") == "Known":
+            title_badges.append("🦠 ランサムウェア悪用")
         if item.get("epss_up_diff", 0) >= 5.0:
             title_badges.append(f"🔺 UP! (+{item['epss_up_diff']:.1f}%)")
         if item.get("jvn_just_added"):
@@ -247,6 +260,21 @@ def render_markdown(ym, month_data):
         lines.append(f"## 🚨 {cve_id} - {item['vendor']} {item['product']}{header_suffix}")
         lines.append(f"- **判定タグ**: {item['badges']}")
         lines.append(f"- **CVSS**: `{item['cvss_score']}` (`{item['cvss_vector']}`)")
+
+        # CISA SSVC表示
+        ssvc = item.get("ssvc")
+        if ssvc:
+            exp = ssvc.get("Exploitation", "N/A")
+            auto = ssvc.get("Automatable", "N/A")
+            imp = ssvc.get("Technical Impact", "N/A")
+            lines.append(f"- **CISA SSVC**: Exploitation: `{exp}` / Automatable: `{auto}` / Technical Impact: `{imp}`")
+        else:
+            lines.append("- **CISA SSVC**: *(未評価)*")
+
+        # ランサムウェア悪用フラグ表示
+        rw = item.get("ransomware", "Unknown")
+        rw_text = "🚨 **Known（悪用確認済み）**" if rw == "Known" else "Unknown（未確認）"
+        lines.append(f"- **ランサムウェア悪用**: {rw_text}")
 
         # EPSS表示（変動＆MAX記録）
         epss_cur = item.get("epss")
@@ -342,7 +370,7 @@ def main():
 
         # 新規CVEの場合：まずRPE級かどうか判定
         if existing is None:
-            vectors, affected_list, cpes_found = get_cve_details(cve_id)
+            vectors, affected_list, cpes_found, ssvc_info = get_cve_details(cve_id)
             matched_vectors = [(v, s) for v, s in vectors if is_rpe_grade(v)]
             if not matched_vectors:
                 continue  # RPE級でなければスキップ
@@ -354,6 +382,7 @@ def main():
             desc = vuln.get("shortDescription", "")
             name = vuln.get("vulnerabilityName", "")
             badges = extract_badges(f"{name} {desc}")
+            ransomware_use = vuln.get("knownRansomwareCampaignUse", "Unknown")
 
             month_data[cve_id] = {
                 "cve_id": cve_id,
@@ -365,6 +394,8 @@ def main():
                 "badges": badges if badges else "💥 Full Compromise (AV:N/PR:N)",
                 "cvss_score": score,
                 "cvss_vector": vec_str,
+                "ransomware": ransomware_use,
+                "ssvc": ssvc_info,
                 "epss": epss_cur,
                 "epss_max": epss_cur,
                 "epss_up_diff": 0.0,
@@ -379,7 +410,7 @@ def main():
             notify_months.add(ym)
             print(f"[NEW] {cve_id} added to {ym}")
 
-        # 既存CVEの場合：EPSS変動・CPE補完・JVN日本語補完を追跡
+        # 既存CVEの場合：EPSS変動・ランサムウェアフラグ・CPE/SSVC補完・JVN日本語補完を追跡
         else:
             updated = False
             important_update = False
@@ -402,9 +433,18 @@ def main():
                     existing["epss_max"] = max(old_max, epss_cur)
                     updated = True
 
-            # 2. CPEや影響製品が未取得なら再取得
-            if not existing.get("cpes") or not existing.get("affected"):
-                _, affected_list, cpes_found = get_cve_details(cve_id)
+            # 1.5 KEV ランサムウェア悪用フラグの更新確認
+            cur_ransomware = vuln.get("knownRansomwareCampaignUse", "Unknown")
+            if existing.get("ransomware") != cur_ransomware:
+                existing["ransomware"] = cur_ransomware
+                updated = True
+                if cur_ransomware == "Known":
+                    important_update = True
+                    print(f"[RANSOMWARE KNOWN] {cve_id}")
+
+            # 2. CPE・影響製品・SSVCが未取得なら再取得
+            if not existing.get("cpes") or not existing.get("affected") or not existing.get("ssvc"):
+                _, affected_list, cpes_found, ssvc_info = get_cve_details(cve_id)
                 if cpes_found and not existing.get("cpes"):
                     existing["cpes"] = cpes_found
                     updated = True
@@ -413,6 +453,10 @@ def main():
                 if affected_list and not existing.get("affected"):
                     existing["affected"] = affected_list
                     updated = True
+                if ssvc_info and not existing.get("ssvc"):
+                    existing["ssvc"] = ssvc_info
+                    updated = True
+                    print(f"[SSVC ADDED] {cve_id}")
 
             # 3. JVN日本語情報が未取得なら再取得
             if not existing.get("jvn"):
