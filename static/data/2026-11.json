@@ -45,9 +45,9 @@
     "badges": "🔓 **Unauthenticated**",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 33.4,
-    "epss_max": 33.4,
-    "epss_up_diff": 7.74,
+    "epss": 34.34,
+    "epss_max": 34.34,
+    "epss_up_diff": 0.0,
     "affected": [
       "Vanderbilt University REDCap (`13.3.0`)"
     ],
@@ -59,7 +59,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T06:00:52+09:00"
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -98,7 +98,7 @@
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
     "epss": 74.52,
     "epss_max": 74.52,
-    "epss_up_diff": 63.57,
+    "epss_up_diff": 0.0,
     "affected": [
       "Barracuda Networks Barracuda Email Security Gateway (ESG) (`0 〜 < 9.4.0.030`)"
     ],
@@ -124,8 +124,8 @@
     "badges": "💥 Full Compromise (AV:N/PR:N)",
     "cvss_score": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "epss": 1.89,
-    "epss_max": 1.89,
+    "epss": 6.8,
+    "epss_max": 6.8,
     "epss_up_diff": 0.0,
     "affected": [
       "Google Chrome (`157.0.8103.50 〜 < 157.0.8103.50`)"
@@ -136,7 +136,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T06:00:52+09:00"
   },
   "CVE-2026-102895": {
     "cve_id": "CVE-2026-102895",
@@ -150,7 +150,7 @@
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "epss": 18.79,
     "epss_max": 18.79,
-    "epss_up_diff": 13.06,
+    "epss_up_diff": 0.0,
     "affected": [
       "gpustack gpustack (`< 2.2.0`)"
     ],
@@ -172,9 +172,9 @@
     "badges": "💥 Full Compromise (AV:N/PR:N)",
     "cvss_score": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 87.68,
-    "epss_max": 87.68,
-    "epss_up_diff": 68.78,
+    "epss": 95.54,
+    "epss_max": 95.54,
+    "epss_up_diff": 7.86,
     "affected": [
       "OpenBSD OpenSSH (`0 〜 < 10.6p2`)"
     ],
@@ -186,7 +186,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T06:00:52+09:00"
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -200,7 +200,7 @@
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "epss": 44.11,
     "epss_max": 44.11,
-    "epss_up_diff": 22.03,
+    "epss_up_diff": 0.0,
     "affected": [
       "signalwire freeswitch (`< 1.11.3`)"
     ],
@@ -248,7 +248,7 @@
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "epss": 8.05,
     "epss_max": 8.05,
-    "epss_up_diff": 6.46,
+    "epss_up_diff": 0.0,
     "affected": [
       "WordPress Foundation WordPress (`4.7.0 〜 <= 4.7.38, 4.8.0 〜 <= 4.8.33, 4.9.0 〜 <= 4.9.34, 5.0.0 〜 <= 5.0.30, 5.1.0 〜 <= 5.1.27, 5.2.0 〜 <= 5.2.29, 5.3.0 〜 <= 5.3.26, 5.4.0 〜 <= 5.4.24, 5.5.0 〜 <= 5.5.23, 5.6.0 〜 <= 5.6.22, 5.7.0 〜 <= 5.7.20, 5.8.0 〜 <= 5.8.18, 5.9.0 〜 <= 5.9.19, 6.0.0 〜 <= 6.0.17, 6.1.0 〜 <= 6.1.15, 6.2.0 〜 <= 6.2.14, 6.3.0 〜 <= 6.3.13, 6.4.0 〜 <= 6.4.13, 6.5.0 〜 <= 6.5.13, 6.6.0 〜 <= 6.6.10, 6.7.0 〜 <= 6.7.10, 6.8.0 〜 <= 6.8.11, 6.9.0 〜 <= 6.9.10, 7.0.0 〜 <= 7.0.7, 7.1.0 〜 <= 7.1.3`)"
     ],
@@ -318,8 +318,8 @@
     "badges": "🔓 **Unauthenticated** 👑 **Root/Admin**",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "epss": 2.99,
-    "epss_max": 2.99,
+    "epss": 3.53,
+    "epss_max": 3.53,
     "epss_up_diff": 0.0,
     "affected": [
       "VMware VMware vCenter (`9.1.x 〜 < 9.1.1.0200, 9.0.x 〜 < 9.0.2.0200, 8.0 〜 < 8.0 U3m, 5.x 〜 < 5.2.5`)",
@@ -365,7 +365,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-21T07:54:49+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T06:00:52+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
