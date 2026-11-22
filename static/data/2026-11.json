@@ -33,7 +33,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-90817": {
     "cve_id": "CVE-2026-90817",
@@ -59,7 +65,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T06:00:52+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -84,7 +96,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-116606": {
     "cve_id": "CVE-2026-116606",
@@ -112,7 +130,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-125350": {
     "cve_id": "CVE-2026-125350",
@@ -136,7 +160,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T06:00:52+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "no",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-102895": {
     "cve_id": "CVE-2026-102895",
@@ -160,7 +190,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
@@ -174,7 +210,7 @@
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "epss": 95.54,
     "epss_max": 95.54,
-    "epss_up_diff": 7.86,
+    "epss_up_diff": 0.0,
     "affected": [
       "OpenBSD OpenSSH (`0 〜 < 10.6p2`)"
     ],
@@ -186,7 +222,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T06:00:52+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "no",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -210,7 +252,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-123218": {
     "cve_id": "CVE-2026-123218",
@@ -234,7 +282,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-119977": {
     "cve_id": "CVE-2026-119977",
@@ -282,7 +336,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "no",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -306,7 +366,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-21T07:54:49+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-123890": {
     "cve_id": "CVE-2026-123890",
@@ -365,7 +431,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-21T07:54:49+09:00",
-    "last_updated": "2026-11-23T06:00:52+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -389,6 +461,12 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-21T07:54:49+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   }
 }

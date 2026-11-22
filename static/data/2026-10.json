@@ -11,7 +11,7 @@
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "epss": 74.31,
     "epss_max": 74.31,
-    "epss_up_diff": 5.02,
+    "epss_up_diff": 0.0,
     "affected": [
       "GitLab GitLab (`19.2 〜 < 19.2.8, 19.3 〜 < 19.3.5, 19.4 〜 < 19.4.2`)"
     ],
@@ -21,7 +21,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-111497": {
     "cve_id": "CVE-2026-111497",
@@ -35,7 +41,7 @@
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
     "epss": 99.93,
     "epss_max": 99.93,
-    "epss_up_diff": 17.56,
+    "epss_up_diff": 0.0,
     "affected": [
       "Google Brotli (`1.0.3 〜 < 1.0.10, 1.1.0 〜 < 1.1.1, 1.2.0 〜 < 1.2.1`)",
       "Siemens blueplanet 100 NX3 M8",
@@ -212,7 +218,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "no",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-109618": {
     "cve_id": "CVE-2026-109618",
@@ -761,7 +773,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T23:30:09+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "no",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-109619": {
     "cve_id": "CVE-2026-109619",
@@ -1311,7 +1329,13 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-20T23:30:09+09:00"
+    "last_updated": "2026-11-23T08:59:19+09:00",
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "no",
+      "Technical Impact": "total"
+    }
   },
   "CVE-2026-110447": {
     "cve_id": "CVE-2026-110447",
