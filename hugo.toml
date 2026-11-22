@@ -8,3 +8,8 @@ title = "RPEになったら起こして by ソラリスノアソビバ"
 
 [outputs]
   home = ["HTML", "RSS"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
