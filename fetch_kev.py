@@ -1,0 +1,412 @@
+import json
+import os
+import re
+import time
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+
+import requests
+import requests_cache
+
+JST = timezone(timedelta(hours=9))
+NOW = datetime.now(JST)
+
+DATA_DIR = "static/data"
+DIRTY_LIST_PATH = os.path.join(DATA_DIR, "_dirty_months.json")
+CACHE_DIR = ".cache"
+CACHE_PATH = os.path.join(CACHE_DIR, "http_cache")
+LOOKBACK_DAYS = 30  # 過去何日分のKEVを追跡・情報更新するか
+
+KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+EPSS_API = "https://api.first.org/data/v1/epss"
+CVE_JSON_BASE = "https://raw.githubusercontent.com/CVEProject/cvelistV5/refs/heads/main/cves"
+NVD_API = "https://services.nvd.nist.gov/rest/json/cves/2.0"
+JVN_API = "https://jvndb.jvn.jp/myjvn"
+
+KEYWORDS = [
+    (r"\b(rce|remote code execution)\b", "🔥 **RCE**"),
+    (r"\b(unauthenticated|without authentication|pre-auth)\b", "🔓 **Unauthenticated**"),
+    (r"\b(root|system|administrator|admin)\b", "👑 **Root/Admin**"),
+    (r"\b(zero-click|0-click)\b", "⚡ **Zero-Click**"),
+]
+
+
+def create_cached_session():
+    """URLパターンごとに有効期限を分けたHTTPキャッシュセッションを作成"""
+    os.makedirs(CACHE_DIR, exist_ok=True)
+    session = requests_cache.CachedSession(
+        cache_name=CACHE_PATH,
+        backend="sqlite",
+        cache_control=False,
+        urls_expire_after={
+            # CISA KEV全体フィードは実行ごとに最新を取りつつETag等で条件付きリクエスト
+            "www.cisa.gov/*": 60 * 30,                     # 30分
+            # EPSSは1日1回更新されるため6時間キャッシュ
+            "api.first.org/*": 60 * 60 * 6,                # 6時間
+            # CVE/NVD/JVNはCPEや日本語情報の補完があるため12時間キャッシュ
+            "raw.githubusercontent.com/*": 60 * 60 * 12,   # 12時間
+            "services.nvd.nist.gov/*": 60 * 60 * 12,       # 12時間
+            "jvndb.jvn.jp/*": 60 * 60 * 12,                # 12時間
+            "*": 60 * 60 * 6,                              # デフォルト6時間
+        },
+        allowable_codes=(200,),
+        stale_if_error=True,  # APIダウン・レート制限時は期限切れキャッシュをフォールバック利用
+    )
+    session.headers.update({"User-Agent": "Mozilla/5.0"})
+    return session
+
+
+SESSION = create_cached_session()
+
+
+def fetch_bytes(url, timeout=20):
+    res = SESSION.get(url, timeout=timeout)
+    res.raise_for_status()
+    return res.content, getattr(res, "from_cache", False)
+
+
+def fetch_json(url, timeout=20):
+    raw, from_cache = fetch_bytes(url, timeout=timeout)
+    return json.loads(raw.decode("utf-8")), from_cache
+
+
+def get_nvd_cpes(cve_id):
+    """cvelistV5にCPEが無い場合のNVD API 2.0フォールバック"""
+    try:
+        data, from_cache = fetch_json(f"{NVD_API}?cveId={cve_id}", timeout=20)
+        # キャッシュヒット時はNVD APIのレート制限スリープをスキップ
+        if not from_cache:
+            time.sleep(1.5)
+
+        vulns = data.get("vulnerabilities", [])
+        if not vulns:
+            return []
+
+        cpe_results = []
+        configs = vulns[0].get("cve", {}).get("configurations", [])
+        for conf in configs:
+            for node in conf.get("nodes", []):
+                for match in node.get("cpeMatch", []):
+                    if not match.get("vulnerable", False):
+                        continue
+                    crit = match.get("criteria", "")
+                    if not crit:
+                        continue
+
+                    bounds = []
+                    if "versionStartIncluding" in match:
+                        bounds.append(f">= {match['versionStartIncluding']}")
+                    if "versionStartExcluding" in match:
+                        bounds.append(f"> {match['versionStartExcluding']}")
+                    if "versionEndExcluding" in match:
+                        bounds.append(f"< {match['versionEndExcluding']}")
+                    if "versionEndIncluding" in match:
+                        bounds.append(f"<= {match['versionEndIncluding']}")
+
+                    entry = f"`{crit}`"
+                    if bounds:
+                        entry += f" ({', '.join(bounds)})"
+                    if entry not in cpe_results:
+                        cpe_results.append(entry)
+        return cpe_results
+    except Exception:
+        return []
+
+
+def get_cve_details(cve_id):
+    parts = cve_id.split("-")
+    if len(parts) != 3:
+        return [], [], [], None
+    year, num = parts[1], parts[2]
+    folder = f"{num[:-3]}xxx" if len(num) > 3 else "0xxx"
+    url = f"{CVE_JSON_BASE}/{year}/{folder}/{cve_id}.json"
+
+    try:
+        data, _ = fetch_json(url)
+    except Exception:
+        return [], [], [], None
+
+    vectors = []
+    affected_list = []
+    cpes_found = []
+    ssvc_info = None
+
+    containers = data.get("containers", {})
+    sources = [containers.get("cna", {})] + containers.get("adp", [])
+
+    for src in sources:
+        for metric in src.get("metrics", []):
+            for key in ("cvssV3_1", "cvssV3_0", "cvssV4_0"):
+                if key in metric and "vectorString" in metric[key]:
+                    vectors.append((metric[key]["vectorString"], metric[key].get("baseScore", "N/A")))
+
+            other = metric.get("other", {})
+            if other.get("type") == "ssvc":
+                options = other.get("content", {}).get("options", [])
+                parsed_ssvc = {}
+                for opt in options:
+                    for k, v in opt.items():
+                        parsed_ssvc[k] = v
+                if parsed_ssvc:
+                    ssvc_info = parsed_ssvc
+
+        for item in src.get("affected", []):
+            vendor = item.get("vendor", "")
+            product = item.get("product", "")
+            for c in item.get("cpes", []):
+                c_fmt = f"`{c}`"
+                if c_fmt not in cpes_found:
+                    cpes_found.append(c_fmt)
+
+            ver_ranges = []
+            for v in item.get("versions", []):
+                if v.get("status") != "affected":
+                    continue
+                ver = v.get("version", "")
+                less_than = v.get("lessThan")
+                less_than_eq = v.get("lessThanOrEqual")
+
+                if less_than:
+                    ver_ranges.append(f"{ver} 〜 < {less_than}")
+                elif less_than_eq:
+                    ver_ranges.append(f"{ver} 〜 <= {less_than_eq}")
+                elif ver and ver != "0":
+                    ver_ranges.append(ver)
+
+            label = f"{vendor} {product}".strip()
+            if ver_ranges:
+                label += f" (`{', '.join(ver_ranges)}`)"
+            if label and label not in affected_list:
+                affected_list.append(label)
+
+    if not cpes_found:
+        cpes_found = get_nvd_cpes(cve_id)
+
+    return vectors, affected_list, cpes_found, ssvc_info
+
+
+def is_rpe_grade(vector):
+    has_av_n = "AV:N" in vector
+    has_pr_n = "PR:N" in vector
+    has_full_impact = ("C:H/I:H/A:H" in vector) or ("VC:H/VI:H/VA:H" in vector)
+    return has_av_n and has_pr_n and has_full_impact
+
+
+def get_epss_score(cve_id):
+    try:
+        data, _ = fetch_json(f"{EPSS_API}?cve={cve_id}")
+        if data.get("data"):
+            return round(float(data["data"][0]["epss"]) * 100, 2)
+    except Exception:
+        pass
+    return None
+
+
+def get_jvn_info(cve_id):
+    url = f"{JVN_API}?method=getVulnOverviewList&feed=hnd&cveId={cve_id}"
+    try:
+        xml_data, _ = fetch_bytes(url, timeout=15)
+        root = ET.fromstring(xml_data)
+        ns = {
+            "rss": "http://purl.org/rss/1.0/",
+            "sec": "http://jvn.jp/rss/mod_sec/3.0/"
+        }
+        item = root.find("rss:item", ns)
+        if item is None:
+            return None
+
+        title_el = item.find("rss:title", ns)
+        link_el = item.find("rss:link", ns)
+        desc_el = item.find("rss:description", ns)
+        id_el = item.find("sec:identifier", ns)
+
+        title = title_el.text.strip() if title_el is not None and title_el.text else ""
+        if not title:
+            return None
+
+        return {
+            "id": id_el.text.strip() if id_el is not None and id_el.text else "JVNDB",
+            "title": title,
+            "link": link_el.text.strip() if link_el is not None and link_el.text else "",
+            "desc": desc_el.text.strip() if desc_el is not None and desc_el.text else "",
+        }
+    except Exception:
+        return None
+
+
+def extract_badges(text):
+    badges = []
+    for pattern, label in KEYWORDS:
+        if re.search(pattern, text, re.IGNORECASE):
+            badges.append(label)
+    return " ".join(badges)
+
+
+def load_month_data(ym):
+    path = os.path.join(DATA_DIR, f"{ym}.json")
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def save_month_data(ym, data):
+    os.makedirs(DATA_DIR, exist_ok=True)
+    path = os.path.join(DATA_DIR, f"{ym}.json")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+
+def main():
+    # 期限切れの古いキャッシュを自動掃除
+    SESSION.cache.delete(expired=True)
+
+    kev_data, kev_cached = fetch_json(KEV_URL)
+    print(f"[KEV FEED] loaded (from_cache={kev_cached})")
+    vulnerabilities = kev_data.get("vulnerabilities", [])
+
+    target_vulns = []
+    for vuln in vulnerabilities:
+        date_added = vuln.get("dateAdded", "")
+        try:
+            added_dt = datetime.strptime(date_added, "%Y-%m-%d").replace(tzinfo=JST)
+            if (NOW - added_dt).days <= LOOKBACK_DAYS:
+                target_vulns.append(vuln)
+        except ValueError:
+            continue
+
+    months_cache = {}
+    dirty_months = set()
+    notify_months = set()
+
+    for vuln in target_vulns:
+        cve_id = vuln.get("cveID")
+        date_added = vuln.get("dateAdded", "")
+        if not cve_id or len(date_added) < 7:
+            continue
+
+        ym = date_added[:7]
+        if ym not in months_cache:
+            months_cache[ym] = load_month_data(ym)
+        month_data = months_cache[ym]
+
+        existing = month_data.get(cve_id)
+
+        # 新規CVEの場合
+        if existing is None:
+            vectors, affected_list, cpes_found, ssvc_info = get_cve_details(cve_id)
+            matched_vectors = [(v, s) for v, s in vectors if is_rpe_grade(v)]
+            if not matched_vectors:
+                continue
+
+            vec_str, score = matched_vectors[0]
+            epss_cur = get_epss_score(cve_id)
+            jvn_info = get_jvn_info(cve_id)
+
+            desc = vuln.get("shortDescription", "")
+            name = vuln.get("vulnerabilityName", "")
+            badges = extract_badges(f"{name} {desc}")
+            ransomware_use = vuln.get("knownRansomwareCampaignUse", "Unknown")
+
+            month_data[cve_id] = {
+                "cve_id": cve_id,
+                "vendor": vuln.get("vendorProject", ""),
+                "product": vuln.get("product", ""),
+                "date_added": date_added,
+                "due_date": vuln.get("dueDate", ""),
+                "desc": desc,
+                "badges": badges if badges else "💥 Full Compromise (AV:N/PR:N)",
+                "cvss_score": score,
+                "cvss_vector": vec_str,
+                "ransomware": ransomware_use,
+                "ssvc": ssvc_info,
+                "epss": epss_cur,
+                "epss_max": epss_cur,
+                "epss_up_diff": 0.0,
+                "affected": affected_list,
+                "cpes": cpes_found,
+                "jvn": jvn_info,
+                "jvn_just_added": bool(jvn_info),
+                "first_seen": NOW.strftime("%Y-%m-%dT%H:%M:%S+09:00"),
+                "last_updated": NOW.strftime("%Y-%m-%dT%H:%M:%S+09:00"),
+            }
+            dirty_months.add(ym)
+            notify_months.add(ym)
+            print(f"[NEW] {cve_id} added to {ym}")
+
+        # 既存CVEの場合
+        else:
+            updated = False
+            important_update = False
+            existing["jvn_just_added"] = False
+
+            epss_cur = get_epss_score(cve_id)
+            old_epss = existing.get("epss")
+            if epss_cur is not None:
+                if old_epss is not None:
+                    diff = round(epss_cur - old_epss, 2)
+                    existing["epss_up_diff"] = diff if diff >= 5.0 else 0.0
+                    if diff >= 10.0:
+                        important_update = True
+                        print(f"[EPSS SURGE] {cve_id}: {old_epss}% -> {epss_cur}%")
+
+                if epss_cur != old_epss:
+                    existing["epss"] = epss_cur
+                    old_max = existing.get("epss_max") or 0.0
+                    existing["epss_max"] = max(old_max, epss_cur)
+                    updated = True
+
+            cur_ransomware = vuln.get("knownRansomwareCampaignUse", "Unknown")
+            if existing.get("ransomware") != cur_ransomware:
+                existing["ransomware"] = cur_ransomware
+                updated = True
+                if cur_ransomware == "Known":
+                    important_update = True
+                    print(f"[RANSOMWARE KNOWN] {cve_id}")
+
+            if not existing.get("cpes") or not existing.get("affected") or not existing.get("ssvc"):
+                _, affected_list, cpes_found, ssvc_info = get_cve_details(cve_id)
+                if cpes_found and not existing.get("cpes"):
+                    existing["cpes"] = cpes_found
+                    updated = True
+                    important_update = True
+                    print(f"[CPE ADDED] {cve_id}")
+                if affected_list and not existing.get("affected"):
+                    existing["affected"] = affected_list
+                    updated = True
+                if ssvc_info and not existing.get("ssvc"):
+                    existing["ssvc"] = ssvc_info
+                    updated = True
+                    print(f"[SSVC ADDED] {cve_id}")
+
+            if not existing.get("jvn"):
+                jvn_info = get_jvn_info(cve_id)
+                if jvn_info:
+                    existing["jvn"] = jvn_info
+                    existing["jvn_just_added"] = True
+                    updated = True
+                    important_update = True
+                    print(f"[JVN ADDED] {cve_id}")
+
+            if updated:
+                existing["last_updated"] = NOW.strftime("%Y-%m-%dT%H:%M:%S+09:00")
+                dirty_months.add(ym)
+                if important_update:
+                    notify_months.add(ym)
+
+    sorted_dirty = sorted(dirty_months)
+    for ym in sorted_dirty:
+        save_month_data(ym, months_cache[ym])
+
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(DIRTY_LIST_PATH, "w", encoding="utf-8") as f:
+        json.dump(sorted_dirty, f, ensure_ascii=False, indent=2)
+
+    if notify_months:
+        print(f"Significant updates in: {', '.join(sorted(notify_months))}")
+    else:
+        print("No significant updates.")
+
+
+if __name__ == "__main__":
+    main()
