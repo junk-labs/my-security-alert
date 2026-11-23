@@ -116,7 +116,7 @@ def get_nvd_cpes(cve_id):
 def get_cve_details(cve_id):
     parts = cve_id.split("-")
     if len(parts) != 3:
-        return [], [], [], None
+        return [], [], [], None, []
     year, num = parts[1], parts[2]
     folder = f"{num[:-3]}xxx" if len(num) > 3 else "0xxx"
     url = f"{CVE_JSON_BASE}/{year}/{folder}/{cve_id}.json"
@@ -124,17 +124,28 @@ def get_cve_details(cve_id):
     try:
         data, _ = fetch_json(url)
     except Exception:
-        return [], [], [], None
+        return [], [], [], None, []
 
     vectors = []
     affected_list = []
     cpes_found = []
     ssvc_info = None
+    cwes_found = []
 
     containers = data.get("containers", {})
     sources = [containers.get("cna", {})] + containers.get("adp", [])
 
     for src in sources:
+        for pt in src.get("problemTypes", []):
+            for desc in pt.get("descriptions", []):
+                cwe_id = desc.get("cweId", "")
+                if not cwe_id:
+                    m = re.search(r"\bCWE-\d+\b", desc.get("description", ""))
+                    if m:
+                        cwe_id = m.group(0)
+                if cwe_id and cwe_id not in cwes_found:
+                    cwes_found.append(cwe_id)
+        
         for metric in src.get("metrics", []):
             for key in ("cvssV3_1", "cvssV3_0", "cvssV4_0"):
                 if key in metric and "vectorString" in metric[key]:
@@ -182,7 +193,7 @@ def get_cve_details(cve_id):
     if not cpes_found:
         cpes_found = get_nvd_cpes(cve_id)
 
-    return vectors, affected_list, cpes_found, ssvc_info
+    return vectors, affected_list, cpes_found, ssvc_info, cwes_found
 
 
 def is_rpe_grade(vector):
@@ -294,10 +305,12 @@ def main():
 
         # 新規CVEの場合
         if existing is None:
-            vectors, affected_list, cpes_found, ssvc_info = get_cve_details(cve_id)
+            vectors, affected_list, cpes_found, ssvc_info, cwes_found = get_cve_details(cve_id)
             matched_vectors = [(v, s) for v, s in vectors if is_rpe_grade(v)]
             if not matched_vectors:
                 continue
+
+            merged_cwes = list(dict.fromkeys(vuln.get("cwes", []) + cwes_found))
 
             vec_str, score = matched_vectors[0]
             epss_cur = get_epss_score(cve_id)
@@ -325,6 +338,7 @@ def main():
                 "epss_up_diff": 0.0,
                 "affected": affected_list,
                 "cpes": cpes_found,
+                "cwes": merged_cwes,
                 "jvn": jvn_info,
                 "jvn_just_added": bool(jvn_info),
                 "first_seen": NOW.strftime("%Y-%m-%dT%H:%M:%S+09:00"),
@@ -364,8 +378,8 @@ def main():
                     important_update = True
                     print(f"[RANSOMWARE KNOWN] {cve_id}")
 
-            if not existing.get("cpes") or not existing.get("affected") or not existing.get("ssvc"):
-                _, affected_list, cpes_found, ssvc_info = get_cve_details(cve_id)
+            if not existing.get("cpes") or not existing.get("affected") or not existing.get("ssvc") or not existing.get("cwes"):
+                _, affected_list, cpes_found, ssvc_info, cwes_found = get_cve_details(cve_id)
                 if cpes_found and not existing.get("cpes"):
                     existing["cpes"] = cpes_found
                     updated = True
@@ -378,7 +392,13 @@ def main():
                     existing["ssvc"] = ssvc_info
                     updated = True
                     print(f"[SSVC ADDED] {cve_id}")
-
+                if not existing.get("cwes"):  # ← 【追加】CWE補完
+                    merged_cwes = list(dict.fromkeys(vuln.get("cwes", []) + cwes_found))
+                    if merged_cwes:
+                        existing["cwes"] = merged_cwes
+                        updated = True
+                        print(f"[CWE ADDED] {cve_id}")
+    
             if not existing.get("jvn"):
                 jvn_info = get_jvn_info(cve_id)
                 if jvn_info:
