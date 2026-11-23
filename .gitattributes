@@ -1,0 +1,10 @@
+# すべてのテキストファイルを自動的にLFへ正規化
+* text=auto eol=lf
+
+# バイナリファイルは変換対象から除外（破損防止）
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+*.xlsx binary
+*.webp binary
