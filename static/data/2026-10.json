@@ -3,12 +3,30 @@
     "cve_id": "CVE-2026-97229",
     "vendor": "GitLab",
     "product": "Community Edition and Enterprise Edition",
+    "vulnerability_name": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
     "date_added": "2026-10-29",
     "due_date": "2026-11-01",
     "desc": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "Other products can potentially be affected by the same underlying Ruby/Onigmo Integer Overflow issue in CI/CD Regular Expression Compiler. For more information please see: https://www.ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves ; https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-4-2-released/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-97229",
+    "assigner": "GitLab",
+    "date_published": "2026-10-13T01:05:46.166Z",
+    "date_updated": "2026-10-30T23:18:16.598Z",
     "badges": "🔓 **Unauthenticated**",
     "cvss_score": 10,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "all_vectors": [
+      {
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+        "score": 10
+      }
+    ],
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    },
     "epss": 74.31,
     "epss_max": 74.31,
     "epss_up_diff": 0.0,
@@ -18,30 +36,82 @@
     "cpes": [
       "`cpe:2.3:a:gitlab:gitlab:*:*:*:*:*:*:*:*`"
     ],
-    "jvn": null,
-    "jvn_just_added": false,
-    "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T18:49:02+09:00",
-    "ransomware": "Unknown",
-    "ssvc": {
-      "Exploitation": "active",
-      "Automatable": "yes",
-      "Technical Impact": "total"
-    },
     "cwes": [
       "CWE-190"
-    ]
+    ],
+    "references": [
+      {
+        "url": "https://gitlab.com/gitlab-org/gitlab/-/work_items/630686",
+        "tags": []
+      },
+      {
+        "url": "https://hackerone.com/reports/4055749",
+        "tags": [
+          "technical-description",
+          "exploit",
+          "permissions-required"
+        ]
+      },
+      {
+        "url": "https://hackerone.com/reports/4058589",
+        "tags": [
+          "technical-description",
+          "exploit",
+          "permissions-required"
+        ]
+      },
+      {
+        "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-4-2-released/",
+        "tags": []
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-97229",
+        "tags": [
+          "government-resource"
+        ]
+      },
+      {
+        "url": "https://github.com/rapid7/metasploit-framework/pull/22017",
+        "tags": []
+      },
+      {
+        "url": "https://www.ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves/",
+        "tags": []
+      }
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-23T22:00:58+09:00",
+    "last_updated": "2026-11-23T22:00:58+09:00"
   },
   "CVE-2026-111497": {
     "cve_id": "CVE-2026-111497",
     "vendor": "Google",
     "product": "Brotli",
+    "vulnerability_name": "Google Brotli Unchecked Return Value Vulnerability",
     "date_added": "2026-10-27",
     "due_date": "2026-11-10",
     "desc": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://github.com/google/brotli/releases/tag/v1.2.1 ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
+    "assigner": "Google",
+    "date_published": "2026-10-22T13:35:41.975Z",
+    "date_updated": "2026-11-18T18:32:29.836Z",
     "badges": "🔓 **Unauthenticated**",
     "cvss_score": 9.2,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "all_vectors": [
+      {
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+        "score": 9.2
+      }
+    ],
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "no",
+      "Technical Impact": "total"
+    },
     "epss": 99.93,
     "epss_max": 99.93,
     "epss_up_diff": 0.0,
@@ -218,31 +288,150 @@
       "`cpe:2.3:a:siemens:xpedition_designer:-:*:*:*:*:*:*:*`",
       "`cpe:2.3:a:siemens:xpedition_enterprise:-:*:*:*:*:*:*:*`"
     ],
+    "cwes": [
+      "CWE-252",
+      "CWE-787"
+    ],
+    "references": [
+      {
+        "url": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases#nodejs-brotli-decoder-out-of-bounds-write-permits-remote-code-execution-cve-2026-111497---high",
+        "tags": [
+          "patch"
+        ]
+      },
+      {
+        "url": "https://github.com/andybalholm/brotli/releases/tag/v1.2.7",
+        "tags": [
+          "release-notes",
+          "third-party-advisory"
+        ]
+      },
+      {
+        "url": "https://ellio.tech/en/blog/node2shell-cve-2026-111497-rce-on-stock-nodejs-builds/",
+        "tags": [
+          "third-party-advisory"
+        ]
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-111497",
+        "tags": [
+          "government-resource"
+        ]
+      },
+      {
+        "url": "https://github.com/advisories/GHSA-9v8h-qqgm-4m35",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/23/25",
+        "tags": []
+      },
+      {
+        "url": "https://lists.debian.org/debian-lts-announce/2026/10/msg00049.html",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/24/6",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/26/12",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/26/13",
+        "tags": []
+      },
+      {
+        "url": "https://www.aikido.dev/blog/node2shell-nodejs-brotli-rce-cve-2026-111497",
+        "tags": []
+      },
+      {
+        "url": "https://broccoli2shell.com",
+        "tags": []
+      },
+      {
+        "url": "https://github.com/dotnet/announcements/issues/494",
+        "tags": []
+      },
+      {
+        "url": "https://github.com/google/brotli/releases/tag/v1.2.1",
+        "tags": []
+      },
+      {
+        "url": "https://github.com/google/brotli/releases/tag/v1.1.1",
+        "tags": []
+      },
+      {
+        "url": "https://github.com/google/brotli/releases/tag/v1.0.10",
+        "tags": []
+      },
+      {
+        "url": "https://patchtheplanet.org/brotli",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/26/16",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/11/03/2",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-443410.html",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-045512.html",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-898633.html",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-678870.html",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-242944.html",
+        "tags": []
+      }
+    ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T18:49:02+09:00",
+    "first_seen": "2026-11-23T22:00:58+09:00",
+    "last_updated": "2026-11-23T22:00:58+09:00"
+  },
+  "CVE-2026-109618": {
+    "cve_id": "CVE-2026-109618",
+    "vendor": "PHP Group",
+    "product": "PHP",
+    "vulnerability_name": "PHP Memory Corruption Vulnerability",
+    "date_added": "2026-10-26",
+    "due_date": "2026-10-29",
+    "desc": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://www.php.net/ ; https://www.cisa.gov/news-events/alerts/2026/10/21/critical-vulnerabilities-php-require-immediate-patching ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ;  https://nvd.nist.gov/vuln/detail/CVE-2026-109618",
+    "assigner": "php",
+    "date_published": "2026-10-21T13:48:34.845Z",
+    "date_updated": "2026-11-20T11:19:17.017Z",
+    "badges": "🔥 **RCE** 🔓 **Unauthenticated**",
+    "cvss_score": 9.2,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "all_vectors": [
+      {
+        "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+        "score": 9.2
+      }
+    ],
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "no",
       "Technical Impact": "total"
     },
-    "cwes": [
-      "CWE-252",
-      "CWE-787"
-    ]
-  },
-  "CVE-2026-109618": {
-    "cve_id": "CVE-2026-109618",
-    "vendor": "PHP Group",
-    "product": "PHP",
-    "date_added": "2026-10-26",
-    "due_date": "2026-10-29",
-    "desc": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
-    "badges": "🔥 **RCE** 🔓 **Unauthenticated**",
-    "cvss_score": 9.2,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
     "epss": 100.0,
     "epss_max": 100.0,
     "epss_up_diff": 0.0,
@@ -777,34 +966,106 @@
       "`cpe:2.3:a:siemens:spectrum_power_tg:-:*:*:*:*:*:*:*`",
       "`cpe:2.3:a:siemens:amis_ts:-:*:*:*:*:*:*:*`"
     ],
-    "jvn": null,
-    "jvn_just_added": false,
-    "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T18:49:02+09:00",
-    "ransomware": "Unknown",
-    "ssvc": {
-      "Exploitation": "active",
-      "Automatable": "no",
-      "Technical Impact": "total"
-    },
     "cwes": [
       "CWE-416",
       "CWE-755",
       "CWE-824",
       "CWE-1325",
       "CWE-1419"
-    ]
+    ],
+    "references": [
+      {
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w",
+        "tags": [
+          "vendor-advisory"
+        ]
+      },
+      {
+        "url": "https://www.wiz.io/blog/php2shell-php-rce",
+        "tags": [
+          "third-party-advisory"
+        ]
+      },
+      {
+        "url": "https://arcticwolf.com/resources/blog/php2shell-critical-php-vulnerabilities-enable-unauthenticated-remote-code-execution/",
+        "tags": [
+          "third-party-advisory"
+        ]
+      },
+      {
+        "url": "https://php2shell.delftintellab.com",
+        "tags": [
+          "third-party-advisory"
+        ]
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-109618",
+        "tags": [
+          "government-resource"
+        ]
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/21/6",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/23/5",
+        "tags": []
+      },
+      {
+        "url": "http://seclists.org/fulldisclosure/2026/Oct/51",
+        "tags": []
+      },
+      {
+        "url": "https://github.com/rapid7/metasploit-framework/pull/22139",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-566512.html",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-566435.html",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-166980.html",
+        "tags": []
+      }
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-23T22:00:58+09:00",
+    "last_updated": "2026-11-23T22:00:58+09:00"
   },
   "CVE-2026-109619": {
     "cve_id": "CVE-2026-109619",
     "vendor": "PHP Group",
     "product": "PHP",
+    "vulnerability_name": "PHP Stale Internal Request-State Vulnerability",
     "date_added": "2026-10-26",
     "due_date": "2026-10-29",
     "desc": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://www.php.net/ ; https://www.cisa.gov/news-events/alerts/2026/10/21/critical-vulnerabilities-php-require-immediate-patching ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ;  https://nvd.nist.gov/vuln/detail/CVE-2026-109619",
+    "assigner": "php",
+    "date_published": "2026-10-21T13:54:43.866Z",
+    "date_updated": "2026-11-20T11:19:18.952Z",
     "badges": "🔥 **RCE** 🔓 **Unauthenticated**",
     "cvss_score": 9.2,
     "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "all_vectors": [
+      {
+        "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+        "score": 9.2
+      }
+    ],
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "no",
+      "Technical Impact": "total"
+    },
     "epss": 100.0,
     "epss_max": 100.0,
     "epss_up_diff": 0.0,
@@ -1340,46 +1601,104 @@
       "`cpe:2.3:a:siemens:spectrum_power_tg:-:*:*:*:*:*:*:*`",
       "`cpe:2.3:o:siemens:blueplanet_360_nx3_m6_wm_od_iisx_firmware:-:*:*:*:*:*:*:*`"
     ],
-    "jvn": null,
-    "jvn_just_added": false,
-    "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T18:49:02+09:00",
-    "ransomware": "Unknown",
-    "ssvc": {
-      "Exploitation": "active",
-      "Automatable": "no",
-      "Technical Impact": "total"
-    },
     "cwes": [
       "CWE-416",
       "CWE-755",
       "CWE-824",
       "CWE-1325",
       "CWE-1419"
-    ]
-  },
-  "CVE-2026-110447": {
-    "cve_id": "CVE-2026-110447",
-    "vendor": "Collabora",
-    "product": "Collabora Online – Built-in CODE Server",
-    "date_added": "2026-10-23",
-    "due_date": "2026-10-26",
-    "desc": "Collabora Collabora Online – Built-in CODE Server when used within the NextCloud platform contains an OS command injection vulnerability that allows for remote code execution when the CODE server isn't running.",
-    "badges": "🔥 **RCE**",
-    "cvss_score": 9.2,
-    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "epss": 76.15,
-    "epss_max": 76.15,
-    "epss_up_diff": 0.0,
-    "affected": [
-      "Collabora Collabora Online - Built-in CODE Server (`0 〜 < 26.4.303`)"
     ],
-    "cpes": [
-      "`cpe:2.3:a:collabora:collabora_online_-_built-in_code_server:*:*:*:*:*:nextcloud:*:*` (< 26.4.303)"
+    "references": [
+      {
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp",
+        "tags": [
+          "vendor-advisory"
+        ]
+      },
+      {
+        "url": "https://www.wiz.io/blog/php2shell-php-rce",
+        "tags": [
+          "third-party-advisory"
+        ]
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-109619",
+        "tags": [
+          "government-resource"
+        ]
+      },
+      {
+        "url": "https://php2shell.delftintellab.com/",
+        "tags": [
+          "third-party-advisory"
+        ]
+      },
+      {
+        "url": "https://arcticwolf.com/resources/blog/php2shell-critical-php-vulnerabilities-enable-unauthenticated-remote-code-execution/",
+        "tags": [
+          "third-party-advisory"
+        ]
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/21/7",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/21/16",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/21/17",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/21/23",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/22/2",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/22/14",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/22/15",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/22/16",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/22/19",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/22/20",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/10/23/4",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-566512.html",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-566435.html",
+        "tags": []
+      },
+      {
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-166980.html",
+        "tags": []
+      }
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-22T05:52:39+09:00"
+    "first_seen": "2026-11-23T22:00:58+09:00",
+    "last_updated": "2026-11-23T22:00:58+09:00"
   }
 }
