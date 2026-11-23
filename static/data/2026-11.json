@@ -33,13 +33,16 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-116"
+    ]
   },
   "CVE-2026-90817": {
     "cve_id": "CVE-2026-90817",
@@ -65,13 +68,17 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-73",
+      "CWE-94"
+    ]
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -96,13 +103,16 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-470"
+    ]
   },
   "CVE-2026-116606": {
     "cve_id": "CVE-2026-116606",
@@ -130,13 +140,16 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-288"
+    ]
   },
   "CVE-2026-125350": {
     "cve_id": "CVE-2026-125350",
@@ -160,13 +173,16 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "no",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-416"
+    ]
   },
   "CVE-2026-102895": {
     "cve_id": "CVE-2026-102895",
@@ -190,13 +206,18 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-287",
+      "CWE-290",
+      "CWE-346"
+    ]
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
@@ -222,13 +243,16 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "no",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-394"
+    ]
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -252,13 +276,18 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-77",
+      "CWE-78",
+      "CWE-749"
+    ]
   },
   "CVE-2026-123218": {
     "cve_id": "CVE-2026-123218",
@@ -282,13 +311,16 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-863"
+    ]
   },
   "CVE-2026-119977": {
     "cve_id": "CVE-2026-119977",
@@ -336,13 +368,16 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "no",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-367"
+    ]
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -366,13 +401,16 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-21T07:54:49+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-502"
+    ]
   },
   "CVE-2026-123890": {
     "cve_id": "CVE-2026-123890",
@@ -431,13 +469,16 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-21T07:54:49+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-288"
+    ]
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -461,12 +502,15 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-21T07:54:49+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-798"
+    ]
   }
 }

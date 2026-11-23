@@ -21,13 +21,16 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-190"
+    ]
   },
   "CVE-2026-111497": {
     "cve_id": "CVE-2026-111497",
@@ -218,13 +221,17 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "no",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-252",
+      "CWE-787"
+    ]
   },
   "CVE-2026-109618": {
     "cve_id": "CVE-2026-109618",
@@ -773,13 +780,20 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "no",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-416",
+      "CWE-755",
+      "CWE-824",
+      "CWE-1325",
+      "CWE-1419"
+    ]
   },
   "CVE-2026-109619": {
     "cve_id": "CVE-2026-109619",
@@ -1329,13 +1343,20 @@
     "jvn": null,
     "jvn_just_added": false,
     "first_seen": "2026-11-20T22:37:28+09:00",
-    "last_updated": "2026-11-23T08:59:19+09:00",
+    "last_updated": "2026-11-23T18:49:02+09:00",
     "ransomware": "Unknown",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "no",
       "Technical Impact": "total"
-    }
+    },
+    "cwes": [
+      "CWE-416",
+      "CWE-755",
+      "CWE-824",
+      "CWE-1325",
+      "CWE-1419"
+    ]
   },
   "CVE-2026-110447": {
     "cve_id": "CVE-2026-110447",
