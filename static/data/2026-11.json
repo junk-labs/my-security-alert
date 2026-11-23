@@ -12,7 +12,10 @@
     "assigner": "apache",
     "date_published": "2026-11-17T11:03:49.685Z",
     "date_updated": "2026-11-21T04:55:18.815Z",
-    "badges": "🔓 **Unauthenticated**",
+    "badges": [
+      "🔓 **認証不要**",
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -27,6 +30,7 @@
       "Automatable": "yes",
       "Technical Impact": "total"
     },
+    "bod_triage": true,
     "epss": 5.46,
     "epss_max": 5.46,
     "epss_up_diff": 0.0,
@@ -73,8 +77,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-123890": {
     "cve_id": "CVE-2026-123890",
@@ -89,7 +93,11 @@
     "assigner": "vmware",
     "date_published": "2026-11-19T14:02:38.017Z",
     "date_updated": "2026-11-21T04:55:21.214Z",
-    "badges": "🔓 **Unauthenticated** 👑 **Root/Admin**",
+    "badges": [
+      "🔓 **認証不要**",
+      "👑 **管理者権限奪取**",
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -104,6 +112,7 @@
       "Automatable": "yes",
       "Technical Impact": "total"
     },
+    "bod_triage": true,
     "epss": 3.53,
     "epss_max": 3.53,
     "epss_up_diff": 0.0,
@@ -171,8 +180,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -187,7 +196,11 @@
     "assigner": "cisco",
     "date_published": "2026-10-21T16:14:19.225Z",
     "date_updated": "2026-11-21T04:55:17.366Z",
-    "badges": "🔓 **Unauthenticated** 👑 **Root/Admin**",
+    "badges": [
+      "🔓 **認証不要**",
+      "👑 **管理者権限奪取**",
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -202,6 +215,7 @@
       "Automatable": "yes",
       "Technical Impact": "total"
     },
+    "bod_triage": true,
     "epss": 2.19,
     "epss_max": 2.19,
     "epss_up_diff": 0.0,
@@ -234,8 +248,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2024-10441": {
     "cve_id": "CVE-2024-10441",
@@ -250,7 +264,11 @@
     "assigner": "synology",
     "date_published": "2025-03-19T02:09:56.387Z",
     "date_updated": "2026-11-21T04:55:19.999Z",
-    "badges": "👑 **Root/Admin**",
+    "badges": [
+      "👑 **管理者権限奪取**",
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**",
+      "🦠 **ランサムウェア悪用確認**"
+    ],
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -259,12 +277,13 @@
         "score": 9.8
       }
     ],
-    "ransomware": "Unknown",
+    "ransomware": "Known",
     "ssvc": {
       "Exploitation": "active",
       "Automatable": "yes",
       "Technical Impact": "total"
     },
+    "bod_triage": true,
     "epss": 3.13,
     "epss_max": 3.13,
     "epss_up_diff": 0.0,
@@ -311,8 +330,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-90817": {
     "cve_id": "CVE-2026-90817",
@@ -327,7 +346,10 @@
     "assigner": "Securifera",
     "date_published": "2026-09-20T12:05:32.698Z",
     "date_updated": "2026-11-19T16:45:03.576Z",
-    "badges": "🔓 **Unauthenticated**",
+    "badges": [
+      "🔓 **認証不要**",
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -342,6 +364,7 @@
       "Automatable": "yes",
       "Technical Impact": "total"
     },
+    "bod_triage": true,
     "epss": 34.34,
     "epss_max": 34.34,
     "epss_up_diff": 0.0,
@@ -371,8 +394,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -387,7 +410,10 @@
     "assigner": "apache",
     "date_published": "2026-11-06T15:37:55.374Z",
     "date_updated": "2026-11-19T04:55:17.293Z",
-    "badges": "🔓 **Unauthenticated**",
+    "badges": [
+      "🔓 **認証不要**",
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -402,6 +428,7 @@
       "Automatable": "yes",
       "Technical Impact": "total"
     },
+    "bod_triage": true,
     "epss": 3.81,
     "epss_max": 3.81,
     "epss_up_diff": 0.0,
@@ -441,8 +468,84 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
+  },
+  "CVE-2026-114713": {
+    "cve_id": "CVE-2026-114713",
+    "vendor": "UnrealIRCd",
+    "product": "UnrealIRCd",
+    "vulnerability_name": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
+    "date_added": "2026-11-13",
+    "due_date": "2026-11-16",
+    "desc": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://forums.unrealircd.org/viewtopic.php?t=9487 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-114713",
+    "assigner": "mitre",
+    "date_published": "2026-11-08T02:31:48.387Z",
+    "date_updated": "2026-11-23T12:07:21.654Z",
+    "badges": [
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
+    "cvss_score": 8.6,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+    "all_vectors": [
+      {
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+        "score": 8.6
+      }
+    ],
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    },
+    "bod_triage": true,
+    "epss": 1.15,
+    "epss_max": 1.15,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "UnrealIRCd UnrealIRCd (`0 〜 < 6.2.7.1`)"
+    ],
+    "cpes": [
+      "`cpe:2.3:a:unrealircd:unrealircd:*:*:*:*:*:*:*:*` (< 6.2.7.1)"
+    ],
+    "cwes": [
+      "CWE-140"
+    ],
+    "references": [
+      {
+        "url": "https://www.unrealircd.org/",
+        "tags": []
+      },
+      {
+        "url": "https://www.unrealircd.org/index/news",
+        "tags": []
+      },
+      {
+        "url": "https://forums.unrealircd.org/viewtopic.php?t=9487",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/11/08/1",
+        "tags": []
+      },
+      {
+        "url": "http://www.openwall.com/lists/oss-security/2026/11/23/16",
+        "tags": []
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-114713",
+        "tags": [
+          "government-resource"
+        ]
+      }
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-116606": {
     "cve_id": "CVE-2026-116606",
@@ -457,7 +560,10 @@
     "assigner": "Mandiant",
     "date_published": "2026-11-02T12:59:11.278Z",
     "date_updated": "2026-11-16T17:19:56.177Z",
-    "badges": "🔓 **Unauthenticated**",
+    "badges": [
+      "🔓 **認証不要**",
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
     "cvss_score": 9.3,
     "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
     "all_vectors": [
@@ -472,6 +578,7 @@
       "Automatable": "yes",
       "Technical Impact": "total"
     },
+    "bod_triage": true,
     "epss": 74.52,
     "epss_max": 74.52,
     "epss_up_diff": 0.0,
@@ -510,8 +617,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-125350": {
     "cve_id": "CVE-2026-125350",
@@ -526,7 +633,9 @@
     "assigner": "Chrome",
     "date_published": "2026-11-10T17:20:21.161Z",
     "date_updated": "2026-11-11T04:55:45.890Z",
-    "badges": "💥 Full Compromise (AV:N/PR:N)",
+    "badges": [
+      "💥 **リモートからの高権限悪用 (AV:N/PR:N)**"
+    ],
     "cvss_score": 8.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -541,6 +650,7 @@
       "Automatable": "no",
       "Technical Impact": "total"
     },
+    "bod_triage": false,
     "epss": 6.8,
     "epss_max": 6.8,
     "epss_up_diff": 0.0,
@@ -571,8 +681,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-102895": {
     "cve_id": "CVE-2026-102895",
@@ -587,7 +697,11 @@
     "assigner": "GitHub_M",
     "date_published": "2026-11-04T21:16:59.842Z",
     "date_updated": "2026-11-10T04:55:56.196Z",
-    "badges": "🔓 **Unauthenticated** 👑 **Root/Admin**",
+    "badges": [
+      "🔓 **認証不要**",
+      "👑 **管理者権限奪取**",
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -602,6 +716,7 @@
       "Automatable": "yes",
       "Technical Impact": "total"
     },
+    "bod_triage": true,
     "epss": 18.79,
     "epss_max": 18.79,
     "epss_up_diff": 0.0,
@@ -650,8 +765,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
@@ -666,7 +781,9 @@
     "assigner": "mitre",
     "date_published": "2026-11-05T15:46:26.488Z",
     "date_updated": "2026-11-10T04:55:54.758Z",
-    "badges": "💥 Full Compromise (AV:N/PR:N)",
+    "badges": [
+      "💥 **リモートからの高権限悪用 (AV:N/PR:N)**"
+    ],
     "cvss_score": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -681,6 +798,7 @@
       "Automatable": "no",
       "Technical Impact": "total"
     },
+    "bod_triage": false,
     "epss": 95.54,
     "epss_max": 95.54,
     "epss_up_diff": 0.0,
@@ -780,8 +898,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -796,7 +914,9 @@
     "assigner": "GitHub_M",
     "date_published": "2026-11-05T19:30:25.492Z",
     "date_updated": "2026-11-10T04:55:57.375Z",
-    "badges": "💥 Full Compromise (AV:N/PR:N)",
+    "badges": [
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -811,6 +931,7 @@
       "Automatable": "yes",
       "Technical Impact": "total"
     },
+    "bod_triage": true,
     "epss": 44.11,
     "epss_max": 44.11,
     "epss_up_diff": 0.0,
@@ -859,8 +980,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-123218": {
     "cve_id": "CVE-2026-123218",
@@ -875,7 +996,9 @@
     "assigner": "ibm",
     "date_published": "2026-11-07T03:47:19.566Z",
     "date_updated": "2026-11-10T04:56:17.187Z",
-    "badges": "💥 Full Compromise (AV:N/PR:N)",
+    "badges": [
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -890,6 +1013,7 @@
       "Automatable": "yes",
       "Technical Impact": "total"
     },
+    "bod_triage": true,
     "epss": 1.01,
     "epss_max": 1.01,
     "epss_up_diff": 0.0,
@@ -919,8 +1043,8 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   },
   "CVE-2026-119977": {
     "cve_id": "CVE-2026-119977",
@@ -935,7 +1059,9 @@
     "assigner": "Wordfence",
     "date_published": "2026-10-31T05:33:07.059Z",
     "date_updated": "2026-11-04T04:56:31.158Z",
-    "badges": "🔓 **Unauthenticated**",
+    "badges": [
+      "🔓 **認証不要**"
+    ],
     "cvss_score": 8.1,
     "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "all_vectors": [
@@ -950,6 +1076,7 @@
       "Automatable": "no",
       "Technical Impact": "total"
     },
+    "bod_triage": false,
     "epss": 8.05,
     "epss_max": 8.05,
     "epss_up_diff": 0.0,
@@ -1034,7 +1161,7 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-23T22:00:58+09:00",
-    "last_updated": "2026-11-23T22:00:58+09:00"
+    "first_seen": "2026-11-24T01:06:50+09:00",
+    "last_updated": "2026-11-24T01:06:50+09:00"
   }
 }
