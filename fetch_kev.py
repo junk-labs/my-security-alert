@@ -245,6 +245,15 @@ def is_rpe_grade(vector):
     return has_av_n and has_pr_n and has_full_impact
 
 
+def needs_bod_triage(ssvc_info):
+    """BOD 26-04に基づくフォレンジックトリアージ要否判定（KEV掲載前提）"""
+    if not ssvc_info:
+        return False
+    impact = str(ssvc_info.get("Technical Impact", "")).lower()
+    auto = str(ssvc_info.get("Automatable", "")).lower()
+    return impact == "total" and auto == "yes"
+
+
 def get_epss_score(cve_id):
     try:
         data, _ = fetch_json(f"{EPSS_API}?cve={cve_id}")
@@ -350,8 +359,11 @@ def main():
         # 新規CVEの場合
         if existing is None:
             vectors, affected_list, cpes_found, ssvc_info, cwes_map, extra_meta, references = get_cve_details(cve_id)
+            triage_required = needs_bod_triage(ssvc_info)
             matched_vectors = [(v, s) for v, s in vectors if is_rpe_grade(v)]
-            if not matched_vectors:
+
+            # 要トリアージでもなく、従来のRPE級条件も満たさない場合はスキップ
+            if not matched_vectors and not triage_required:
                 continue
 
             for cwe_id, eng_desc in cwes_map.items():
@@ -360,7 +372,14 @@ def main():
                     cwe_dict_updated = True
             merged_cwes = list(dict.fromkeys(vuln.get("cwes", []) + list(cwes_map.keys())))
 
-            vec_str, score = matched_vectors[0]
+            # matched_vectorsが空（要トリアージ枠で通過）の場合は先頭のCVSSを採用
+            if matched_vectors:
+                vec_str, score = matched_vectors[0]
+            elif vectors:
+                vec_str, score = vectors[0]
+            else:
+                vec_str, score = "N/A", "N/A"
+
             epss_cur = get_epss_score(cve_id)
             jvn_info = get_jvn_info(cve_id)
 
@@ -382,12 +401,13 @@ def main():
                 "assigner": extra_meta.get("assigner", ""),
                 "date_published": extra_meta.get("date_published", ""),
                 "date_updated": extra_meta.get("date_updated", ""),
-                "badges": badges if badges else "💥 Full Compromise (AV:N/PR:N)",
+                "badges": badges if badges else ("🔬 BOD 26-04 Triage Required" if triage_required else "💥 Full Compromise (AV:N/PR:N)"),
                 "cvss_score": score,
                 "cvss_vector": vec_str,
                 "all_vectors": [{"vector": v, "score": s} for v, s in vectors],
                 "ransomware": ransomware_use,
                 "ssvc": ssvc_info,
+                "bod_triage": triage_required,
                 "epss": epss_cur,
                 "epss_max": epss_cur,
                 "epss_up_diff": 0.0,
@@ -457,6 +477,9 @@ def main():
                     updated = True
                 if ssvc_info and not existing.get("ssvc"):
                     existing["ssvc"] = ssvc_info
+                    existing["bod_triage"] = needs_bod_triage(ssvc_info)  # ← 追加
+                    if existing["bod_triage"]:
+                        important_update = True
                     updated = True
                     print(f"[SSVC ADDED] {cve_id}")
                 if not existing.get("cwes"):
