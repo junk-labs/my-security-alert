@@ -12,6 +12,7 @@ NOW = datetime.now(JST)
 DATA_DIR = "static/data"
 POSTS_DIR = "content/posts"
 DIRTY_LIST_PATH = os.path.join(DATA_DIR, "_dirty_months.json")
+CWE_DICT_PATH = os.path.join(DATA_DIR, "cwe_dict.json")
 LOOKBACK_DAYS = 30
 
 # 1. 優先度判定マッピング: (Exploitation, Automatable, Technical Impact) -> (判定ラベル, バッジ・要約)
@@ -44,107 +45,221 @@ SSVC_DETAILS = {
 }
 
 
-def format_ssvc_markdown(exp: str, auto: str, imp: str) -> str:
-    """小文字化された exp, auto, imp から解説用のMarkdown文字列を生成する"""
+def load_json(path: str, default=None):
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return {} if default is None else default
+
+
+def format_cwe_inline(cwes: list[str], cwe_dict: dict[str, str]) -> str:
+    """CWEリストをリンク＋辞書解説付きのインライン文字列に整形する"""
+    if not cwes:
+        return "未分類"
+    parts = []
+    for cwe in cwes:
+        cwe_num = cwe.replace("CWE-", "")
+        label = cwe_dict.get(cwe, "").strip()
+        if cwe_num.isdigit():
+            link = f"[{cwe}](https://cwe.mitre.org/data/definitions/{cwe_num}.html)"
+        else:
+            link = f"`{cwe}`"
+        parts.append(f"{link}（{label}）" if label else link)
+    return " / ".join(parts)
+
+
+def format_epss_inline(item: dict) -> str:
+    """EPSS（30日悪用確率）をバッジ付きインライン文字列に整形する"""
+    epss_cur = item.get("epss")
+    if epss_cur is None:
+        return "N/A"
+
+    epss_max = item.get("epss_max")
+    diff = item.get("epss_up_diff", 0)
+
+    text = f"**{epss_cur:.2f}%**"
+    if diff >= 5.0:
+        text += f" 🔥 **🔺 UP! (+{diff:.2f}%)**"
+    if epss_max is not None and epss_max > epss_cur:
+        text += f" *(最高: {epss_max:.2f}%)*"
+
+    if epss_cur >= 90:
+        text += " — **☣ 侵入前提で調査。徹夜だぞ**"
+    elif epss_cur >= 70:
+        text += " — **💣 即時パッチ適用。すぐ起きろ**"
+    elif epss_cur >= 40:
+        text += " — **😡 翌朝に対応。二度寝する**"
+    else:
+        text += " — **⚠ ここに載ってる時点でヤバいぞ。起きろ**"
+    return text
+
+
+def format_zeroday_note(date_published: str, date_added: str) -> str:
+    """CVE公開日とKEV追加日からゼロデイ判定の補足ラベルを返す"""
+    if not date_published or not date_added:
+        return ""
+    try:
+        pub_dt = datetime.fromisoformat(date_published.replace("Z", "+00:00")).astimezone(JST).date()
+        add_dt = datetime.strptime(date_added, "%Y-%m-%d").date()
+        delta = (add_dt - pub_dt).days
+        if delta <= 0:
+            return " ⚡ **ゼロデイ（公開前・即日KEV入り）**"
+        elif delta <= 7:
+            return f" ⏱️ **公開から{delta}日でKEV入り**"
+    except Exception:
+        pass
+    return ""
+
+
+def format_ssvc_section(ssvc: dict | None) -> str:
+    """SSVC評価を折りたたみなし・視認性の高いブロックで整形する"""
+    if not ssvc:
+        return ""
+
+    exp = ssvc.get("Exploitation", "N/A").lower()
+    auto = ssvc.get("Automatable", "N/A").lower()
+    imp = ssvc.get("Technical Impact", "N/A").lower()
+
     _, summary = SSVC_DECISION_MAP.get(
         (exp, auto, imp),
         ("Track", "🟢 **通常対応（Track）**: 通常の定期メンテナンスやパッチサイクルの中で対応してください。")
     )
-
     exp_title, exp_desc = SSVC_DETAILS["Exploitation"].get(exp, ("悪用状況：不明", "情報なし"))
     auto_title, auto_desc = SSVC_DETAILS["Automatable"].get(auto, ("自動化可能性：不明", "情報なし"))
     imp_title, imp_desc = SSVC_DETAILS["Technical Impact"].get(imp, ("技術的影響：不明", "情報なし"))
 
-    md = f"""### SSVC 評価結果
-{summary}
-
-* **Exploitation: `{exp}`（{exp_title}）**
-  * {exp_desc}
-* **Automatable: `{auto}`（{auto_title}）**
-  * {auto_desc}
-* **Technical Impact: `{imp}`（{imp_title}）**
-  * {imp_desc}
-"""
-    return md
+    return (
+        "#### 🛡️ CISA SSVC 優先度評価\n"
+        f"> {summary}\n\n"
+        f"- **Exploitation `{exp}`**（{exp_title}）: {exp_desc}\n"
+        f"- **Automatable `{auto}`**（{auto_title}）: {auto_desc}\n"
+        f"- **Technical Impact `{imp}`**（{imp_title}）: {imp_desc}"
+    )
 
 
-def format_cpe_section(cpes: list[str], max_rows: int = 10) -> str:
-    """'cpe:2.3:... (< 1.2.3)' 形式のリストを綺麗にまとめてMarkdown化する"""
-    if not cpes:
-        return "### 影響製品 (CPE)> *(CPE未採番・待機中)*"
+def format_affected_and_cpe_section(affected: list[str], cpes: list[str], max_cpe_rows: int = 8) -> str:
+    """影響製品(affected)とCPEテーブルをコンパクトに統合して表示する"""
+    blocks = ["#### 📦 影響製品・バージョン"]
 
-    grouped = defaultdict(list)
-    part_map = {"a": "📱 App", "o": "💻 OS", "h": "🔌 HW"}
+    if affected:
+        shown = affected[:5]
+        blocks.extend(f"- {a}" for a in shown)
+        if len(affected) > 5:
+            rest = affected[5:]
+            blocks.append("")
+            blocks.append("<details>")
+            blocks.append(f"<summary>他の影響製品を表示（+{len(rest)} 件）</summary>\n")
+            blocks.extend(f"- {x}" for x in rest)
+            blocks.append("</details>")
+    else:
+        blocks.append("- *(詳細バージョン未記載・一次情報を確認)*")
 
-    for raw_cpe in cpes:
-        raw_cpe = raw_cpe.strip()
-        if not raw_cpe:
+    if cpes:
+        grouped = defaultdict(list)
+        part_map = {"a": "App", "o": "OS", "h": "HW"}
+
+        for raw_cpe in cpes:
+            raw_cpe = raw_cpe.strip()
+            if not raw_cpe:
+                continue
+            m = re.match(r"^(.+?)(?:\s+\((.+)\))?$", raw_cpe)
+            cpe_uri = m.group(1)
+            range_str = m.group(2)
+            parts = re.split(r"(?<!\\):", cpe_uri)
+            if len(parts) >= 6:
+                part = part_map.get(parts[2], parts[2])
+                vendor = parts[3].replace("\\:", ":")
+                product = parts[4].replace("\\:", ":")
+                base_ver = parts[5].replace("\\:", ":")
+            else:
+                part, vendor, product, base_ver = "-", "unknown", cpe_uri, "*"
+
+            if range_str:
+                ver_display = f"`{range_str}`"
+            elif base_ver == "*":
+                ver_display = "全バージョン"
+            else:
+                ver_display = f"`{base_ver}`"
+
+            if product not in grouped[(part, vendor, ver_display)]:
+                grouped[(part, vendor, ver_display)].append(product)
+
+        blocks.append("")
+        blocks.append("| 種別 | ベンダー | 対象製品 (CPE) | 対象バージョン |")
+        blocks.append("| :---: | :--- | :--- | :--- |")
+
+        items = list(grouped.items())
+        for (part, vendor, ver_display), products in items[:max_cpe_rows]:
+            prod_str = ", ".join(f"`{p}`" for p in products)
+            blocks.append(f"| `{part}` | **{vendor}** | {prod_str} | {ver_display} |")
+
+        if len(items) > max_cpe_rows:
+            blocks.append("")
+            blocks.append("<details>")
+            blocks.append(f"<summary>生のCPE一覧をすべて表示（全 {len(cpes)} 件）</summary>\n")
+            blocks.append("```text")
+            blocks.extend(c.strip() for c in cpes if c.strip())
+            blocks.append("```")
+            blocks.append("</details>")
+
+    return "\n".join(blocks)
+
+
+def format_references_section(cve_id: str, jvn: dict | None, references: list[dict], notes: str) -> str:
+    """一次情報・パッチ・アドバイザリリンクを整理して出力する"""
+    links = []
+    if jvn and jvn.get("link"):
+        links.append(f"- **🇯🇵 JVN iPedia**: [{jvn.get('id', '詳細ページ')}]({jvn['link']})")
+    links.append(f"- **🇺🇸 NVD**: [{cve_id}](https://nvd.nist.gov/vuln/detail/{cve_id})")
+    links.append(f"- **🌐 CVE.org**: [{cve_id}](https://www.cve.org/CVERecord?id={cve_id})")
+
+    # ベンダーアドバイザリやパッチ関連の重要リンクを優先抽出（最大5件）
+    priority_tags = {"Vendor Advisory", "Patch", "Mitigation", "Exploit", "US Government Resource"}
+    advisory_links = []
+    other_links = []
+
+    for ref in references or []:
+        url = ref.get("url", "").strip()
+        tags = ref.get("tags", [])
+        if not url:
             continue
-
-        m = re.match(r'^(.+?)(?:\s+\((.+)\))?$', raw_cpe)
-        cpe_uri = m.group(1)
-        range_str = m.group(2)
-
-        parts = re.split(r'(?<!\\):', cpe_uri)
-        if len(parts) >= 6:
-            part = part_map.get(parts[2], parts[2])
-            vendor = parts[3].replace("\\:", ":")
-            product = parts[4].replace("\\:", ":")
-            base_ver = parts[5].replace("\\:", ":")
+        tag_str = f" `[{', '.join(tags)}]`" if tags else ""
+        entry = f"- [{url}]({url}){tag_str}"
+        if any(t in priority_tags for t in tags):
+            advisory_links.append(entry)
         else:
-            part, vendor, product, base_ver = "-", "unknown", cpe_uri, "*"
+            other_links.append(entry)
 
-        if range_str:
-            ver_display = f"`{range_str}`"
-        elif base_ver == "*":
-            ver_display = "全バージョン"
-        else:
-            ver_display = f"`{base_ver}`"
+    # KEV の notes に含まれるURLも補完
+    if notes:
+        for u in re.findall(r"https?://[^\s;]+", notes):
+            if not any(u in x for x in advisory_links + other_links):
+                advisory_links.append(f"- [{u}]({u}) `[KEV Note]`")
 
-        if product not in grouped[(part, vendor, ver_display)]:
-            grouped[(part, vendor, ver_display)].append(product)
+    links.extend(advisory_links[:5])
 
-    lines = [
-        "### 影響製品 (CPE)",
-        "| 種別 | ベンダー | 対象製品 | 対象バージョン |",
-        "| :---: | :--- | :--- | :--- |"
-    ]
-
-    items = list(grouped.items())
-    for (part, vendor, ver_display), products in items[:max_rows]:
-        prod_str = ", ".join(f"`{p}`" for p in products)
-        lines.append(f"| `{part}` | **{vendor}** | {prod_str} | {ver_display} |")
-
-    if len(items) > max_rows:
+    lines = ["#### 🔗 一次情報・アドバイザリ", *links]
+    if other_links:
         lines.append("")
         lines.append("<details>")
-        lines.append(f"<summary>🔽 生のCPE一覧をすべて表示（全 {len(cpes)} 件）</summary>\n")
-        lines.append("```text")
-        lines.extend(c.strip() for c in cpes if c.strip())
-        lines.append("```")
+        lines.append(f"<summary>その他の参考リンクを表示（+{len(other_links)} 件）</summary>\n")
+        lines.extend(other_links[:15])
         lines.append("</details>")
 
     return "\n".join(lines)
 
 
-def load_month_data(ym):
-    path = os.path.join(DATA_DIR, f"{ym}.json")
-    if os.path.exists(path):
-        with open(path, "r", encoding="utf-8") as f:
-            return json.load(f)
-    return {}
-
-
-def render_markdown(ym, month_data):
+def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
     os.makedirs(POSTS_DIR, exist_ok=True)
     md_path = os.path.join(POSTS_DIR, f"alert-{ym}.md")
 
-    # KEV追加日の新しい順 -> CVE番号降順でソート
     items = sorted(
         month_data.values(),
         key=lambda x: (x.get("date_added", ""), x.get("cve_id", "")),
         reverse=True
     )
+
+    rw_count = sum(1 for x in items if x.get("ransomware") == "Known")
 
     lines = [
         "---",
@@ -154,7 +269,7 @@ def render_markdown(ym, month_data):
         "draft: false",
         "---",
         "",
-        f"最終巡回チェック: `{NOW.strftime('%Y-%m-%d %H:%M JST')}`（過去{LOOKBACK_DAYS}日以内のKEV追加分を追跡・自動リライト中）",
+        f"最終巡回チェック: `{NOW.strftime('%Y-%m-%d %H:%M JST')}` ｜ 対象: **全 {len(items)} 件**（うちランサムウェア悪用: **{rw_count} 件**）",
         "",
         "---",
         ""
@@ -162,6 +277,11 @@ def render_markdown(ym, month_data):
 
     for item in items:
         cve_id = item["cve_id"]
+        vendor = item.get("vendor", "")
+        product = item.get("product", "")
+        vuln_name = item.get("vulnerability_name", "")
+
+        # 見出しバッジ
         title_badges = []
         if item.get("ransomware") == "Known":
             title_badges.append("🦠 ランサムウェア悪用")
@@ -171,85 +291,58 @@ def render_markdown(ym, month_data):
             title_badges.append("🆕 日本語補完")
 
         header_suffix = f" {' '.join(title_badges)}" if title_badges else ""
-        lines.append(f"## 🚨 {cve_id} - {item['vendor']} {item['product']}{header_suffix}")
-        lines.append(f"- **判定タグ**: {item['badges']}")
-        lines.append(f"- **CVSS**: `{item['cvss_score']}` (`{item['cvss_vector']}`)")
-
-        # EPSS表示（変動＆MAX記録）
-        epss_cur = item.get("epss")
-        epss_max = item.get("epss_max")
-        if epss_cur is not None:
-            epss_text = f"**{epss_cur:.2f}%**"
-            if item.get("epss_up_diff", 0) >= 5.0:
-                epss_text += f" 🔥 **🔺 UP! (前回比 +{item['epss_up_diff']:.2f}%)**"
-            if epss_max is not None and epss_max > epss_cur:
-                epss_text += f" *(最高到達: {epss_max:.2f}%)*"
-            if epss_cur >= 90:
-                epss_text += " **☣ 侵入前提で調査。徹夜だぞ**"
-            elif epss_cur >= 70:
-                epss_text += " **💣 即時パッチ適用。すぐ起きろ**"
-            elif epss_cur >= 40:
-                epss_text += " **😡 翌朝に対応。二度寝する**"
-            else:
-                epss_text += " **⚠ ここに載ってる時点でヤバいぞ。起きろ**"
-        else:
-            epss_text = "N/A"
-        lines.append(f"- **EPSS (30日悪用確率)**: {epss_text}")
-
-        # ランサムウェア悪用フラグ表示
-        rw = item.get("ransomware", "Unknown")
-        if rw == "Known":
-            lines.append("- **ランサムウェア悪用**: 🦠 **Known（悪用確認済み）**　🦠")
-
-        lines.append(f"- **KEV追加日**: {item['date_added']} (対策期限: {item['due_date']})")
-
-        # 影響製品
-        aff = item.get("affected", [])
-        if aff:
-            aff_md = "\n- " + "\n- ".join(aff[:5])
-            if len(aff) > 5:
-                rest = aff[5:]
-                rest_md = "\n".join(f"- {x}" for x in rest)
-                aff_md += (
-                    f"\n<details>\n<summary>他 {len(rest)} 件を表示</summary>\n\n"
-                    f"{rest_md}\n\n</details>"
-                )
-        else:
-            aff_md = " *(詳細未記載・一次情報を確認)*"
-        lines.append(f"### **影響製品 / バージョン**\n{aff_md}\n")
-
-        # CPE
-        lines.append(format_cpe_section(item.get("cpes", [])))
+        lines.append(f"## 🚨 {cve_id} — {vendor} {product}{header_suffix}")
+        if vuln_name:
+            lines.append(f"**{vuln_name}**")
         lines.append("")
 
-        # JVN日本語 or 英語概要
+        # 1. サマリーテーブル（重要指標を1箇所に集約して視認性向上）
+        cvss_str = f"`{item.get('cvss_score', 'N/A')}` (`{item.get('cvss_vector', '')}`)"
+        epss_str = format_epss_inline(item)
+        cwe_str = format_cwe_inline(item.get("cwes", []), cwe_dict)
+        zd_note = format_zeroday_note(item.get("date_published", ""), item.get("date_added", ""))
+        kev_str = f"`{item.get('date_added', '-')}`（対策期限: **`{item.get('due_date', '-')}`**）{zd_note}"
+        rw_str = "🦠 **Known（悪用確認済み）**" if item.get("ransomware") == "Known" else "Unknown"
+
+        lines.extend([
+            "| 項目 | 内容 |",
+            "| :--- | :--- |",
+            f"| **判定タグ** | {item.get('badges', '-')} |",
+            f"| **CVSS** | {cvss_str} |",
+            f"| **EPSS (30日悪用確率)** | {epss_str} |",
+            f"| **弱点タイプ (CWE)** | {cwe_str} |",
+            f"| **ランサムウェア悪用** | {rw_str} |",
+            f"| **KEV追加 / 期限** | {kev_str} |",
+            ""
+        ])
+
+        # 2. 概要・推奨アクション
+        lines.append("#### 📝 脆弱性の概要と推奨対応")
         jvn = item.get("jvn")
         if jvn and jvn.get("title"):
             lines.append(f"- **🇯🇵 JVN日本語タイトル**: **{jvn['title']}** ([{jvn['id']}]({jvn['link']}))")
             lines.append(f"- **🇯🇵 日本語概要**: {jvn['desc']}")
-            lines.append(f"- **🇺🇸 英語概要 (KEV)**: {item['desc']}")
+            lines.append(f"- **🇺🇸 英語概要 (KEV)**: {item.get('desc', '')}")
         else:
-            lines.append(f"- **概要 (KEV)**: {item['desc']} *(※JVN日本語未登録・自動監視中)*")
+            lines.append(f"- **概要 (KEV)**: {item.get('desc', '')} *(※JVN日本語未登録・自動監視中)*")
 
-        # CISA SSVC表示
-        ssvc = item.get("ssvc")
-        if ssvc:
-            exp = ssvc.get("Exploitation", "N/A").lower()
-            auto = ssvc.get("Automatable", "N/A").lower()
-            imp = ssvc.get("Technical Impact", "N/A").lower()
+        req_action = item.get("required_action", "").strip()
+        if req_action:
+            lines.append(f"- **🛠️ CISA推奨アクション**: {req_action}")
+        lines.append("")
 
-            ssvc_md = format_ssvc_markdown(exp, auto, imp)
+        # 3. CISA SSVC 評価
+        ssvc_md = format_ssvc_section(item.get("ssvc"))
+        if ssvc_md:
             lines.append(ssvc_md)
+            lines.append("")
 
-        # リンク表示
-        links = [
-            f"- [NVD](https://nvd.nist.gov/vuln/detail/{cve_id})",
-            f"- [CVE.org](https://www.cve.org/CVERecord?id={cve_id})"
-        ]
-        if jvn and jvn.get("link"):
-            links.insert(0, f"- [JVN iPedia]({jvn['link']})")
-        joined_links = "\n".join(links)
-        lines.append(f"### 一次情報\n{joined_links}")
+        # 4. 影響製品・CPE
+        lines.append(format_affected_and_cpe_section(item.get("affected", []), item.get("cpes", [])))
+        lines.append("")
+
+        # 5. 一次情報・アドバイザリ
+        lines.append(format_references_section(cve_id, jvn, item.get("references", []), item.get("notes", "")))
         lines.append("")
         lines.append("---")
         lines.append("")
@@ -274,18 +367,18 @@ def main():
             ym = os.path.splitext(os.path.basename(path))[0]
             target_months.append(ym)
     else:
-        if os.path.exists(DIRTY_LIST_PATH):
-            with open(DIRTY_LIST_PATH, "r", encoding="utf-8") as f:
-                target_months = json.load(f)
+        target_months = load_json(DIRTY_LIST_PATH, default=[])
 
     if not target_months:
         print("No months to render.")
         return
 
+    cwe_dict = load_json(CWE_DICT_PATH, default={})
+
     for ym in target_months:
-        month_data = load_month_data(ym)
+        month_data = load_json(os.path.join(DATA_DIR, f"{ym}.json"), default={})
         if month_data:
-            render_markdown(ym, month_data)
+            render_markdown(ym, month_data, cwe_dict)
 
 
 if __name__ == "__main__":
