@@ -27,12 +27,15 @@ NVD_API = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 JVN_API = "https://jvndb.jvn.jp/myjvn"
 
 KEYWORDS = [
-    (r"\b(rce|remote code execution)\b", "🔥 **RCE**"),
-    (r"\b(unauthenticated|without authentication|pre-auth)\b", "🔓 **Unauthenticated**"),
-    (r"\b(root|system|administrator|admin)\b", "👑 **Root/Admin**"),
-    (r"\b(zero-click|0-click)\b", "⚡ **Zero-Click**"),
+    (r"\b(rce|remote code execution)\b", "🔥 **リモートコード実行 (RCE)**"),
+    (r"\b(unauthenticated|without authentication|pre-auth)\b", "🔓 **認証不要**"),
+    (r"\b(root|system|administrator|admin)\b", "👑 **管理者権限奪取**"),
+    (r"\b(zero-click|0-click)\b", "⚡ **ゼロクリック**"),
 ]
 
+FALLBACK_BADGE = "💥 **リモートからの高権限悪用 (AV:N/PR:N)**"
+TRIAGE_BADGE = "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+RANSOMWARE_BADGE = "🦠 **ランサムウェア悪用確認**"
 
 def create_cached_session():
     """URLパターンごとに有効期限を分けたHTTPキャッシュセッションを作成"""
@@ -301,8 +304,16 @@ def extract_badges(text):
     for pattern, label in KEYWORDS:
         if re.search(pattern, text, re.IGNORECASE):
             badges.append(label)
-    return " ".join(badges)
+    return badges
 
+def update_badge(badges: list, new_badge: str) -> bool:
+    """重複を防ぎつつバッジを追加し、フォールバックバッジがあれば外す"""
+    if new_badge in badges:
+        return False
+    if FALLBACK_BADGE in badges and new_badge != FALLBACK_BADGE:
+        badges.remove(FALLBACK_BADGE)
+    badges.append(new_badge)
+    return True
 
 def load_month_data(ym):
     path = os.path.join(DATA_DIR, f"{ym}.json")
@@ -385,8 +396,23 @@ def main():
 
             desc = vuln.get("shortDescription", "")
             name = vuln.get("vulnerabilityName", "")
-            badges = extract_badges(f"{name} {desc}")
+
             ransomware_use = vuln.get("knownRansomwareCampaignUse", "Unknown")
+
+            # バッジ組み立て処理
+            badges = extract_badges(f"{name} {desc}")
+ 
+            # トリアージフラグが立っていたらトリアージバッジを追加
+            if triage_required:
+                badges.append(TRIAGE_BADGE)
+
+            # ランサムウェアバッジ追加
+            if ransomware_use == "Known":
+                badges.append(RANSOMWARE_BADGE)
+
+            # 何も該当しなければフォールバックバッジを追加
+            if not len(badges):
+                badges.append(FALLBACK_BADGE)
 
             month_data[cve_id] = {
                 "cve_id": cve_id,
@@ -401,7 +427,7 @@ def main():
                 "assigner": extra_meta.get("assigner", ""),
                 "date_published": extra_meta.get("date_published", ""),
                 "date_updated": extra_meta.get("date_updated", ""),
-                "badges": badges if badges else ("🔬 BOD 26-04 Triage Required" if triage_required else "💥 Full Compromise (AV:N/PR:N)"),
+                "badges": badges,
                 "cvss_score": score,
                 "cvss_vector": vec_str,
                 "all_vectors": [{"vector": v, "score": s} for v, s in vectors],
@@ -451,6 +477,7 @@ def main():
                 existing["ransomware"] = cur_ransomware
                 updated = True
                 if cur_ransomware == "Known":
+                    update_badge(existing["badges"], RANSOMWARE_BADGE)
                     important_update = True
                     print(f"[RANSOMWARE KNOWN] {cve_id}")
 
@@ -479,6 +506,7 @@ def main():
                     existing["ssvc"] = ssvc_info
                     existing["bod_triage"] = needs_bod_triage(ssvc_info)  # ← 追加
                     if existing["bod_triage"]:
+                        update_badge(existing["badges"], TRIAGE_BADGE)
                         important_update = True
                     updated = True
                     print(f"[SSVC ADDED] {cve_id}")
