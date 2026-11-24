@@ -129,7 +129,7 @@ def format_ssvc_section(ssvc: dict | None) -> str:
     imp_title, imp_desc = SSVC_DETAILS["Technical Impact"].get(imp, ("技術的影響：不明", "情報なし"))
 
     return (
-        "#### 🛡️ CISA SSVC 優先度評価\n"
+        "### 🛡️ CISA SSVC 優先度評価\n"
         f"> {summary}\n\n"
         f"- **Exploitation `{exp}`**（{exp_title}）: {exp_desc}\n"
         f"- **Automatable `{auto}`**（{auto_title}）: {auto_desc}\n"
@@ -139,7 +139,7 @@ def format_ssvc_section(ssvc: dict | None) -> str:
 
 def format_affected_and_cpe_section(affected: list[str], cpes: list[str], max_cpe_rows: int = 8) -> str:
     """影響製品(affected)とCPEテーブルをコンパクトに統合して表示する"""
-    blocks = ["#### 📦 影響製品・バージョン"]
+    blocks = ["### 📦 影響製品・バージョン"]
 
     if affected:
         shown = affected[:5]
@@ -238,7 +238,7 @@ def format_references_section(cve_id: str, jvn: dict | None, references: list[di
 
     links.extend(advisory_links[:5])
 
-    lines = ["#### 🔗 一次情報・アドバイザリ", *links]
+    lines = ["### 🔗 一次情報・アドバイザリ", *links]
     if other_links:
         lines.append("")
         lines.append("<details>")
@@ -260,6 +260,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
     )
 
     rw_count = sum(1 for x in items if x.get("ransomware") == "Known")
+    triage_count = sum(1 for x in items if x.get("bod_triage"))
 
     lines = [
         "---",
@@ -269,7 +270,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
         "draft: false",
         "---",
         "",
-        f"最終巡回チェック: `{NOW.strftime('%Y-%m-%d %H:%M JST')}` ｜ 対象: **全 {len(items)} 件**（うちランサムウェア悪用: **{rw_count} 件**）",
+        f"最終巡回チェック: `{NOW.strftime('%Y-%m-%d %H:%M JST')}` ｜ 対象: **全 {len(items)} 件**（うち要トリアージ: **{triage_count} 件** / ランサムウェア悪用: **{rw_count} 件**）",
         "",
         "---",
         ""
@@ -283,8 +284,10 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
 
         # 見出しバッジ
         title_badges = []
+        if item.get("bod_triage"):
+            title_badges.append("🔬 要フォレンジック")
         if item.get("ransomware") == "Known":
-            title_badges.append("🦠 ランサムウェア悪用")
+            title_badges.append("🦠 ランサム繁殖")
         if item.get("epss_up_diff", 0) >= 5.0:
             title_badges.append(f"🔺 UP! (+{item['epss_up_diff']:.1f}%)")
         if item.get("jvn_just_added"):
@@ -297,6 +300,13 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
         lines.append("")
 
         # 1. サマリーテーブル（重要指標を1箇所に集約して視認性向上）
+        badges_list = item.get("badges", [])
+        badges_display = " / ".join(badges_list) if badges_list else "-"
+        triage_str = (
+            "🔬 **必要（BOD 26-04: パッチ前にログ保全・侵害調査を実施）**"
+            if item.get("bod_triage")
+            else "不要（通常の期限内パッチ適用で対応）"
+        )
         cvss_str = f"`{item.get('cvss_score', 'N/A')}` (`{item.get('cvss_vector', '')}`)"
         epss_str = format_epss_inline(item)
         cwe_str = format_cwe_inline(item.get("cwes", []), cwe_dict)
@@ -307,7 +317,8 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
         lines.extend([
             "| 項目 | 内容 |",
             "| :--- | :--- |",
-            f"| **判定タグ** | {item.get('badges', '-')} |",
+            f"| **判定タグ** | {badges_display} |",
+            f"| **BOD 26-04 トリアージ** | {triage_str} |",
             f"| **CVSS** | {cvss_str} |",
             f"| **EPSS (30日悪用確率)** | {epss_str} |",
             f"| **弱点タイプ (CWE)** | {cwe_str} |",
@@ -317,7 +328,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
         ])
 
         # 2. 概要・推奨アクション
-        lines.append("#### 📝 脆弱性の概要と推奨対応")
+        lines.append("### 📝 脆弱性の概要と推奨対応")
         jvn = item.get("jvn")
         if jvn and jvn.get("title"):
             lines.append(f"- **🇯🇵 JVN日本語タイトル**: **{jvn['title']}** ([{jvn['id']}]({jvn['link']}))")
