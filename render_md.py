@@ -75,20 +75,29 @@ def format_epss_inline(item: dict) -> str:
         return "N/A"
 
     epss_max = item.get("epss_max")
+    epss_pct = item.get("percentile")
     diff = item.get("epss_up_diff", 0)
 
     text = f"**{epss_cur:.2f}%**"
+    if epss_pct is not None:
+        top_pct = max(0.1, round(100.0 - epss_pct, 1))
+        text += f"（CVE全体の上位 **{top_pct:.1f}%** のヤバさ）"
     if diff >= 5.0:
         text += f" 🔥 **🔺 UP! (+{diff:.2f}%)**"
     if epss_max is not None and epss_max > epss_cur:
         text += f" *(最高: {epss_max:.2f}%)*"
 
-    if epss_cur >= 90:
+    # パーセンタイルがNoneの場合の安全策
+    pct = epss_pct if epss_pct is not None else 0.0
+
+    # スコア（確率）とパーセンタイル（相対順位）のハイブリッド判定
+    if epss_cur >= 90.0 or pct >= 99.5:
         text += " — **☣ 侵入前提で調査。徹夜だぞ**"
-    elif epss_cur >= 70:
+    elif epss_cur >= 70.0 or pct >= 98.0:
         text += " — **💣 即時パッチ適用。すぐ起きろ**"
     else:
         text += " — **⚠ ここに載ってる時点でヤバいぞ。起きろ**"
+
     return text
 
 
