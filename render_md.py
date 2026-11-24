@@ -87,8 +87,6 @@ def format_epss_inline(item: dict) -> str:
         text += " — **☣ 侵入前提で調査。徹夜だぞ**"
     elif epss_cur >= 70:
         text += " — **💣 即時パッチ適用。すぐ起きろ**"
-    elif epss_cur >= 40:
-        text += " — **😡 翌朝に対応。二度寝する**"
     else:
         text += " — **⚠ ここに載ってる時点でヤバいぞ。起きろ**"
     return text
