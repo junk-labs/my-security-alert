@@ -329,10 +329,14 @@ def get_epss_score(cve_id):
     try:
         data, _ = fetch_json(f"{EPSS_API}?cve={cve_id}")
         if data.get("data"):
-            return round(float(data["data"][0]["epss"]) * 100, 2)
+            row = data["data"][0]
+            epss_val = round(float(row["epss"]) * 100, 2)
+            pct_val = round(float(row["percentile"]) * 100, 1)
+            return epss_val, pct_val
     except Exception:
         pass
-    return None
+    return None, None
+
 
 
 def get_jvn_info(cve_id):
@@ -459,7 +463,7 @@ def main():
             else:
                 vec_str, score = "N/A", "N/A"
 
-            epss_cur = get_epss_score(cve_id)
+            epss_cur, epss_pct  = get_epss_score(cve_id)
             jvn_info = get_jvn_info(cve_id)
             pocs = get_github_pocs(cve_id)
 
@@ -506,6 +510,7 @@ def main():
                 "epss": epss_cur,
                 "epss_max": epss_cur,
                 "epss_up_diff": 0.0,
+                "percentile": epss_pct,
                 "affected": affected_list,
                 "cpes": cpes_found,
                 "cwes": merged_cwes,
@@ -526,7 +531,7 @@ def main():
             important_update = False
             existing["jvn_just_added"] = False
 
-            epss_cur = get_epss_score(cve_id)
+            epss_cur, epss_pct = get_epss_score(cve_id)
             old_epss = existing.get("epss")
             if epss_cur is not None:
                 if old_epss is not None:
@@ -536,10 +541,11 @@ def main():
                         important_update = True
                         print(f"[EPSS SURGE] {cve_id}: {old_epss}% -> {epss_cur}%")
 
-                if epss_cur != old_epss:
+                if epss_cur != old_epss or existing.get("percentile") != epss_pct:
                     existing["epss"] = epss_cur
                     old_max = existing.get("epss_max") or 0.0
                     existing["epss_max"] = max(old_max, epss_cur)
+                    existing["percentile"] = epss_pct
                     updated = True
 
             cur_ransomware = vuln.get("knownRansomwareCampaignUse", "Unknown")
