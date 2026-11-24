@@ -1,4 +1,90 @@
 {
+  "CVE-2026-133968": {
+    "cve_id": "CVE-2026-133968",
+    "vendor": "Project MONAI",
+    "product": "MONAI Label",
+    "vulnerability_name": "Project MONAI MONAI Label Path Traversal Vulnerability",
+    "date_added": "2026-11-23",
+    "due_date": "2026-11-26",
+    "desc": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94 ; https://github.com/Project-MONAI/MONAILabel/pull/1915 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
+    "assigner": "mitre",
+    "date_published": "2026-11-20T18:31:38.363Z",
+    "date_updated": "2026-11-23T21:59:27.122Z",
+    "badges": [
+      "🔥 **リモートコード実行 (RCE)**",
+      "🔓 **認証不要**",
+      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+    ],
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "all_vectors": [
+      {
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "score": 9.8
+      }
+    ],
+    "ransomware": "Unknown",
+    "ssvc": {
+      "Exploitation": "active",
+      "Automatable": "yes",
+      "Technical Impact": "total"
+    },
+    "bod_triage": true,
+    "epss": 3.66,
+    "epss_max": 3.66,
+    "epss_up_diff": 0.0,
+    "affected": [
+      "Project-MONIA MONAI Label (`0 〜 < 0.8.6`)"
+    ],
+    "cpes": [],
+    "cwes": [
+      "CWE-24"
+    ],
+    "references": [
+      {
+        "url": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94",
+        "tags": []
+      },
+      {
+        "url": "https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.6",
+        "tags": []
+      },
+      {
+        "url": "https://github.com/Project-MONAI/MONAILabel/pull/1915",
+        "tags": []
+      },
+      {
+        "url": "https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382",
+        "tags": []
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133968",
+        "tags": [
+          "government-resource"
+        ]
+      },
+      {
+        "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
+        "tags": []
+      }
+    ],
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "cveForge/CVE-2026-133968",
+        "url": "https://github.com/cveForge/CVE-2026-133968",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-11-23",
+        "desc": "MONAI Label Path Traversal to RCE"
+      }
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
+  },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
     "vendor": "Apache",
@@ -77,34 +163,18 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "Yanixos/APACHE-CVE-2026-129448",
         "url": "https://github.com/Yanixos/APACHE-CVE-2026-129448",
         "stars": 15,
+        "forks": 4,
+        "created_at": "2026-11-18",
         "desc": "CVE-2026-129448 Apache Roller XML-RPC deserialization : PoC, scanner, exploit, lab"
-      },
-      {
-        "name": "foxcornlab/apache-roller-scanner",
-        "url": "https://github.com/foxcornlab/apache-roller-scanner",
-        "stars": 0,
-        "desc": "Detection-only triage for Apache Roller CVE-2026-129448 / CVE-2026-82384 (CVSS 9.8, actively exploited) — unauthenticated XML-RPC deserialization RCE. Grades Roller 4.0.0-6.1.5 vs the 6.1.6 fix, probes the endpoint with a benign call, reads local web.xml mitigations. No payloads."
-      },
-      {
-        "name": "evenomn/CVE-2026-129448",
-        "url": "https://github.com/evenomn/CVE-2026-129448",
-        "stars": 0,
-        "desc": ""
-      },
-      {
-        "name": "cveForge/CVE-2026-129448",
-        "url": "https://github.com/cveForge/CVE-2026-129448",
-        "stars": 0,
-        "desc": "Apache Roller pre-auth XML-RPC Java deserialization remote code execution via ex:serializable extension"
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-123890": {
     "cve_id": "CVE-2026-123890",
@@ -206,58 +276,34 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "dinosn/CVE-2026-123890",
         "url": "https://github.com/dinosn/CVE-2026-123890",
         "stars": 9,
+        "forks": 3,
+        "created_at": "2026-11-23",
         "desc": "PoC for CVE-2026-123890: unauthenticated SRP-6a session-key disclosure in VMware vCenter vmdird DCE/RPC (TCP 2012). Bind -> rpc_srp_verifier new -> get_session_key -> K leaked without password; optional verify_session completes an administrator@vsphere.local session."
       },
       {
         "name": "Sable-Research/CVE-2026-123890-Research",
         "url": "https://github.com/Sable-Research/CVE-2026-123890-Research",
         "stars": 3,
+        "forks": 0,
+        "created_at": "2026-11-21",
         "desc": "Research notes and defensive analysis for CVE-2026-123890 (VMware vCenter Server authentication bypass). Includes root cause, impact, remediation, and detection guidance."
-      },
-      {
-        "name": "Cyber-BansalAI/vmware-vcenter-2026",
-        "url": "https://github.com/Cyber-BansalAI/vmware-vcenter-2026",
-        "stars": 0,
-        "desc": "Indicators and a read-only hunt guide for VMware vCenter CVE-2026-123890, from Google's report. One source, not tested, will go stale. Check the dates."
-      },
-      {
-        "name": "Quaerendir/cve-2026-123890-audit",
-        "url": "https://github.com/Quaerendir/cve-2026-123890-audit",
-        "stars": 0,
-        "desc": "Read-only exposure check for VMware vCenter CVE-2026-123890 (VMSA-2026-0009)"
-      },
-      {
-        "name": "3tternp/vcenter-cve-2026-123890-check",
-        "url": "https://github.com/3tternp/vcenter-cve-2026-123890-check",
-        "stars": 0,
-        "desc": ""
       },
       {
         "name": "foxcornlab/vmware-vcenter-scanner",
         "url": "https://github.com/foxcornlab/vmware-vcenter-scanner",
         "stars": 0,
+        "forks": 2,
+        "created_at": "2026-11-21",
         "desc": "Detection-only triage for VMware vCenter CVE-2026-123890 (CVSS 9.8, VMSA-2026-0009, CISA KEV) — unauthenticated vmdir auth bypass exploited as a zero-day since Sept 2026. Grades versions against fixed builds 9.1.1.0200 / 9.0.2.0200 / 8.0 U3m and hunts BONESAW IOCs in local logs."
-      },
-      {
-        "name": "PARTSI14/armory-castle-vcenter-detections",
-        "url": "https://github.com/PARTSI14/armory-castle-vcenter-detections",
-        "stars": 0,
-        "desc": "Detection engineering for the Armory Castle vCenter zero-day (CVE-2026-123890, Nov 2026): 13 Sigma rules + Splunk SPL, ATT&CK v20.1 layer, hunting & hardening checklist for vSphere."
-      },
-      {
-        "name": "cveForge/CVE-2026-123890",
-        "url": "https://github.com/cveForge/CVE-2026-123890",
-        "stars": 0,
-        "desc": "VMware vCenter Server vmdir SRP-6a session-key disclosure leading to authentication bypass"
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -271,7 +317,7 @@
     "notes": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-76466",
     "assigner": "cisco",
     "date_published": "2026-10-21T16:14:19.225Z",
-    "date_updated": "2026-11-21T04:55:17.366Z",
+    "date_updated": "2026-11-23T22:41:19.035Z",
     "badges": [
       "🔓 **認証不要**",
       "👑 **管理者権限奪取**",
@@ -324,34 +370,18 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "dinosn/cve-2026-76466",
         "url": "https://github.com/dinosn/cve-2026-76466",
         "stars": 9,
+        "forks": 5,
+        "created_at": "2026-11-05",
         "desc": "CVE-2026-76466: Cisco Expressway cluster database root RCE (CVSS 9.8) — Python exploit and fleet detector"
-      },
-      {
-        "name": "wa6n3r/cve-2026-76466",
-        "url": "https://github.com/wa6n3r/cve-2026-76466",
-        "stars": 0,
-        "desc": "CVE-2026-76466 - Cisco Expressway root RCE exploit with a console pwnfx starfield animation. Author: wa6n3r"
-      },
-      {
-        "name": "foxcornlab/cisco-expressway-scanner",
-        "url": "https://github.com/foxcornlab/cisco-expressway-scanner",
-        "stars": 0,
-        "desc": "Detection-only triage for Cisco Expressway CVE-2026-76466 (CVSS 9.8, unauthenticated root RCE, CISA KEV 2026-11-20). Grades versions against X15.5.20, probes the cluster ports, hunts F6 IOCs in erlang.log."
-      },
-      {
-        "name": "cveForge/CVE-2026-76466",
-        "url": "https://github.com/cveForge/CVE-2026-76466",
-        "stars": 0,
-        "desc": "Cisco Expressway Series / TelePresence VCS hard-coded credentials allowing unauthenticated root access"
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2024-10441": {
     "cve_id": "CVE-2024-10441",
@@ -432,28 +462,26 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "SHIFox8/synology-dsm-vuln-scanner",
         "url": "https://github.com/SHIFox8/synology-dsm-vuln-scanner",
         "stars": 4,
+        "forks": 0,
+        "created_at": "2026-10-30",
         "desc": "Detection-only vulnerability scanner for Synology DSM — CVE-2024-10441 (SA-24:20, ransomware-exploited) and CVE-2026-13684/13639 (SA-26:13). Read-only fingerprinting, no exploits. Python 3.9+, zero dependencies."
       },
       {
         "name": "Ntn10/cve-2024-10441-synology-rce",
         "url": "https://github.com/Ntn10/cve-2024-10441-synology-rce",
         "stars": 1,
+        "forks": 1,
+        "created_at": "2026-10-25",
         "desc": "Writeup y PoC educativo de CVE-2024-10441 (RCE pre-auth como root en Synology DSM via synoplugind). CVE ya parcheado; uso autorizado/defensivo."
-      },
-      {
-        "name": "cveForge/CVE-2024-10441",
-        "url": "https://github.com/cveForge/CVE-2024-10441",
-        "stars": 0,
-        "desc": "Synology DiskStation Manager improper output encoding in system plugin service leading to unauthenticated remote code execution"
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-90817": {
     "cve_id": "CVE-2026-90817",
@@ -516,52 +544,34 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "murrez/CVE-2026-90817",
         "url": "https://github.com/murrez/CVE-2026-90817",
         "stars": 2,
+        "forks": 0,
+        "created_at": "2026-09-21",
         "desc": "Unauth REDCap RCE (CVE-2026-90817) mass check PoC — requires public survey hash for full validation."
-      },
-      {
-        "name": "yulisec/CVE-2026-90817",
-        "url": "https://github.com/yulisec/CVE-2026-90817",
-        "stars": 1,
-        "desc": ""
       },
       {
         "name": "securifera/CVE-2026-90817",
         "url": "https://github.com/securifera/CVE-2026-90817",
         "stars": 1,
+        "forks": 0,
+        "created_at": "2026-10-01",
         "desc": "REDCap DataImport RCE"
       },
       {
-        "name": "ExDev994/CVE-2026-90817",
-        "url": "https://github.com/ExDev994/CVE-2026-90817",
-        "stars": 0,
+        "name": "yulisec/CVE-2026-90817",
+        "url": "https://github.com/yulisec/CVE-2026-90817",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-09-24",
         "desc": ""
-      },
-      {
-        "name": "Farih123/CVE-2026-90817",
-        "url": "https://github.com/Farih123/CVE-2026-90817",
-        "stars": 0,
-        "desc": ""
-      },
-      {
-        "name": "ctsit/redcap_cve_2026_90817_scan",
-        "url": "https://github.com/ctsit/redcap_cve_2026_90817_scan",
-        "stars": 0,
-        "desc": "A read-only, passive scanner that checks a REDCap host for exposure to and compromise by **CVE-2026-90817** — the unauthenticated survey-endpoint remote-code-execution flaw abused by the XMRig cryptomining campaign documented by Palo Alto Unit 42"
-      },
-      {
-        "name": "cveForge/CVE-2026-90817",
-        "url": "https://github.com/cveForge/CVE-2026-90817",
-        "stars": 0,
-        "desc": "Vanderbilt REDCap unauthenticated PHP code injection via survey routing endpoint leading to remote code execution"
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -634,40 +644,26 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
-      {
-        "name": "fixedbyreboot/CVE-2026-90436-POC",
-        "url": "https://github.com/fixedbyreboot/CVE-2026-90436-POC",
-        "stars": 2,
-        "desc": "POC for CVE-2026-90436 - unauthenticated remote class instantiation in Apache Axis 1.x via SOAP fault exceptionName, bypassing configured auth handlers. EOL software, no fix exists."
-      },
       {
         "name": "dinosn/axis-cve-2026-90436-lab-poc",
         "url": "https://github.com/dinosn/axis-cve-2026-90436-lab-poc",
         "stars": 2,
+        "forks": 0,
+        "created_at": "2026-11-17",
         "desc": "CVE-2026-90436 Apache Axis 1.x SOAP-fault unsafe reflection: Docker lab + PoC. Unauthenticated class instantiation/static-init on stock Axis 1.4, fires on any URL incl. undeployed services; stock impact = file create/truncate + DNS oracle; RCE needs an app gadget (Spring CPAC)."
       },
       {
-        "name": "foxcornlab/confluence-axis-scanner",
-        "url": "https://github.com/foxcornlab/confluence-axis-scanner",
-        "stars": 0,
-        "desc": "Detection-only triage for Atlassian Confluence Data Center CVE-2026-90436 (Apache Axis 1.x unauthenticated RCE, CVSS 9.8) — version grading plus Remote API endpoint probe. No payloads."
-      },
-      {
-        "name": "evenomn/CVE-2026-90436",
-        "url": "https://github.com/evenomn/CVE-2026-90436",
-        "stars": 0,
-        "desc": ""
-      },
-      {
-        "name": "cveForge/CVE-2026-90436",
-        "url": "https://github.com/cveForge/CVE-2026-90436",
-        "stars": 0,
-        "desc": "Apache Axis 1.x AdminService unsafe reflection and SOAP fault deserialization leading to unauthenticated remote code execution"
+        "name": "fixedbyreboot/CVE-2026-90436-POC",
+        "url": "https://github.com/fixedbyreboot/CVE-2026-90436-POC",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-11-10",
+        "desc": "POC for CVE-2026-90436 - unauthenticated remote class instantiation in Apache Axis 1.x via SOAP fault exceptionName, bypassing configured auth handlers. EOL software, no fix exists."
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-114713": {
     "cve_id": "CVE-2026-114713",
@@ -742,34 +738,18 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "Sable-Research/CVE-2026-114713",
         "url": "https://github.com/Sable-Research/CVE-2026-114713",
         "stars": 2,
+        "forks": 0,
+        "created_at": "2026-11-14",
         "desc": "Research on CVE-2026-114713 — UnrealIRCd labeled-response module: unescaped IRCv3 label tag allows any user to inject server-to-server commands with full server authority (CWE-140). Actively exploited, CISA KEV."
-      },
-      {
-        "name": "foxcornlab/unrealircd-scanner",
-        "url": "https://github.com/foxcornlab/unrealircd-scanner",
-        "stars": 0,
-        "desc": "Detection-only triage for UnrealIRCd CVE-2026-114713 (CVSS 8.6, CISA KEV 2026-11-13, actively exploited): IRCv3 label newline injection, fixed in 6.2.7.1 / hot-patch bundle-20261107. Grades versions from the server banner, local install, or inventory."
-      },
-      {
-        "name": "fixedbyreboot/CVE-2026-114713-POC",
-        "url": "https://github.com/fixedbyreboot/CVE-2026-114713-POC",
-        "stars": 0,
-        "desc": "POC for CVE-2026-114713 - IRCv3 label-tag injection in UnrealIRCd escalating an unprivileged client message to server-to-server command authority on linked-server networks. Vulnerable 6.2.7 vs fixed 6.2.7.1 controls included."
-      },
-      {
-        "name": "cveForge/CVE-2026-114713",
-        "url": "https://github.com/cveForge/CVE-2026-114713",
-        "stars": 0,
-        "desc": "PoC for CVE-2026-114713 — UnrealIRCd Buffer Over-Read"
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-116606": {
     "cve_id": "CVE-2026-116606",
@@ -841,22 +821,18 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "watchtowrlabs/watchTowr-vs-Barracuda-RCE-CVE-2026-116606-CVE-2026-111560",
         "url": "https://github.com/watchtowrlabs/watchTowr-vs-Barracuda-RCE-CVE-2026-116606-CVE-2026-111560",
         "stars": 4,
+        "forks": 1,
+        "created_at": "2026-11-03",
         "desc": ""
-      },
-      {
-        "name": "cveForge/CVE-2026-116606",
-        "url": "https://github.com/cveForge/CVE-2026-116606",
-        "stars": 0,
-        "desc": "PoC for CVE-2026-116606 — Barracuda ESG Authentication Bypass"
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-125350": {
     "cve_id": "CVE-2026-125350",
@@ -919,40 +895,34 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "Frostmoon39206/CVE-2026-125350-PoC",
         "url": "https://github.com/Frostmoon39206/CVE-2026-125350-PoC",
         "stars": 5,
+        "forks": 3,
+        "created_at": "2026-11-10",
         "desc": "Technical analysis and skeleton PoC for CVE-2026-125350 (Chrome XML UAF)"
       },
       {
         "name": "TJT001/CVE-2026-125350-PoC",
         "url": "https://github.com/TJT001/CVE-2026-125350-PoC",
         "stars": 1,
+        "forks": 1,
+        "created_at": "2026-11-11",
         "desc": "Google Chrome XSLT pattern-cache Use-After-Free (CVE-2026-125350) crash PoC — affected < 157.0.8103.50"
       },
       {
         "name": "ashrafzaryouh/CVE-2026-125350",
         "url": "https://github.com/ashrafzaryouh/CVE-2026-125350",
         "stars": 0,
+        "forks": 1,
+        "created_at": "2026-11-10",
         "desc": "CVE-2026-125350"
-      },
-      {
-        "name": "al4n4n/CVE-2026-125350",
-        "url": "https://github.com/al4n4n/CVE-2026-125350",
-        "stars": 0,
-        "desc": "Moved to al4n4n/achilles-heel: https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-125350"
-      },
-      {
-        "name": "cveForge/CVE-2026-125350",
-        "url": "https://github.com/cveForge/CVE-2026-125350",
-        "stars": 0,
-        "desc": "PoC for CVE-2026-125350 — Google Chrome XML use-after-free in renderer (CVSS 8.8, Chrome < 157.0.8103.50, KEV)"
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-102895": {
     "cve_id": "CVE-2026-102895",
@@ -1035,16 +1005,18 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "fixedbyreboot/CVE-2026-102895-POC",
         "url": "https://github.com/fixedbyreboot/CVE-2026-102895-POC",
         "stars": 0,
+        "forks": 0,
+        "created_at": "2026-11-14",
         "desc": "POC for CVE-2026-102895 + CVE-2026-102894 - authentication bypass pair in GPUStack: default loopback-source trust promotes unauthenticated requests to admin, plus unverified SAML callback takeover. KEV-listed. Vulnerable vs fixed controls included."
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
@@ -1176,310 +1148,154 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "gabrielunknown/CVE-2026-123158_SSHole",
         "url": "https://github.com/gabrielunknown/CVE-2026-123158_SSHole",
         "stars": 11,
+        "forks": 5,
+        "created_at": "2026-11-05",
         "desc": "CVE-2026-123158 SSHole — OpenSSH authentication bypass via musl crypt() overflow on Alpine Linux (Exploit PoC)"
       },
       {
         "name": "Maalfer/CVE-2026-123158",
         "url": "https://github.com/Maalfer/CVE-2026-123158",
         "stars": 5,
+        "forks": 1,
+        "created_at": "2026-11-06",
         "desc": "Exploit para explotar la vulnerabilidad CVE-2026-123158 (conocida como sshole)."
       },
       {
         "name": "ersinkoc/sshole-check",
         "url": "https://github.com/ersinkoc/sshole-check",
         "stars": 3,
+        "forks": 1,
+        "created_at": "2026-11-05",
         "desc": "Audit & interim mitigation for CVE-2026-123158 (*SSHole) — OpenSSH password bypass on musl/Alpine — across Docker containers, images and host"
-      },
-      {
-        "name": "zanarelkov/CVE-2026-123158_SSHole_PoC",
-        "url": "https://github.com/zanarelkov/CVE-2026-123158_SSHole_PoC",
-        "stars": 3,
-        "desc": "CVE-2026-123158 SSHole PoC"
       },
       {
         "name": "gotr00t0day/CVE-2026-123158",
         "url": "https://github.com/gotr00t0day/CVE-2026-123158",
         "stars": 3,
+        "forks": 0,
+        "created_at": "2026-11-18",
         "desc": "SSHole - OpenSSH Auth Bypass"
       },
       {
-        "name": "coboliqcom/cve-2026-123158-sshole-safe-rust",
-        "url": "https://github.com/coboliqcom/cve-2026-123158-sshole-safe-rust",
-        "stars": 2,
-        "desc": ""
+        "name": "zanarelkov/CVE-2026-123158_SSHole_PoC",
+        "url": "https://github.com/zanarelkov/CVE-2026-123158_SSHole_PoC",
+        "stars": 3,
+        "forks": 0,
+        "created_at": "2026-11-12",
+        "desc": "CVE-2026-123158 SSHole PoC"
       },
       {
         "name": "akarkode/alpine-openssh-sshole-auth-bypass",
         "url": "https://github.com/akarkode/alpine-openssh-sshole-auth-bypass",
         "stars": 2,
+        "forks": 0,
+        "created_at": "2026-11-06",
         "desc": "Vulnerability research, PoC reproduction lab, and technical analysis for Alpine Linux OpenSSH authentication bypass (CVE-2026-123158 / sshole)"
       },
       {
-        "name": "ashrafzaryouh/CVE-2026-123158",
-        "url": "https://github.com/ashrafzaryouh/CVE-2026-123158",
-        "stars": 1,
-        "desc": "CVE-2026-123158"
-      },
-      {
-        "name": "rothoma2/cve-2026-123158-sshole",
-        "url": "https://github.com/rothoma2/cve-2026-123158-sshole",
-        "stars": 1,
-        "desc": "Scanner CVE-2026-123158 *SSHHole"
+        "name": "coboliqcom/cve-2026-123158-sshole-safe-rust",
+        "url": "https://github.com/coboliqcom/cve-2026-123158-sshole-safe-rust",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-11-05",
+        "desc": ""
       },
       {
         "name": "HackSpeak/CVE-2026-123158",
         "url": "https://github.com/HackSpeak/CVE-2026-123158",
         "stars": 1,
+        "forks": 1,
+        "created_at": "2026-11-06",
         "desc": "OpenSSH + musl password authentication bypass (sshole) checker: local precondition audit + remote verification; for authorized testing"
+      },
+      {
+        "name": "ashrafzaryouh/CVE-2026-123158",
+        "url": "https://github.com/ashrafzaryouh/CVE-2026-123158",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-11-05",
+        "desc": "CVE-2026-123158"
+      },
+      {
+        "name": "LaMambaKukun/Hack-The-Box-Sherlock-SSHole-",
+        "url": "https://github.com/LaMambaKukun/Hack-The-Box-Sherlock-SSHole-",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-16",
+        "desc": "Análisis de Vulnerabilidad sshole (CVE-2026-123158) y Resolución Forense — Sherlock: SSHole"
+      },
+      {
+        "name": "Avi99999/sshhole-scanner",
+        "url": "https://github.com/Avi99999/sshhole-scanner",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-13",
+        "desc": "A scanner which detects CVE-2026-123158"
+      },
+      {
+        "name": "Galaxy-sc/CVE-2026-123158",
+        "url": "https://github.com/Galaxy-sc/CVE-2026-123158",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-08",
+        "desc": ""
+      },
+      {
+        "name": "MikeCase/check-sshole",
+        "url": "https://github.com/MikeCase/check-sshole",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-07",
+        "desc": "Read-only exposure and compromise check for CVE-2026-123158, the musl-only OpenSSH password-auth bypass"
       },
       {
         "name": "Hel1um17/sshole-bypass-openssh-password",
         "url": "https://github.com/Hel1um17/sshole-bypass-openssh-password",
         "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-06",
         "desc": "sshole漏洞复现，CVE-2026-123158"
       },
       {
         "name": "crash00xd/CVE-2026-123158_SSHRole_PoC",
         "url": "https://github.com/crash00xd/CVE-2026-123158_SSHRole_PoC",
         "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-06",
         "desc": "Prova de conceito para exploração da vulnerabilidade CVE-2026-123158."
       },
       {
         "name": "halilkirazkaya/CVE-2026-123158",
         "url": "https://github.com/halilkirazkaya/CVE-2026-123158",
         "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-06",
         "desc": "sshole (CVE-2026-123158): OpenSSH password bypass on alpine Linux"
       },
       {
-        "name": "MikeCase/check-sshole",
-        "url": "https://github.com/MikeCase/check-sshole",
+        "name": "rothoma2/cve-2026-123158-sshole",
+        "url": "https://github.com/rothoma2/cve-2026-123158-sshole",
         "stars": 1,
-        "desc": "Read-only exposure and compromise check for CVE-2026-123158, the musl-only OpenSSH password-auth bypass"
-      },
-      {
-        "name": "Galaxy-sc/CVE-2026-123158",
-        "url": "https://github.com/Galaxy-sc/CVE-2026-123158",
-        "stars": 1,
-        "desc": ""
-      },
-      {
-        "name": "Avi99999/sshhole-scanner",
-        "url": "https://github.com/Avi99999/sshhole-scanner",
-        "stars": 1,
-        "desc": "A scanner which detects CVE-2026-123158"
-      },
-      {
-        "name": "LaMambaKukun/Hack-The-Box-Sherlock-SSHole-",
-        "url": "https://github.com/LaMambaKukun/Hack-The-Box-Sherlock-SSHole-",
-        "stars": 1,
-        "desc": "Análisis de Vulnerabilidad sshole (CVE-2026-123158) y Resolución Forense — Sherlock: SSHole"
-      },
-      {
-        "name": "The-DevOps-Daily/alpine-sshd-check",
-        "url": "https://github.com/The-DevOps-Daily/alpine-sshd-check",
-        "stars": 0,
-        "desc": "Read-only check for CVE-2026-123158: is your Alpine sshd affected by the password authentication bypass, fixed, or still running the old daemon? Tested on Alpine 3.21 to 3.24 and edge."
-      },
-      {
-        "name": "ansonhsu-ai/sshhole-cve-2026-123158-ste",
-        "url": "https://github.com/ansonhsu-ai/sshhole-cve-2026-123158-ste",
-        "stars": 0,
-        "desc": ""
-      },
-      {
-        "name": "techtaek77/sshole-guide",
-        "url": "https://github.com/techtaek77/sshole-guide",
-        "stars": 0,
-        "desc": "OpenSSH sshole(CVE-2026-123158) 알파인 sshd 점검을 벨로키와 쉽게 보기"
-      },
-      {
-        "name": "techdevfun/alpinegate",
-        "url": "https://github.com/techdevfun/alpinegate",
-        "stars": 0,
-        "desc": "Find which images and containers run a vulnerable Alpine + OpenSSH combination (CVE-2026-123158) — five-condition check, zero network, first-hour playbook."
-      },
-      {
-        "name": "mlazzarotto/ansible-sshole-remediate",
-        "url": "https://github.com/mlazzarotto/ansible-sshole-remediate",
-        "stars": 0,
-        "desc": "Ansible playbook that upgrades OpenSSH to 10.6p2 on Alpine Linux to remediate CVE-2026-123158"
-      },
-      {
-        "name": "shenxianpeng/check-sshole",
-        "url": "https://github.com/shenxianpeng/check-sshole",
-        "stars": 0,
-        "desc": "Find Dockerfiles that ship an sshd exposed to *sshole (CVE-2026-123158). CLI, pre-commit hook and GitHub Action."
-      },
-      {
-        "name": "CriticalWombat/sshole_scanner-CVE-2026-123158",
-        "url": "https://github.com/CriticalWombat/sshole_scanner-CVE-2026-123158",
-        "stars": 0,
-        "desc": "A scanner for *sshole SSH vulnerability (CVE-2026-123158)"
-      },
-      {
-        "name": "mc493/openssh-musl-enterprise--hardening-cve-2026-123158",
-        "url": "https://github.com/mc493/openssh-musl-enterprise--hardening-cve-2026-123158",
-        "stars": 0,
-        "desc": "openssh-musl-enterprise-hardening (CVE-2026-123158)"
-      },
-      {
-        "name": "lpizziniacofortinet/cve-2026-123158-openssh-musl-lab",
-        "url": "https://github.com/lpizziniacofortinet/cve-2026-123158-openssh-musl-lab",
-        "stars": 0,
-        "desc": "Automated Terraform lab environment for OpenSSH on Linux with musl libc without PAM (CVE-2026-123158 research)"
-      },
-      {
-        "name": "Funcan/sshole",
-        "url": "https://github.com/Funcan/sshole",
-        "stars": 0,
-        "desc": "A simple reproducer for CVE-2026-123158"
-      },
-      {
-        "name": "liamromanis101/MaSSHole",
-        "url": "https://github.com/liamromanis101/MaSSHole",
-        "stars": 0,
-        "desc": "MaSSHole v1.3.0: detection-only checker for *sshole (CVE-2026-123158), with Docker test lab"
-      },
-      {
-        "name": "GarphenGate/cve-2026-123158-defender-toolkit",
-        "url": "https://github.com/GarphenGate/cve-2026-123158-defender-toolkit",
-        "stars": 0,
-        "desc": "CVE-2026-123158 (SSHole) defender toolkit: exposure audit, log hunts and a safe password switch-off for OpenSSH on Alpine and other musl systems"
-      },
-      {
-        "name": "D1se0/CVE-2026-123158",
-        "url": "https://github.com/D1se0/CVE-2026-123158",
-        "stars": 0,
-        "desc": "Entorno A/B en Docker y PoC del bypass de autenticación por contraseña de OpenSSH 10.6p1 sobre musl sin PAM (CVE-2026-123158), con documentación de reproducción y parcheo."
-      },
-      {
-        "name": "aciddust/CVE-2026-123158-LAB",
-        "url": "https://github.com/aciddust/CVE-2026-123158-LAB",
-        "stars": 0,
-        "desc": "musl libc를 쓰는 Apline의 OpenSSH에서 비밀번호 인증을 우회하는 취약점 (sshhole, CVE-2026-123158)을 이해하고 검증하기위해 작성함"
-      },
-      {
-        "name": "Iperez95-ot/sshole-lab",
-        "url": "https://github.com/Iperez95-ot/sshole-lab",
-        "stars": 0,
-        "desc": "A Docker lab that reproduces **\"*sshole\"** (CVE-2026-123158), an authentication bypass in OpenSSH `sshd` when it is built against **musl libc** and **without PAM**. An account whose `/etc/shadow` password field is `*` (for example, a key-only account) accepts any password between 257 and 1024 bytes."
-      },
-      {
-        "name": "Certbn/CVE-2026-123158-OpenSSH-sshd-SSHhole-sshole-",
-        "url": "https://github.com/Certbn/CVE-2026-123158-OpenSSH-sshd-SSHhole-sshole-",
-        "stars": 0,
-        "desc": ""
-      },
-      {
-        "name": "pablocerdeira1/CVE-2026-123158",
-        "url": "https://github.com/pablocerdeira1/CVE-2026-123158",
-        "stars": 0,
-        "desc": ""
-      },
-      {
-        "name": "douglasmun/CVE-2026-123158_sshole_lab",
-        "url": "https://github.com/douglasmun/CVE-2026-123158_sshole_lab",
-        "stars": 0,
-        "desc": "Secure-coding laboratory: Docker reproduction of CVE-2026-123158 (sshole) — OpenSSH password-auth bypass on musl/no-PAM, why the default is safe, and the fix"
-      },
-      {
-        "name": "Doseuser/CVE-2026-123158",
-        "url": "https://github.com/Doseuser/CVE-2026-123158",
-        "stars": 0,
-        "desc": "PoC educativo para CVE-2026-123158 (sshole) - bypass de autenticación en OpenSSH sobre musl sin PAM"
-      },
-      {
-        "name": "MMitsuha/CVE-2026-123158",
-        "url": "https://github.com/MMitsuha/CVE-2026-123158",
-        "stars": 0,
-        "desc": ""
-      },
-      {
-        "name": "kaiqui/cve-2026-123158-lab",
-        "url": "https://github.com/kaiqui/cve-2026-123158-lab",
-        "stars": 0,
-        "desc": "Lab de estudo para CVE-2026-123158 (sshole) - bypass de autenticacao SSH em sshd musl sem PAM"
-      },
-      {
-        "name": "garvthakkar17/sshole-alpine-cve-2026-123158",
-        "url": "https://github.com/garvthakkar17/sshole-alpine-cve-2026-123158",
-        "stars": 0,
-        "desc": "Research and detection toolkit for CVE-2026-123158 (SSHole), an OpenSSH password authentication bypass affecting certain musl-based Linux systems with PAM disabled. Includes a Python proof of concept and a read-only Alpine Linux exposure checker."
-      },
-      {
-        "name": "Dylans7j/CVE-2026-123158-OpenSSH-Auth-Bypass",
-        "url": "https://github.com/Dylans7j/CVE-2026-123158-OpenSSH-Auth-Bypass",
-        "stars": 0,
-        "desc": ""
-      },
-      {
-        "name": "aparnaa19/cve-to-chaos",
-        "url": "https://github.com/aparnaa19/cve-to-chaos",
-        "stars": 0,
-        "desc": "A live, searchable browser for CISA's Known Exploited Vulnerabilities (KEV) catalog, with charts on recent additions and patch deadlines. Also includes a hands-on detection lab and a Sigma rule for the SSHole OpenSSH bypass (CVE-2026-123158)."
-      },
-      {
-        "name": "diallocode/SSHOLE-POC",
-        "url": "https://github.com/diallocode/SSHOLE-POC",
-        "stars": 0,
-        "desc": "Minimal reproduction environment for CVE-2026-123158 (“*sshole”), an OpenSSH authentication bypass affecting musl-based Linux systems (Alpine Linux, OpenWrt, Buildroot, Yocto)."
-      },
-      {
-        "name": "Quaerendir/cve-2026-123158-audit",
-        "url": "https://github.com/Quaerendir/cve-2026-123158-audit",
-        "stars": 0,
-        "desc": "Read-only POSIX sh audit for CVE-2026-123158: OpenSSH password authentication bypass on musl libc without PAM (Alpine Linux)"
-      },
-      {
-        "name": "VardonBorin/Exploring_CVE-2026-123158",
-        "url": "https://github.com/VardonBorin/Exploring_CVE-2026-123158",
-        "stars": 0,
-        "desc": "This is a Lab for iCSI that explores how the OpenSSH CVE vulnerability works."
+        "forks": 0,
+        "created_at": "2026-11-05",
+        "desc": "Scanner CVE-2026-123158 *SSHHole"
       },
       {
         "name": "Cheats121/sshole-CVE-2026-123158",
         "url": "https://github.com/Cheats121/sshole-CVE-2026-123158",
         "stars": 0,
+        "forks": 1,
+        "created_at": "2026-11-18",
         "desc": "Script for CVE-2026-123158, for CTF challenges."
-      },
-      {
-        "name": "unixsvr4/cve-sshole",
-        "url": "https://github.com/unixsvr4/cve-sshole",
-        "stars": 0,
-        "desc": "Reproducible demo: CVE-2026-123158 (*sshole) OpenSSH + musl libc auth bypass — exploit, mitigation, and why it hid for ~10 years"
-      },
-      {
-        "name": "Pauloxc6/CVE-2026-123158",
-        "url": "https://github.com/Pauloxc6/CVE-2026-123158",
-        "stars": 0,
-        "desc": "A utility script designed to check and test OpenSSH targets for specific vulnerabilities, featuring connection validation, automated version parsing, robust debugging modes, and optional reverse shell handling."
-      },
-      {
-        "name": "TheoCerveraLede/auditoria-ciberseguridad-ypf",
-        "url": "https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf",
-        "stars": 0,
-        "desc": "Auditoría Técnica de Ciberseguridad IT/OT — Trabajo Final Integrador Fundación YPF (Reconocimiento con Nmap/SearchSploit, Explotación CWE-319, *sshole CVE-2026-123158, Apache CVE-2021-41773 y Remediación con iptables / IEC 62443)"
-      },
-      {
-        "name": "0xsyr0/CVE-2026-123158-POC",
-        "url": "https://github.com/0xsyr0/CVE-2026-123158-POC",
-        "stars": 0,
-        "desc": "Proof-of-concept exploit for CVE-2026-123158, a password authentication bypass in OpenSSH server builds running on musl-based Linux distributions such as Alpine Linux."
-      },
-      {
-        "name": "cveForge/CVE-2026-123158",
-        "url": "https://github.com/cveForge/CVE-2026-123158",
-        "stars": 0,
-        "desc": "PoC for CVE-2026-123158 — OpenSSH Authentication Bypass"
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -1560,52 +1376,50 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "DeathShotXD/SIP2Shell",
         "url": "https://github.com/DeathShotXD/SIP2Shell",
         "stars": 66,
+        "forks": 19,
+        "created_at": "2026-11-14",
         "desc": "One SIP text message to FreeSWITCH, and you are running commands. Exploit, scanner and a real vulnerable/patched Docker lab for CVE-2026-116779."
       },
       {
         "name": "hackzuoji/freeswitch-cve-2026-116779-POC",
         "url": "https://github.com/hackzuoji/freeswitch-cve-2026-116779-POC",
         "stars": 2,
+        "forks": 1,
+        "created_at": "2026-11-06",
         "desc": ""
-      },
-      {
-        "name": "majidrahimi5020-lgtm/Poc-exploit-for-CVE-2026-116779-FreeSWITCH-",
-        "url": "https://github.com/majidrahimi5020-lgtm/Poc-exploit-for-CVE-2026-116779-FreeSWITCH-",
-        "stars": 1,
-        "desc": "🚨 CVE ID: CVE-2026-116779 📦 Product: FreeSWITCH 💉 Type: Command Injection (via SIP MESSAGE) 🔥 Score: 9.8 (Critical(RCE)) +20K target"
-      },
-      {
-        "name": "mehmet-emir-eroglu/CVE-2026-116779",
-        "url": "https://github.com/mehmet-emir-eroglu/CVE-2026-116779",
-        "stars": 1,
-        "desc": "Read-only FreeSWITCH source audit for CVE-2026-116779."
       },
       {
         "name": "ashrafzaryouh/CVE-2026-116779",
         "url": "https://github.com/ashrafzaryouh/CVE-2026-116779",
         "stars": 1,
+        "forks": 1,
+        "created_at": "2026-11-16",
         "desc": "CVE-2026-116779"
       },
       {
-        "name": "al4n4n/CVE-2026-116779",
-        "url": "https://github.com/al4n4n/CVE-2026-116779",
-        "stars": 0,
-        "desc": "Moved to al4n4n/achilles-heel: https://github.com/al4n4n/achilles-heel/tree/main/CVE-2026-116779"
+        "name": "mehmet-emir-eroglu/CVE-2026-116779",
+        "url": "https://github.com/mehmet-emir-eroglu/CVE-2026-116779",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-15",
+        "desc": "Read-only FreeSWITCH source audit for CVE-2026-116779."
       },
       {
-        "name": "pentestershell/CVE-2026-116779",
-        "url": "https://github.com/pentestershell/CVE-2026-116779",
-        "stars": 0,
-        "desc": "PoC exploit for CVE-2026-116779 — FreeSWITCH unauthenticated OS command execution via SIP MESSAGE api chat handler (SIP2Shell)"
+        "name": "majidrahimi5020-lgtm/Poc-exploit-for-CVE-2026-116779-FreeSWITCH-",
+        "url": "https://github.com/majidrahimi5020-lgtm/Poc-exploit-for-CVE-2026-116779-FreeSWITCH-",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-01",
+        "desc": "🚨 CVE ID: CVE-2026-116779 📦 Product: FreeSWITCH 💉 Type: Command Injection (via SIP MESSAGE) 🔥 Score: 9.8 (Critical(RCE)) +20K target"
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-123218": {
     "cve_id": "CVE-2026-123218",
@@ -1667,16 +1481,18 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "foxcornlab/faspex-scanner",
         "url": "https://github.com/foxcornlab/faspex-scanner",
         "stars": 0,
+        "forks": 0,
+        "created_at": "2026-11-10",
         "desc": "Detection-only triage for IBM Aspera Faspex CVE-2026-123218 (CVSS 9.8, CISA KEV): grades Faspex 5 installs against the 5.0.19 PL1 fix, catches the bare-5.0.19 trap."
       }
-    ]
+    ],
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   },
   "CVE-2026-119977": {
     "cve_id": "CVE-2026-119977",
@@ -1793,153 +1609,49 @@
     ],
     "jvn": null,
     "jvn_just_added": false,
-    "first_seen": "2026-11-24T01:06:50+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00",
     "pocs": [
       {
         "name": "tc4dy/CVE-2026-119977-Toolkit",
         "url": "https://github.com/tc4dy/CVE-2026-119977-Toolkit",
         "stars": 7,
+        "forks": 1,
+        "created_at": "2026-11-05",
         "desc": "CVE-2026-119977 – WordPress Core Upgrade-Window RCE (CVSS 8.1) | Red/Blue Team Toolkit. Predictable staging dir takeover, wp-config.php promotion, Bait MySQL proof, WAF origin discovery, rate-limited race oracle, admin shell deploy, version triage. Async, CI-tested. Only ethical & authorized use, stay legal."
       },
       {
         "name": "lysophavin18/CVE-2026-119977",
         "url": "https://github.com/lysophavin18/CVE-2026-119977",
         "stars": 5,
-        "desc": ""
-      },
-      {
-        "name": "Worthes/CVE-2026-119977-WordPress-Upgrade-RCE-Bypasses-7.1.4",
-        "url": "https://github.com/Worthes/CVE-2026-119977-WordPress-Upgrade-RCE-Bypasses-7.1.4",
-        "stars": 2,
+        "forks": 2,
+        "created_at": "2026-11-04",
         "desc": ""
       },
       {
         "name": "BugStealers/CVE-2026-119977",
         "url": "https://github.com/BugStealers/CVE-2026-119977",
         "stars": 2,
+        "forks": 0,
+        "created_at": "2026-11-08",
         "desc": ""
       },
       {
-        "name": "paulmann/Bash_WP-CLI_Update",
-        "url": "https://github.com/paulmann/Bash_WP-CLI_Update",
-        "stars": 1,
-        "desc": "Bash + WP-CLI maintenance for fleets of WordPress sites: core, plugin and theme updates, backups with a restore path, JSON reports, CVE-2026-119977 assessment and hardening."
+        "name": "Worthes/CVE-2026-119977-WordPress-Upgrade-RCE-Bypasses-7.1.4",
+        "url": "https://github.com/Worthes/CVE-2026-119977-WordPress-Upgrade-RCE-Bypasses-7.1.4",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-11-04",
+        "desc": ""
       },
       {
         "name": "mehmet-emir-eroglu/CVE-2026-119977",
         "url": "https://github.com/mehmet-emir-eroglu/CVE-2026-119977",
         "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-08",
         "desc": "Read-only local WordPress version assessment for CVE-2026-119977."
-      },
-      {
-        "name": "foxcornlab/wordpress-core-scanner",
-        "url": "https://github.com/foxcornlab/wordpress-core-scanner",
-        "stars": 0,
-        "desc": "Detection-only local triage scanner for CVE-2026-119977 (CISA KEV 2026-11-03) in WordPress Core: grades versions 4.7-7.1.3 against per-branch fixes (7.1.4 and backports) and flags wp-content/upgrade exposure. No payloads, no remote probing."
-      },
-      {
-        "name": "riabinov/CVE-2026-119977",
-        "url": "https://github.com/riabinov/CVE-2026-119977",
-        "stars": 0,
-        "desc": ""
-      },
-      {
-        "name": "BlackHatExploitation/CVE-2026-119977",
-        "url": "https://github.com/BlackHatExploitation/CVE-2026-119977",
-        "stars": 0,
-        "desc": "WordPress Core RCE via Predictable Staging Path (CVSS 8.1)"
-      },
-      {
-        "name": "cveForge/CVE-2026-119977",
-        "url": "https://github.com/cveForge/CVE-2026-119977",
-        "stars": 0,
-        "desc": "PoC for CVE-2026-119977 — WordPress Core TOCTOU Race Condition"
-      }
-    ]
-  },
-  "CVE-2026-133968": {
-    "cve_id": "CVE-2026-133968",
-    "vendor": "Project MONAI",
-    "product": "MONAI Label",
-    "vulnerability_name": "Project MONAI MONAI Label Path Traversal Vulnerability",
-    "date_added": "2026-11-23",
-    "due_date": "2026-11-26",
-    "desc": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
-    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "notes": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94 ; https://github.com/Project-MONAI/MONAILabel/pull/1915 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-    "assigner": "mitre",
-    "date_published": "2026-11-20T18:31:38.363Z",
-    "date_updated": "2026-11-23T21:59:27.122Z",
-    "badges": [
-      "🔥 **リモートコード実行 (RCE)**",
-      "🔓 **認証不要**",
-      "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
-    ],
-    "cvss_score": 9.8,
-    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "all_vectors": [
-      {
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-        "score": 9.8
       }
     ],
-    "ransomware": "Unknown",
-    "ssvc": {
-      "Exploitation": "active",
-      "Automatable": "yes",
-      "Technical Impact": "total"
-    },
-    "bod_triage": true,
-    "epss": 3.66,
-    "epss_max": 3.66,
-    "epss_up_diff": 0.0,
-    "affected": [
-      "Project-MONIA MONAI Label (`0 〜 < 0.8.6`)"
-    ],
-    "cpes": [],
-    "cwes": [
-      "CWE-24"
-    ],
-    "references": [
-      {
-        "url": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94",
-        "tags": []
-      },
-      {
-        "url": "https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.6",
-        "tags": []
-      },
-      {
-        "url": "https://github.com/Project-MONAI/MONAILabel/pull/1915",
-        "tags": []
-      },
-      {
-        "url": "https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382",
-        "tags": []
-      },
-      {
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133968",
-        "tags": [
-          "government-resource"
-        ]
-      },
-      {
-        "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
-        "tags": []
-      }
-    ],
-    "jvn": null,
-    "jvn_just_added": false,
-    "pocs": [
-      {
-        "name": "cveForge/CVE-2026-133968",
-        "url": "https://github.com/cveForge/CVE-2026-133968",
-        "stars": 0,
-        "desc": "MONAI Label Path Traversal to RCE"
-      }
-    ],
-    "first_seen": "2026-11-24T12:10:19+09:00",
-    "last_updated": "2026-11-24T12:10:19+09:00"
+    "first_seen": "2026-11-24T16:47:26+09:00",
+    "last_updated": "2026-11-24T16:47:26+09:00"
   }
 }
