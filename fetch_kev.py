@@ -23,6 +23,7 @@ LOOKBACK_DAYS = 30  # 過去何日分のKEVを追跡・情報更新するか
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 EPSS_API = "https://api.first.org/data/v1/epss"
 CVE_JSON_BASE = "https://raw.githubusercontent.com/CVEProject/cvelistV5/refs/heads/main/cves"
+POC_JSON_BASE = "https://raw.githubusercontent.com/nomi-sec/PoC-in-GitHub/refs/heads/master"
 NVD_API = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 JVN_API = "https://jvndb.jvn.jp/myjvn"
 
@@ -55,7 +56,7 @@ def create_cached_session():
             "jvndb.jvn.jp/*": 60 * 60 * 12,                # 12時間
             "*": 60 * 60 * 6,                              # デフォルト6時間
         },
-        allowable_codes=(200,),
+        allowable_codes=(200,404,),
         stale_if_error=True,  # APIダウン・レート制限時は期限切れキャッシュをフォールバック利用
     )
     session.headers.update({"User-Agent": "Mozilla/5.0"})
@@ -241,6 +242,33 @@ def get_cve_details(cve_id):
     return vectors, affected_list, cpes_found, ssvc_info, cwes_map, extra_meta, references
 
 
+def get_github_pocs(cve_id):
+    """PoC-in-GitHub から該当CVEのPoCリポジトリ一覧を取得する"""
+    parts = cve_id.split("-")
+    if len(parts) != 3:
+        return []
+    year = parts[1]
+    url = f"{POC_JSON_BASE}/{year}/{cve_id}.json"
+    try:
+        data, _ = fetch_json(url, timeout=15)
+        if not isinstance(data, list):
+            return []
+        # スター数が多い順にソートして整形
+        sorted_pocs = sorted(data, key=lambda x: x.get("stargazers_count", 0), reverse=True)
+        return [
+            {
+                "name": p.get("full_name", ""),
+                "url": p.get("html_url", ""),
+                "stars": p.get("stargazers_count", 0),
+                "desc": (p.get("description") or "").strip(),
+            }
+            for p in sorted_pocs
+            if p.get("html_url")
+        ]
+    except Exception:
+        return []
+
+
 def is_rpe_grade(vector):
     has_av_n = "AV:N" in vector
     has_pr_n = "PR:N" in vector
@@ -393,6 +421,7 @@ def main():
 
             epss_cur = get_epss_score(cve_id)
             jvn_info = get_jvn_info(cve_id)
+            pocs = get_github_pocs(cve_id)
 
             desc = vuln.get("shortDescription", "")
             name = vuln.get("vulnerabilityName", "")
@@ -443,6 +472,7 @@ def main():
                 "references": references,
                 "jvn": jvn_info,
                 "jvn_just_added": bool(jvn_info),
+                "pocs": pocs,
                 "first_seen": NOW.strftime("%Y-%m-%dT%H:%M:%S+09:00"),
                 "last_updated": NOW.strftime("%Y-%m-%dT%H:%M:%S+09:00"),
             }
@@ -531,6 +561,16 @@ def main():
                     updated = True
                     important_update = True
                     print(f"[JVN ADDED] {cve_id}")
+
+            # PoCの後追いチェック（未取得、または件数が増えた場合に更新）
+            new_pocs = get_github_pocs(cve_id)
+            old_pocs = existing.get("pocs", [])
+            if len(new_pocs) > len(old_pocs):
+                existing["pocs"] = new_pocs
+                updated = True
+                if not old_pocs:  # 初めてPoCが公開された場合は重要更新扱い
+                    important_update = True
+                print(f"[POC ADDED] {cve_id} ({len(new_pocs)} repos)")
 
             if updated:
                 existing["last_updated"] = NOW.strftime("%Y-%m-%dT%H:%M:%S+09:00")
