@@ -247,6 +247,36 @@ def format_references_section(cve_id: str, jvn: dict | None, references: list[di
     return "\n".join(lines)
 
 
+def format_poc_section(pocs: list[dict]) -> str:
+    """公開されているGitHub PoCを独立したセクションとして出力する"""
+    if not pocs:
+        return ""
+
+    lines = ["### 🧨 公開PoC（GitHub）"]
+    for p in pocs[:5]:
+        stars = f" (⭐{p['stars']})" if p.get("stars") else ""
+        desc = f" — {p['desc']}" if p.get("desc") else ""
+        lines.append(f"- [{p['name']}]({p['url']}){stars}{desc}")
+
+    if len(pocs) > 5:
+        rest = pocs[5:]
+        lines.append("")
+        lines.append("<details>")
+        lines.append(f"<summary>その他のPoCリポジトリを表示（+{len(rest)} 件）</summary>\n")
+        for p in rest[:15]:
+            stars = f" (⭐{p['stars']})" if p.get("stars") else ""
+            lines.append(f"- [{p['name']}]({p['url']}){stars}")
+        lines.append("</details>")
+
+    # 偽PoCへの注意喚起を1行追加
+    lines.append("")
+    lines.append("> ⚠️ *GitHub上のPoCにはマルウェアを含む偽物（Fake PoC）が紛れている場合があるため、検証時は必ずコード内容を確認し隔離環境で扱ってください。*")
+
+
+    return "\n".join(lines)
+
+
+
 def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
     os.makedirs(POSTS_DIR, exist_ok=True)
     md_path = os.path.join(POSTS_DIR, f"alert-{ym}.md")
@@ -350,7 +380,13 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
         lines.append(format_affected_and_cpe_section(item.get("affected", []), item.get("cpes", [])))
         lines.append("")
 
-        # 5. 一次情報・アドバイザリ
+        # 5. 公開PoC（存在する場合のみ独立セクションとして表示）
+        poc_md = format_poc_section(item.get("pocs", []))
+        if poc_md:
+            lines.append(poc_md)
+            lines.append("")
+
+        # 6. 一次情報・アドバイザリ
         lines.append(format_references_section(cve_id, jvn, item.get("references", []), item.get("notes", "")))
         lines.append("")
         lines.append("---")

@@ -243,28 +243,68 @@ def get_cve_details(cve_id):
 
 
 def get_github_pocs(cve_id):
-    """PoC-in-GitHub から該当CVEのPoCリポジトリ一覧を取得する"""
+    """PoC-in-GitHub から該当CVEのPoCを取得し、偽PoCの簡易フィルタリングを行う"""
     parts = cve_id.split("-")
     if len(parts) != 3:
         return []
-    year = parts[1]
-    url = f"{POC_JSON_BASE}/{year}/{cve_id}.json"
+    cve_year = parts[1]
+    url = f"{POC_JSON_BASE}/{cve_year}/{cve_id}.json"
+
+    # 偽PoCによく見られるスパム的キーワード
+    spam_keywords = ("download here", "free download", "crack", "keygen", "bit.ly/", "://tinyurl.com")
+
     try:
         data, _ = fetch_json(url, timeout=15)
         if not isinstance(data, list):
             return []
-        # スター数が多い順にソートして整形
-        sorted_pocs = sorted(data, key=lambda x: x.get("stargazers_count", 0), reverse=True)
-        return [
-            {
+
+        valid_pocs = []
+        fallback_pocs = []
+
+        for p in data:
+            html_url = p.get("html_url", "")
+            if not html_url:
+                continue
+
+            stars = p.get("stargazers_count", 0)
+            forks = p.get("forks_count", 0)
+            desc = (p.get("description") or "").strip()
+            created_at = p.get("created_at", "")  # 例: "2026-05-12T10:00:00Z"
+
+            # 1. 作成日チェック（CVEの年より前に作られた古いリポジトリの使い回しを除外）
+            if created_at and created_at[:4].isdigit():
+                if int(created_at[:4]) < int(cve_year):
+                    continue
+
+            # 2. スパムキーワードチェック
+            desc_lower = desc.lower()
+            if any(kw in desc_lower for kw in spam_keywords):
+                continue
+
+            item = {
                 "name": p.get("full_name", ""),
-                "url": p.get("html_url", ""),
-                "stars": p.get("stargazers_count", 0),
-                "desc": (p.get("description") or "").strip(),
+                "url": html_url,
+                "stars": stars,
+                "forks": forks,
+                "created_at": created_at[:10] if created_at else "",
+                "desc": desc,
             }
-            for p in sorted_pocs
-            if p.get("html_url")
-        ]
+
+            # 3. スターまたはフォークが1以上あるものを優先採用
+            if stars >= 1 or forks >= 1:
+                valid_pocs.append(item)
+            else:
+                fallback_pocs.append(item)
+
+        # 信頼できるPoCがあればスター順で返す。1つもなければ⭐0の中から最新3件だけ返す
+        target = valid_pocs if valid_pocs else fallback_pocs
+        sorted_pocs = sorted(
+            target,
+            key=lambda x: (x["stars"], x["forks"], x["created_at"]),
+            reverse=True
+        )
+        return sorted_pocs if valid_pocs else sorted_pocs[:3]
+
     except Exception:
         return []
 
