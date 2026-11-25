@@ -86,12 +86,18 @@ def load_cwe_dict():
 
 def save_cwe_dict(cwe_dict):
     os.makedirs(DATA_DIR, exist_ok=True)
-    sorted_dict = dict(
-        sorted(
-            cwe_dict.items(),
-            key=lambda x: int(x[0].split("-")[1]) if len(x[0].split("-")) == 2 and x[0].split("-")[1].isdigit() else 999999,
-        )
-    )
+
+    def sort_key(item):
+        key, _ = item
+        if "-" in key:
+            prefix, num_str = key.split("-", 1)
+        else:
+            prefix, num_str = key, ""
+        prefix_rank = 0 if prefix == "CWE" else (1 if prefix == "CAPEC" else 2)
+        num = int(num_str) if num_str.isdigit() else 999999
+        return (prefix_rank, num, key)
+
+    sorted_dict = dict(sorted(cwe_dict.items(), key=sort_key))
     with open(CWE_DICT_FILE, "w", encoding="utf-8") as f:
         json.dump(sorted_dict, f, ensure_ascii=False, indent=2)
 
@@ -172,6 +178,10 @@ def empty_cve_details() -> dict:
         "cwes_map": {},
         "references": [],
         "cve_desc": {},
+        "exploits": [],
+        "workarounds": [],
+        "solutions": [],
+        "capec": {},
     }
 
 
@@ -281,6 +291,30 @@ def get_cve_details(cve_id) -> dict:
                     "url": ref_url,
                     "tags": ref.get("tags", []),
                 })
+
+        for exp in src.get("exploits", []):
+            val = exp.get("value", "").strip()
+            if val and val not in result["exploits"]:
+                result["exploits"].append(val)
+
+        for wa in src.get("workarounds", []):
+            val = wa.get("value", "").strip()
+            if val and val not in result["workarounds"]:
+                result["workarounds"].append(val)
+
+        for sol in src.get("solutions", []):
+            val = sol.get("value", "").strip()
+            if val and val not in result["solutions"]:
+                result["solutions"].append(val)
+
+        for imp in src.get("impacts", []):
+            capec_id = imp.get("capecId", "").strip()
+            if not capec_id:
+                continue
+            descs = [d.get("value", "").strip() for d in imp.get("descriptions", []) if d.get("value")]
+            desc_text = descs[0] if descs else ""
+            if capec_id not in result["capec"] or (desc_text and not result["capec"][capec_id]):
+                result["capec"][capec_id] = desc_text
 
     if en_descs:
         result["cve_desc"]["en"] = "\n".join(en_descs)
@@ -527,6 +561,8 @@ def main():
             merged_cwes = list(dict.fromkeys(vuln.get("cwes", []) + list(details["cwes_map"].keys())))
             if sync_cwe_dict(details["cwes_map"], cwe_dict, merged_cwes):
                 cwe_dict_updated = True
+            if sync_cwe_dict(details.get("capec", {}), cwe_dict):
+                cwe_dict_updated = True
 
             primary_vec = select_primary_vector(vectors)
 
@@ -625,6 +661,8 @@ def main():
 
                 merged_cwes = list(dict.fromkeys(existing.get("cwes", []) + vuln.get("cwes", []) + list(new_details["cwes_map"].keys())))
                 if sync_cwe_dict(new_details["cwes_map"], cwe_dict, merged_cwes):
+                    cwe_dict_updated = True
+                if sync_cwe_dict(new_details.get("capec", {}), cwe_dict):
                     cwe_dict_updated = True
 
                 if merged_cwes != existing.get("cwes", []):

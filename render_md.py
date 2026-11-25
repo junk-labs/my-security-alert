@@ -88,16 +88,21 @@ def format_cve_text(text: str | None) -> str:
     return safe_html.replace("{{", "&#123;&#123;").replace("}}", "&#125;&#125;")
 
 
-def format_cwe_inline(cwes: list[str], cwe_dict: dict[str, str]) -> str:
-    """CWEリストをリンク＋辞書解説付きのインライン文字列に整形する"""
+def format_cwe_inline(cwes: list[str] | dict[str, str], cwe_dict: dict[str, str]) -> str:
+    """CWE / CAPECをリンク＋辞書解説付きのインライン文字列に整形する"""
     if not cwes:
         return "未分類"
     parts = []
     for cwe in cwes:
-        cwe_num = cwe.replace("CWE-", "")
-        label = cwe_dict.get(cwe, "").strip()
-        if cwe_num.isdigit():
-            link = f"[{cwe}](https://cwe.mitre.org/data/definitions/{cwe_num}.html)"
+        cwe_parts = cwe.split("-", 1)
+        domain = cwe_parts[0].lower()
+        num = cwe_parts[1] if len(cwe_parts) == 2 else ""
+
+        fallback = cwes.get(cwe, "") if isinstance(cwes, dict) else ""
+        label = (cwe_dict.get(cwe) or fallback).strip()
+
+        if domain in ("cwe", "capec") and num.isdigit():
+            link = f"[{cwe}](https://{domain}.mitre.org/data/definitions/{num}.html)"
         else:
             link = f"`{cwe}`"
         parts.append(f"{link}（{label}）" if label else link)
@@ -423,6 +428,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
         cvss_str = format_cvss_inline(item, details.get("vectors", []))
         epss_str = format_epss_inline(item)
         cwe_str = format_cwe_inline(item.get("cwes", []), cwe_dict)
+        capec_str = format_cwe_inline(details.get("capec", []), cwe_dict)
         zd_note = format_zeroday_note(details.get("date_published", ""), item.get("date_added", ""))
         kev_str = f"`{item.get('date_added', '-')}`（対策期限: **`{item.get('due_date', '-')}`**）{zd_note}"
         rw_str = "🦠 **Known（悪用確認済み）**" if item.get("ransomware") == "Known" else "Unknown"
@@ -435,6 +441,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
             f"| **CVSS** | {cvss_str} |",
             f"| **EPSS (30日悪用確率)** | {epss_str} |",
             f"| **弱点タイプ (CWE)** | {cwe_str} |",
+            f"| **攻撃パターン (CAPEC)** | {capec_str} |",
             f"| **ランサムウェア悪用** | {rw_str} |",
             f"| **KEV追加 / 期限** | {kev_str} |",
             ""
@@ -472,6 +479,16 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
             lines.append(format_cve_text(req_action))
             lines.append("")
 
+        for sol in details.get("solutions", []):
+            lines.append("#### ✅ 公式の修正・対策情報 (Solutions)")
+            lines.append(format_cve_text(sol))
+            lines.append("")
+
+        for wa in details.get("workarounds", []):
+            lines.append("#### 🛡️ 一時回避策・緩和策 (Workarounds)")
+            lines.append(format_cve_text(wa))
+            lines.append("")
+
         # 3. CISA SSVC 評価
         ssvc_md = format_ssvc_section(details.get("ssvc"))
         if ssvc_md:
@@ -482,7 +499,13 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
         lines.append(format_affected_and_cpe_section(details.get("affected", []), details.get("cpes", [])))
         lines.append("")
 
-        # 5. 公開PoC（存在する場合のみ独立セクションとして表示）
+        # 5. 公式の悪用観測情報 & 公開PoC
+        if details.get("exploits"):
+            lines.append("### ⚠️ 公式の悪用観測情報 (CNA / ADP)")
+            for exp in details["exploits"]:
+                lines.append(format_cve_text(exp))
+                lines.append("")
+        
         poc_md = format_poc_section(item.get("pocs", []))
         if poc_md:
             lines.append(poc_md)
