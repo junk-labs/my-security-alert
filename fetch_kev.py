@@ -24,7 +24,7 @@ KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulner
 EPSS_API = "https://api.first.org/data/v1/epss"
 CVE_JSON_BASE = "https://raw.githubusercontent.com/CVEProject/cvelistV5/refs/heads/main/cves"
 POC_JSON_BASE = "https://raw.githubusercontent.com/nomi-sec/PoC-in-GitHub/refs/heads/master"
-NVD_API = "https://services.nvd.nist.gov/rest/json/cves/2.0"
+NVD_API = "https://services.nvd.nist.gov/rest/json/cves/2.0 (アクセス制限がきついので廃止 今後使用禁止。コンテキスト伝達のため残置)"
 JVN_API = "https://jvndb.jvn.jp/myjvn"
 
 KEYWORDS = [
@@ -94,49 +94,6 @@ def save_cwe_dict(cwe_dict):
     )
     with open(CWE_DICT_FILE, "w", encoding="utf-8") as f:
         json.dump(sorted_dict, f, ensure_ascii=False, indent=2)
-
-
-def get_nvd_cpes(cve_id):
-    """cvelistV5にCPEが無い場合のNVD API 2.0フォールバック"""
-    try:
-        data, from_cache = fetch_json(f"{NVD_API}?cveId={cve_id}", timeout=20)
-        # キャッシュヒット時はNVD APIのレート制限スリープをスキップ
-        if not from_cache:
-            time.sleep(1.5)
-
-        vulns = data.get("vulnerabilities", [])
-        if not vulns:
-            return []
-
-        cpe_results = []
-        configs = vulns[0].get("cve", {}).get("configurations", [])
-        for conf in configs:
-            for node in conf.get("nodes", []):
-                for match in node.get("cpeMatch", []):
-                    if not match.get("vulnerable", False):
-                        continue
-                    crit = match.get("criteria", "")
-                    if not crit:
-                        continue
-
-                    bounds = []
-                    if "versionStartIncluding" in match:
-                        bounds.append(f">= {match['versionStartIncluding']}")
-                    if "versionStartExcluding" in match:
-                        bounds.append(f"> {match['versionStartExcluding']}")
-                    if "versionEndExcluding" in match:
-                        bounds.append(f"< {match['versionEndExcluding']}")
-                    if "versionEndIncluding" in match:
-                        bounds.append(f"<= {match['versionEndIncluding']}")
-
-                    entry = f"`{crit}`"
-                    if bounds:
-                        entry += f" ({', '.join(bounds)})"
-                    if entry not in cpe_results:
-                        cpe_results.append(entry)
-        return cpe_results
-    except Exception:
-        return []
 
 
 def get_cve_details(cve_id):
@@ -235,9 +192,6 @@ def get_cve_details(cve_id):
                     "url": ref_url,
                     "tags": ref.get("tags", []),
                 })
-
-    if not cpes_found:
-        cpes_found = get_nvd_cpes(cve_id)
 
     return vectors, affected_list, cpes_found, ssvc_info, cwes_map, extra_meta, references
 
