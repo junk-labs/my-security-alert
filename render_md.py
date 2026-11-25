@@ -354,6 +354,8 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
         vendor = item.get("vendor", "")
         product = item.get("product", "")
         vuln_name = item.get("vulnerability_name", "")
+        
+        details = item.get("cve_details", {})
 
         # 見出しバッジ
         title_badges = []
@@ -383,7 +385,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
         cvss_str = f"`{item.get('cvss_score', 'N/A')}` (`{item.get('cvss_vector', '')}`)"
         epss_str = format_epss_inline(item)
         cwe_str = format_cwe_inline(item.get("cwes", []), cwe_dict)
-        zd_note = format_zeroday_note(item.get("date_published", ""), item.get("date_added", ""))
+        zd_note = format_zeroday_note(details.get("date_published", ""), item.get("date_added", ""))
         kev_str = f"`{item.get('date_added', '-')}`（対策期限: **`{item.get('due_date', '-')}`**）{zd_note}"
         rw_str = "🦠 **Known（悪用確認済み）**" if item.get("ransomware") == "Known" else "Unknown"
 
@@ -403,7 +405,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
         # 2. 概要・推奨アクション
         lines.append("### 📝 脆弱性の概要と推奨対応")
         kev_desc = item.get("desc", "").strip()
-        cve_desc = item.get("cve_desc", {})
+        cve_desc = details.get("cve_desc", {})
         cve_en_desc = cve_desc.get("en", "").strip()
         cve_ja_desc = cve_desc.get("ja", "").strip()
         jvn = item.get("jvn")
@@ -433,13 +435,13 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
             lines.append("")
 
         # 3. CISA SSVC 評価
-        ssvc_md = format_ssvc_section(item.get("ssvc"))
+        ssvc_md = format_ssvc_section(details.get("ssvc"))
         if ssvc_md:
             lines.append(ssvc_md)
             lines.append("")
 
         # 4. 影響製品・CPE
-        lines.append(format_affected_and_cpe_section(item.get("affected", []), item.get("cpes", [])))
+        lines.append(format_affected_and_cpe_section(details.get("affected", []), details.get("cpes", [])))
         lines.append("")
 
         # 5. 公開PoC（存在する場合のみ独立セクションとして表示）
@@ -449,7 +451,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
             lines.append("")
 
         # 6. 一次情報・アドバイザリ
-        lines.append(format_references_section(cve_id, jvn, item.get("references", []), item.get("notes", "")))
+        lines.append(format_references_section(cve_id, jvn, details.get("references", []), item.get("notes", "")))
         lines.append("")
         lines.append("---")
         lines.append("")
