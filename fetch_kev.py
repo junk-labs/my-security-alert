@@ -24,7 +24,7 @@ KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulner
 EPSS_API = "https://api.first.org/data/v1/epss"
 CVE_JSON_BASE = "https://raw.githubusercontent.com/CVEProject/cvelistV5/refs/heads/main/cves"
 POC_JSON_BASE = "https://raw.githubusercontent.com/nomi-sec/PoC-in-GitHub/refs/heads/master"
-NVD_API = "https://services.nvd.nist.gov/rest/json/cves/2.0 (アクセス制限がきついので廃止 今後使用禁止。コンテキスト伝達のため残置)"
+NVD_JSON_BASE = "https://raw.githubusercontent.com/nomi-sec/NVD-Database/refs/heads/master"
 JVN_API = "https://jvndb.jvn.jp/myjvn"
 
 KEYWORDS = [
@@ -94,6 +94,47 @@ def save_cwe_dict(cwe_dict):
     )
     with open(CWE_DICT_FILE, "w", encoding="utf-8") as f:
         json.dump(sorted_dict, f, ensure_ascii=False, indent=2)
+
+
+def get_nvd_cpes(cve_id):
+    """cvelistV5にCPEが無い場合のNVD API 2.0フォールバック"""
+    parts = cve_id.split("-")
+    if len(parts) != 3:
+        return []
+    cve_year = parts[1]
+    url = f"{NVD_JSON_BASE}/{cve_year}/{cve_id}.json"
+    try:
+        data, _ = fetch_json(url)
+        
+        cpe_results = []
+        configs = data.get("configurations", [])
+        for conf in configs:
+            for node in conf.get("nodes", []):
+                for match in node.get("cpeMatch", []):
+                    if not match.get("vulnerable", False):
+                        continue
+                    crit = match.get("criteria", "")
+                    if not crit:
+                        continue
+
+                    bounds = []
+                    if "versionStartIncluding" in match:
+                        bounds.append(f">= {match['versionStartIncluding']}")
+                    if "versionStartExcluding" in match:
+                        bounds.append(f"> {match['versionStartExcluding']}")
+                    if "versionEndExcluding" in match:
+                        bounds.append(f"< {match['versionEndExcluding']}")
+                    if "versionEndIncluding" in match:
+                        bounds.append(f"<= {match['versionEndIncluding']}")
+
+                    entry = f"`{crit}`"
+                    if bounds:
+                        entry += f" ({', '.join(bounds)})"
+                    if entry not in cpe_results:
+                        cpe_results.append(entry)
+        return cpe_results
+    except Exception:
+        return []
 
 
 def get_cve_details(cve_id):
@@ -211,6 +252,9 @@ def get_cve_details(cve_id):
         cve_desc["en"] = "\n".join(en_descs)
     if ja_descs:
         cve_desc["ja"] = "\n".join(ja_descs)
+
+    if not cpes_found:
+        cpes_found = get_nvd_cpes(cve_id)
 
     return vectors, affected_list, cpes_found, ssvc_info, cwes_map, extra_meta, references, cve_desc
 
