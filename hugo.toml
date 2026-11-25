@@ -1,6 +1,6 @@
 baseURL = "https://alert.junk-labs.com/"
 languageCode = "ja"
-title = "RPEになったら起こして by ソラリスノアソビバ"
+title = "RPEになったら起こして by ソラリス(@djed736)"
 
 [params]
   description = "ただの単発RCEでは起きません。「認証不要・リモート全掌握 (AV:N/PR:N)」かつ「CISA KEV（実悪用確認済み）」の時だけ自動更新される超辛口アラート。"

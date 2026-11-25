@@ -4,7 +4,7 @@ An automated security triage dashboard & blog based on CISA KEV (Known Exploited
 
 CISA KEV（悪用が確認された脆弱性カタログ）をもとにトリアージし、ブログ形式で並べる自動生成セキュリティダッシュボードです。
 
-- **Live Site**: `[https://alert.junk-labs.com/]`
+- **Live Site**: `[RPEになったら起こして](https://alert.junk-labs.com/)`
 
 ---
 
@@ -51,4 +51,4 @@ I claim no special rights over the AI-generated code—feel free to fork, modify
 
 ## License
 
-[MIT License](LICENSE)
+[MIT License](LICENSE.txt)
