@@ -366,18 +366,35 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
 
         # 2. 概要・推奨アクション
         lines.append("### 📝 脆弱性の概要と推奨対応")
+        kev_desc = item.get("desc", "").strip()
+        cve_desc = item.get("cve_desc", {})
+        cve_en_desc = cve_desc.get("en", "").strip()
+        cve_ja_desc = cve_desc.get("ja", "").strip()
         jvn = item.get("jvn")
-        if jvn and jvn.get("title"):
-            lines.append(f"- **🇯🇵 JVN日本語タイトル**: **{jvn['title']}** ([{jvn['id']}]({jvn['link']}))")
-            lines.append(f"- **🇯🇵 日本語概要**: {jvn['desc']}")
-            lines.append(f"- **🇺🇸 英語概要 (KEV)**: {item.get('desc', '')}")
-        else:
-            lines.append(f"- **概要 (KEV)**: {item.get('desc', '')} *(※JVN日本語未登録・自動監視中)*")
+
+        if cve_ja_desc:
+            lines.append("#### 🇯🇵 日本語概要 (CNA)")
+            lines.append(cve_ja_desc)
+            lines.append("")
+        elif jvn and jvn.get("title"):
+            lines.append(f"#### 🇯🇵 JVN日本語概要: {jvn['title']} ([{jvn['id']}]({jvn['link']}))")
+            lines.append(jvn["desc"])
+            lines.append("")
+
+        lines.append("#### 🇺🇸 英語要約 (KEV)")
+        lines.append(kev_desc)
+        lines.append("")
+
+        if cve_en_desc and cve_en_desc != kev_desc:
+            lines.append("#### 📄 英語詳細 (CNA)")
+            lines.append(cve_en_desc)
+            lines.append("")
 
         req_action = item.get("required_action", "").strip()
         if req_action:
-            lines.append(f"- **🛠️ CISA推奨アクション**: {req_action}")
-        lines.append("")
+            lines.append("#### 🛠️ CISA推奨アクション")
+            lines.append(req_action)
+            lines.append("")
 
         # 3. CISA SSVC 評価
         ssvc_md = format_ssvc_section(item.get("ssvc"))
