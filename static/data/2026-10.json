@@ -26,6 +26,7 @@
       "date_updated": "2026-10-30T23:18:16.598Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
           "score": 10
         }
@@ -136,8 +137,8 @@
         "desc": "CVE-2026-97229 an external exploit for GitLab CI lint regex RCE. It is used only against a live GitLab target with permission. It creates a project, pushes a malicious CI configuration, triggers the CI lint endpoint, and receives command output through an HTTP callback. This is for authorized security research only."
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-111497": {
     "cve_id": "CVE-2026-111497",
@@ -166,6 +167,7 @@
       "date_updated": "2026-11-24T14:26:40.717Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
           "score": 9.2
         }
@@ -882,8 +884,8 @@
         "desc": "Check and fix hosts, Docker containers and k8s pods: leaked eMudhra CA trust, and Brotli decoder CVE-2026-111497 scanner"
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-109618": {
     "cve_id": "CVE-2026-109618",
@@ -916,6 +918,7 @@
       "date_updated": "2026-11-24T11:35:44.357Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
           "score": 9.2
         }
@@ -4396,8 +4399,8 @@
         "desc": "PoC and verification material for CVE-2026-109618 (PHP OOM bailout state corruption)"
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-109619": {
     "cve_id": "CVE-2026-109619",
@@ -4430,6 +4433,7 @@
       "date_updated": "2026-11-24T11:35:45.829Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
           "score": 9.2
         }
@@ -5195,7 +5199,7 @@
         "desc": "Non-destructive affected-version checker for CVE-2026-109619 (GHSA-6wmf-4rv5-p3rp) PHP UAF"
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   }
 }

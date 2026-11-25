@@ -26,6 +26,7 @@
       "date_updated": "2026-11-24T20:58:24.302Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A",
           "score": 9.3
         }
@@ -82,8 +83,8 @@
         "desc": "CVE-2026-131914 PoC: unauthenticated RCE in ASP.NET sites using Idunno.AntiCsrf (unkeyed ObjectStateFormatter deserialization). Single-file pure Python with DNS callback mode. Lab-tested."
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-133968": {
     "cve_id": "CVE-2026-133968",
@@ -113,6 +114,7 @@
       "date_updated": "2026-11-24T14:43:54.642Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 9.8
         }
@@ -193,8 +195,8 @@
         "desc": "MONAI Label Path Traversal to RCE"
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -223,6 +225,7 @@
       "date_updated": "2026-11-21T04:55:18.815Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 9.8
         }
@@ -293,8 +296,8 @@
         "desc": "CVE-2026-129448 Apache Roller XML-RPC deserialization : PoC, scanner, exploit, lab"
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-123890": {
     "cve_id": "CVE-2026-123890",
@@ -324,6 +327,7 @@
       "date_updated": "2026-11-21T04:55:21.214Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 9.8
         }
@@ -431,8 +435,8 @@
         "desc": "Detection-only triage for VMware vCenter CVE-2026-123890 (CVSS 9.8, VMSA-2026-0009, CISA KEV) — unauthenticated vmdir auth bypass exploited as a zero-day since Sept 2026. Grades versions against fixed builds 9.1.1.0200 / 9.0.2.0200 / 8.0 U3m and hunts BONESAW IOCs in local logs."
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -462,6 +466,7 @@
       "date_updated": "2026-11-23T22:41:19.035Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 9.8
         }
@@ -518,8 +523,8 @@
         "desc": "CVE-2026-76466: Cisco Expressway cluster database root RCE (CVSS 9.8) — Python exploit and fleet detector"
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2024-10441": {
     "cve_id": "CVE-2024-10441",
@@ -549,6 +554,7 @@
       "date_updated": "2026-11-21T04:55:19.999Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 9.8
         }
@@ -627,8 +633,8 @@
         "desc": "Writeup y PoC educativo de CVE-2024-10441 (RCE pre-auth como root en Synology DSM via synoplugind). CVE ya parcheado; uso autorizado/defensivo."
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-90817": {
     "cve_id": "CVE-2026-90817",
@@ -658,6 +664,7 @@
       "date_updated": "2026-11-19T16:45:03.576Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 9.8
         }
@@ -727,8 +734,8 @@
         "desc": ""
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -757,6 +764,7 @@
       "date_updated": "2026-11-19T04:55:17.293Z",
       "vectors": [
         {
+          "source": "adp",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 9.8
         }
@@ -828,8 +836,8 @@
         "desc": "POC for CVE-2026-90436 - unauthenticated remote class instantiation in Apache Axis 1.x via SOAP fault exceptionName, bypassing configured auth handlers. EOL software, no fix exists."
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-114713": {
     "cve_id": "CVE-2026-114713",
@@ -857,6 +865,7 @@
       "date_updated": "2026-11-23T12:07:21.654Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
           "score": 8.6
         }
@@ -923,8 +932,8 @@
         "desc": "Research on CVE-2026-114713 — UnrealIRCd labeled-response module: unescaped IRCv3 label tag allows any user to inject server-to-server commands with full server authority (CWE-140). Actively exploited, CISA KEV."
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-116606": {
     "cve_id": "CVE-2026-116606",
@@ -953,6 +962,7 @@
       "date_updated": "2026-11-16T17:19:56.177Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
           "score": 9.3
         }
@@ -1015,8 +1025,8 @@
         "desc": ""
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-125350": {
     "cve_id": "CVE-2026-125350",
@@ -1044,6 +1054,7 @@
       "date_updated": "2026-11-11T04:55:45.890Z",
       "vectors": [
         {
+          "source": "adp",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
           "score": 8.8
         }
@@ -1114,8 +1125,8 @@
         "desc": "CVE-2026-125350"
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-102895": {
     "cve_id": "CVE-2026-102895",
@@ -1147,6 +1158,7 @@
       "date_updated": "2026-11-10T04:55:56.196Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 9.8
         }
@@ -1219,8 +1231,8 @@
         "desc": "POC for CVE-2026-102895 + CVE-2026-102894 - authentication bypass pair in GPUStack: default loopback-source trust promotes unauthenticated requests to admin, plus unverified SAML callback takeover. KEV-listed. Vulnerable vs fixed controls included."
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
@@ -1248,6 +1260,7 @@
       "date_updated": "2026-11-10T04:55:54.758Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 8.1
         }
@@ -1507,8 +1520,8 @@
         "desc": "Script for CVE-2026-123158, for CTF challenges."
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -1538,6 +1551,7 @@
       "date_updated": "2026-11-10T04:55:57.375Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 9.8
         }
@@ -1642,8 +1656,8 @@
         "desc": "🚨 CVE ID: CVE-2026-116779 📦 Product: FreeSWITCH 💉 Type: Command Injection (via SIP MESSAGE) 🔥 Score: 9.8 (Critical(RCE)) +20K target"
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-123218": {
     "cve_id": "CVE-2026-123218",
@@ -1671,6 +1685,7 @@
       "date_updated": "2026-11-10T04:56:17.187Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 9.8
         }
@@ -1724,8 +1739,8 @@
         "desc": "Detection-only triage for IBM Aspera Faspex CVE-2026-123218 (CVSS 9.8, CISA KEV): grades Faspex 5 installs against the 5.0.19 PL1 fix, catches the bare-5.0.19 trap."
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   },
   "CVE-2026-119977": {
     "cve_id": "CVE-2026-119977",
@@ -1753,6 +1768,7 @@
       "date_updated": "2026-11-04T04:56:31.158Z",
       "vectors": [
         {
+          "source": "cna",
           "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
           "score": 8.1
         }
@@ -1893,7 +1909,7 @@
         "desc": "Read-only local WordPress version assessment for CVE-2026-119977."
       }
     ],
-    "first_seen": "2026-11-25T14:04:41+09:00",
-    "last_updated": "2026-11-25T14:04:41+09:00"
+    "first_seen": "2026-11-25T15:08:09+09:00",
+    "last_updated": "2026-11-25T15:08:09+09:00"
   }
 }
