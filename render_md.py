@@ -18,6 +18,17 @@ DIRTY_LIST_PATH = os.path.join(DATA_DIR, "_dirty_months.json")
 CWE_DICT_PATH = os.path.join(DATA_DIR, "cwe_dict.json")
 LOOKBACK_DAYS = 30
 
+KEYWORDS = [
+    (r"\b(rce|remote code execution)\b", "🔥 **リモートコード実行 (RCE)**"),
+    (r"\b(unauthenticated|without authentication|pre-auth)\b", "🔓 **認証不要**"),
+    (r"\b(root|system|administrator|admin)\b", "👑 **管理者権限奪取**"),
+    (r"\b(zero-click|0-click)\b", "⚡ **ゼロクリック**"),
+]
+
+FALLBACK_BADGE = "💥 **リモートからの高権限悪用 (AV:N/PR:N)**"
+TRIAGE_BADGE = "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
+RANSOMWARE_BADGE = "🦠 **ランサムウェア悪用確認**"
+
 # 1. 優先度判定マッピング: (Exploitation, Automatable, Technical Impact) -> (判定ラベル, バッジ・要約)
 SSVC_DECISION_MAP = {
     ("active", "yes", "total"):   ("Act",    "🔴 **最優先（Act）**: 極めて危険な状態です。即座にパッチ適用やネットワーク遮断を行ってください。"),
@@ -68,14 +79,59 @@ def load_json(path: str, default=None):
     return {} if default is None else default
 
 
+def is_rpe_grade(vector: str) -> bool:
+    has_av_n = "AV:N" in vector
+    has_pr_n = "PR:N" in vector
+    has_full_impact = ("C:H/I:H/A:H" in vector) or ("VC:H/VI:H/VA:H" in vector)
+    return has_av_n and has_pr_n and has_full_impact
+
+
+def needs_bod_triage(ssvc_info: dict | None) -> bool:
+    """BOD 26-04に基づくフォレンジックトリアージ要否判定（KEV掲載前提）"""
+    if not ssvc_info:
+        return False
+    impact = str(ssvc_info.get("Technical Impact", "")).lower()
+    auto = str(ssvc_info.get("Automatable", "")).lower()
+    return impact == "total" and auto == "yes"
+
+
+def evaluate_triage(item: dict) -> tuple[bool, bool, list[str]]:
+    """
+    描画時に動的トリアージを実行する。
+    戻り値: (アラート対象か, BODトリアージ要否, 付与バッジリスト)
+    """
+    details = item.get("cve_details", {})
+    vectors = details.get("vectors", [])
+    ssvc = details.get("ssvc")
+
+    triage_required = needs_bod_triage(ssvc)
+    has_rpe = any(is_rpe_grade(v.get("vector", "")) for v in vectors) or is_rpe_grade(item.get("cvss_vector", ""))
+    is_ransomware = (item.get("ransomware") == "Known")
+
+    is_target = has_rpe or triage_required or is_ransomware
+    if not is_target:
+        return False, False, []
+
+    text = f"{item.get('vulnerability_name', '')} {item.get('desc', '')}"
+    badges = [label for pattern, label in KEYWORDS if re.search(pattern, text, re.IGNORECASE)]
+    if triage_required:
+        badges.append(TRIAGE_BADGE)
+    if is_ransomware:
+        badges.append(RANSOMWARE_BADGE)
+    if not badges:
+        badges.append(FALLBACK_BADGE)
+
+    return True, triage_required, badges
+
+
 def format_cve_text(text: str | None) -> str:
     """JSONから取得したCVEテキストをHugo向けの安全なHTMLに変換する"""
     if not text:
         return ""
-    
+
     # Markdown -> HTML（生HTMLはエスケープされる）
     raw_html = _md.render(text)
-    
+
     # サニタイズ（class属性も削除し、aタグのhref/titleとhttp/httpsのみ許可）
     safe_html = nh3.clean(
         raw_html,
@@ -356,53 +412,53 @@ def format_poc_section(pocs: list[dict]) -> str:
             lines.append(f"- [{p['name']}]({p['url']}){stars}")
         lines.append("</details>")
 
-    # 偽PoCへの注意喚起を1行追加
     lines.append("")
     lines.append("> ⚠️ *GitHub上のPoCにはマルウェアを含む偽物（Fake PoC）が紛れている場合があるため、検証時は必ずコード内容を確認し隔離環境で扱ってください。*")
 
-
     return "\n".join(lines)
-
 
 
 def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
     os.makedirs(POSTS_DIR, exist_ok=True)
     md_path = os.path.join(POSTS_DIR, f"alert-{ym}.md")
 
-    items = sorted(
+    evaluated_items = []
+    for v in sorted(
         month_data.values(),
         key=lambda x: (x.get("date_added", ""), x.get("cve_id", "")),
-        reverse=True
-    )
+        reverse=True,
+    ):
+        is_target, triage_required, badges = evaluate_triage(v)
+        if is_target:
+            evaluated_items.append((v, triage_required, badges))
 
-    rw_count = sum(1 for x in items if x.get("ransomware") == "Known")
-    triage_count = sum(1 for x in items if x.get("bod_triage"))
+    rw_count = sum(1 for item, _, _ in evaluated_items if item.get("ransomware") == "Known")
+    triage_count = sum(1 for _, triage_required, _ in evaluated_items if triage_required)
 
     lines = [
         "---",
-        f'title: "💀 {ym} のRPE級・実悪用アラート（全{len(items)}件）"',
-        f"date: {items[0]['first_seen'] if items else NOW.strftime('%Y-%m-%dT%H:%M:%S+09:00')}",
+        f'title: "💀 {ym} のRPE級・実悪用アラート（全{len(evaluated_items)}件）"',
+        f"date: {evaluated_items[0][0]['first_seen'] if evaluated_items else NOW.strftime('%Y-%m-%dT%H:%M:%S+09:00')}",
         f"lastmod: {NOW.strftime('%Y-%m-%dT%H:%M:%S+09:00')}",
         "draft: false",
         "---",
         "",
-        f"最終巡回チェック: `{NOW.strftime('%Y-%m-%d %H:%M JST')}` ｜ 対象: **全 {len(items)} 件**（うち要トリアージ: **{triage_count} 件** / ランサムウェア悪用: **{rw_count} 件**）",
+        f"最終巡回チェック: `{NOW.strftime('%Y-%m-%d %H:%M JST')}` ｜ 対象: **全 {len(evaluated_items)} 件**（うち要トリアージ: **{triage_count} 件** / ランサムウェア悪用: **{rw_count} 件**）",
         "",
         "---",
         ""
     ]
 
-    for item in items:
+    for item, triage_required, badges_list in evaluated_items:
         cve_id = item["cve_id"]
         vendor = item.get("vendor", "")
         product = item.get("product", "")
         vuln_name = item.get("vulnerability_name", "")
-        
         details = item.get("cve_details", {})
 
         # 見出しバッジ
         title_badges = []
-        if item.get("bod_triage"):
+        if triage_required:
             title_badges.append("🔬 要フォレンジック")
         if item.get("ransomware") == "Known":
             title_badges.append("🦠 ランサム繁殖")
@@ -417,12 +473,11 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
             lines.append(f"**{vuln_name}**")
         lines.append("")
 
-        # 1. サマリーテーブル（重要指標を1箇所に集約して視認性向上）
-        badges_list = item.get("badges", [])
+        # 1. サマリーテーブル
         badges_display = " / ".join(badges_list) if badges_list else "-"
         triage_str = (
             "🔬 **必要（BOD 26-04: パッチ前にログ保全・侵害調査を実施）**"
-            if item.get("bod_triage")
+            if triage_required
             else "不要（通常の期限内パッチ適用で対応）"
         )
         cvss_str = format_cvss_inline(item, details.get("vectors", []))
@@ -505,7 +560,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
             for exp in details["exploits"]:
                 lines.append(format_cve_text(exp))
                 lines.append("")
-        
+
         poc_md = format_poc_section(item.get("pocs", []))
         if poc_md:
             lines.append(poc_md)

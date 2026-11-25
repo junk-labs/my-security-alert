@@ -27,17 +27,6 @@ POC_JSON_BASE = "https://raw.githubusercontent.com/nomi-sec/PoC-in-GitHub/refs/h
 NVD_JSON_BASE = "https://raw.githubusercontent.com/nomi-sec/NVD-Database/refs/heads/master"
 JVN_API = "https://jvndb.jvn.jp/myjvn"
 
-KEYWORDS = [
-    (r"\b(rce|remote code execution)\b", "🔥 **リモートコード実行 (RCE)**"),
-    (r"\b(unauthenticated|without authentication|pre-auth)\b", "🔓 **認証不要**"),
-    (r"\b(root|system|administrator|admin)\b", "👑 **管理者権限奪取**"),
-    (r"\b(zero-click|0-click)\b", "⚡ **ゼロクリック**"),
-]
-
-FALLBACK_BADGE = "💥 **リモートからの高権限悪用 (AV:N/PR:N)**"
-TRIAGE_BADGE = "🔬 **証拠保全・侵害調査が必要 (BOD 26-04)**"
-RANSOMWARE_BADGE = "🦠 **ランサムウェア悪用確認**"
-
 def create_cached_session():
     """URLパターンごとに有効期限を分けたHTTPキャッシュセッションを作成"""
     os.makedirs(CACHE_DIR, exist_ok=True)
@@ -394,15 +383,8 @@ def get_github_pocs(cve_id):
         return []
 
 
-def is_rpe_grade(vector):
-    has_av_n = "AV:N" in vector
-    has_pr_n = "PR:N" in vector
-    has_full_impact = ("C:H/I:H/A:H" in vector) or ("VC:H/VI:H/VA:H" in vector)
-    return has_av_n and has_pr_n and has_full_impact
-
-
 def select_primary_vector(vectors: list, prefer_cna: bool = True) -> dict:
-    """RPE条件・取得元(CNA/ADP)・スコア・CVSSバージョンの優先度で代表ベクターを選定する"""
+    """取得元(CNA/ADP)・スコア・CVSSバージョンの優先度で代表ベクターを選定する"""
     if not vectors:
         return {"vector": "N/A", "score": "N/A"}
 
@@ -418,18 +400,9 @@ def select_primary_vector(vectors: list, prefer_cna: bool = True) -> dict:
         source_rank = 1 if (is_cna == prefer_cna) else 0
         ver_rank = 3 if vec.startswith("CVSS:4.0") else (2 if vec.startswith("CVSS:3.1") else 1)
 
-        return (is_rpe_grade(vec), source_rank, score, ver_rank)
+        return (source_rank, score, ver_rank)
 
     return max(vectors, key=sort_key)
-
-
-def needs_bod_triage(ssvc_info):
-    """BOD 26-04に基づくフォレンジックトリアージ要否判定（KEV掲載前提）"""
-    if not ssvc_info:
-        return False
-    impact = str(ssvc_info.get("Technical Impact", "")).lower()
-    auto = str(ssvc_info.get("Automatable", "")).lower()
-    return impact == "total" and auto == "yes"
 
 
 def get_epss_score(cve_id):
@@ -477,22 +450,6 @@ def get_jvn_info(cve_id):
     except Exception:
         return None
 
-
-def extract_badges(text):
-    badges = []
-    for pattern, label in KEYWORDS:
-        if re.search(pattern, text, re.IGNORECASE):
-            badges.append(label)
-    return badges
-
-def update_badge(badges: list, new_badge: str) -> bool:
-    """重複を防ぎつつバッジを追加し、フォールバックバッジがあれば外す"""
-    if new_badge in badges:
-        return False
-    if FALLBACK_BADGE in badges and new_badge != FALLBACK_BADGE:
-        badges.remove(FALLBACK_BADGE)
-    badges.append(new_badge)
-    return True
 
 def load_month_data(ym):
     path = os.path.join(DATA_DIR, f"{ym}.json")
@@ -550,13 +507,8 @@ def main():
         if existing is None:
             details = get_cve_details(cve_id)
             vectors = details["vectors"]
-            triage_required = needs_bod_triage(details["ssvc"])
-            matched_vectors = [v for v in vectors if is_rpe_grade(v["vector"])]
 
             ransomware_use = vuln.get("knownRansomwareCampaignUse", "Unknown")
-
-            if not matched_vectors and not triage_required and ransomware_use == "Unknown":
-                continue
 
             merged_cwes = list(dict.fromkeys(vuln.get("cwes", []) + list(details["cwes_map"].keys())))
             if sync_cwe_dict(details["cwes_map"], cwe_dict, merged_cwes):
@@ -573,14 +525,6 @@ def main():
             desc = vuln.get("shortDescription", "")
             name = vuln.get("vulnerabilityName", "")
 
-            badges = extract_badges(f"{name} {desc}")
-            if triage_required:
-                badges.append(TRIAGE_BADGE)
-            if ransomware_use == "Known":
-                badges.append(RANSOMWARE_BADGE)
-            if not badges:
-                badges.append(FALLBACK_BADGE)
-
             month_data[cve_id] = {
                 "cve_id": cve_id,
                 "vendor": vuln.get("vendorProject", ""),
@@ -591,11 +535,9 @@ def main():
                 "desc": desc,
                 "required_action": vuln.get("requiredAction", ""),
                 "notes": vuln.get("notes", ""),
-                "badges": badges,
                 "cvss_score": primary_vec["score"],
                 "cvss_vector": primary_vec["vector"],
                 "ransomware": ransomware_use,
-                "bod_triage": triage_required,
                 "cwes": merged_cwes,
                 "cve_details": details,
                 "epss": epss_cur,
@@ -640,7 +582,6 @@ def main():
                 existing["ransomware"] = cur_ransomware
                 updated = True
                 if cur_ransomware == "Known":
-                    update_badge(existing["badges"], RANSOMWARE_BADGE)
                     important_update = True
                     print(f"[RANSOMWARE KNOWN] {cve_id}")
 
@@ -679,12 +620,6 @@ def main():
                         if key in ("cpes", "ssvc"):
                             important_update = True
                             print(f"[{key.upper()} ADDED] {cve_id}")
-
-                if new_details.get("ssvc") and not existing.get("bod_triage"):
-                    if needs_bod_triage(new_details["ssvc"]):
-                        existing["bod_triage"] = True
-                        update_badge(existing["badges"], TRIAGE_BADGE)
-                        important_update = True
 
                 if existing.get("cvss_score") == "N/A" and new_details.get("vectors"):
                     primary_vec = select_primary_vector(new_details["vectors"])
@@ -740,6 +675,27 @@ def main():
                 dirty_months.add(ym)
                 if important_update:
                     notify_months.add(ym)
+
+    # 30日超の過去保存済みCVEについても、KEVフィード上でランサムウェア悪用へ昇格していないか軽量チェック
+    kev_ransom_known = {
+        v["cveID"]: v.get("dateAdded", "")
+        for v in vulnerabilities
+        if v.get("cveID") and v.get("knownRansomwareCampaignUse") == "Known"
+    }
+    if os.path.exists(DATA_DIR):
+        for fname in sorted(os.listdir(DATA_DIR)):
+            if not re.match(r"^\d{4}-\d{2}\.json$", fname):
+                continue
+            ym = fname[:7]
+            if ym not in months_cache:
+                months_cache[ym] = load_month_data(ym)
+            for cve_id, rec in months_cache[ym].items():
+                if cve_id in kev_ransom_known and rec.get("ransomware") != "Known":
+                    rec["ransomware"] = "Known"
+                    rec["last_updated"] = NOW.strftime("%Y-%m-%dT%H:%M:%S+09:00")
+                    dirty_months.add(ym)
+                    notify_months.add(ym)
+                    print(f"[PAST RANSOMWARE KNOWN] {cve_id} in {ym}")
 
     sorted_dirty = sorted(dirty_months)
     for ym in sorted_dirty:
