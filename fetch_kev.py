@@ -99,7 +99,7 @@ def save_cwe_dict(cwe_dict):
 def get_cve_details(cve_id):
     parts = cve_id.split("-")
     if len(parts) != 3:
-        return [], [], [], None, {}, {}, []
+        return [], [], [], None, {}, {}, [], {}
     year, num = parts[1], parts[2]
     folder = f"{num[:-3]}xxx" if len(num) > 3 else "0xxx"
     url = f"{CVE_JSON_BASE}/{year}/{folder}/{cve_id}.json"
@@ -107,7 +107,7 @@ def get_cve_details(cve_id):
     try:
         data, _ = fetch_json(url)
     except Exception:
-        return [], [], [], None, {}, {}, []
+        return [], [], [], None, {}, {}, [], {}
 
     meta = data.get("cveMetadata", {})
     extra_meta = {
@@ -123,11 +123,24 @@ def get_cve_details(cve_id):
     cwes_map = {}
     references = []
     seen_urls = set()
+    en_descs = []
+    ja_descs = []
 
     containers = data.get("containers", {})
     sources = [containers.get("cna", {})] + containers.get("adp", [])
 
     for src in sources:
+        # 追加: descriptions から英語と日本語をそれぞれ抽出
+        for d in src.get("descriptions", []):
+            lang = d.get("lang", "").lower()
+            val = d.get("value", "").strip()
+            if not val:
+                continue
+            if lang.startswith("en") and val not in en_descs:
+                en_descs.append(val)
+            elif lang.startswith("ja") and val not in ja_descs:
+                ja_descs.append(val)
+
         for pt in src.get("problemTypes", []):
             for desc in pt.get("descriptions", []):
                 raw_desc = desc.get("description", "").strip()
@@ -193,7 +206,13 @@ def get_cve_details(cve_id):
                     "tags": ref.get("tags", []),
                 })
 
-    return vectors, affected_list, cpes_found, ssvc_info, cwes_map, extra_meta, references
+    cve_desc = {}
+    if en_descs:
+        cve_desc["en"] = "\n".join(en_descs)
+    if ja_descs:
+        cve_desc["ja"] = "\n".join(ja_descs)
+
+    return vectors, affected_list, cpes_found, ssvc_info, cwes_map, extra_meta, references, cve_desc
 
 
 def get_github_pocs(cve_id):
@@ -395,7 +414,7 @@ def main():
 
         # 新規CVEの場合
         if existing is None:
-            vectors, affected_list, cpes_found, ssvc_info, cwes_map, extra_meta, references = get_cve_details(cve_id)
+            vectors, affected_list, cpes_found, ssvc_info, cwes_map, extra_meta, references, cve_desc = get_cve_details(cve_id)
             triage_required = needs_bod_triage(ssvc_info)
             matched_vectors = [(v, s) for v, s in vectors if is_rpe_grade(v)]
 
@@ -418,7 +437,8 @@ def main():
                 vec_str, score = "N/A", "N/A"
 
             epss_cur, epss_pct  = get_epss_score(cve_id)
-            jvn_info = get_jvn_info(cve_id)
+            # 変更: CVE側から日本語が取れなかった場合のみ JVN を取得
+            jvn_info = None if cve_desc.get("ja") else get_jvn_info(cve_id)
             pocs = get_github_pocs(cve_id)
 
             desc = vuln.get("shortDescription", "")
@@ -469,6 +489,7 @@ def main():
                 "cpes": cpes_found,
                 "cwes": merged_cwes,
                 "references": references,
+                "cve_desc": cve_desc,
                 "jvn": jvn_info,
                 "jvn_just_added": bool(jvn_info),
                 "pocs": pocs,
@@ -511,27 +532,34 @@ def main():
                     important_update = True
                     print(f"[RANSOMWARE KNOWN] {cve_id}")
 
+            ex_cve_desc = existing.get("cve_desc", {})
             has_unregistered_cwe = any(c not in cwe_dict for c in existing.get("cwes", []))
             if (
                 not existing.get("cpes")
                 or not existing.get("affected")
                 or not existing.get("ssvc")
                 or not existing.get("cwes")
+                or not ex_cve_desc.get("en")  # 追加: 英語詳細未取得時も再チェック
+                or (not ex_cve_desc.get("ja") and not existing.get("jvn"))  # 追加: 日本語未取得時も再チェック
                 or has_unregistered_cwe
             ):
-                _, affected_list, cpes_found, ssvc_info, cwes_map, extra_meta, references = get_cve_details(cve_id)
+                _, affected_list, cpes_found, ssvc_info, cwes_map, extra_meta, references, cve_desc = get_cve_details(cve_id)
+
                 for cwe_id, eng_desc in cwes_map.items():
                     if cwe_id not in cwe_dict and eng_desc:
                         cwe_dict[cwe_id] = eng_desc
                         cwe_dict_updated = True
+
                 if cpes_found and not existing.get("cpes"):
                     existing["cpes"] = cpes_found
                     updated = True
                     important_update = True
                     print(f"[CPE ADDED] {cve_id}")
+
                 if affected_list and not existing.get("affected"):
                     existing["affected"] = affected_list
                     updated = True
+
                 if ssvc_info and not existing.get("ssvc"):
                     existing["ssvc"] = ssvc_info
                     existing["bod_triage"] = needs_bod_triage(ssvc_info)  # ← 追加
@@ -540,20 +568,36 @@ def main():
                         important_update = True
                     updated = True
                     print(f"[SSVC ADDED] {cve_id}")
+
                 if not existing.get("cwes"):
                     merged_cwes = list(dict.fromkeys(vuln.get("cwes", []) + list(cwes_map.keys())))
                     if merged_cwes:
                         existing["cwes"] = merged_cwes
                         updated = True
                         print(f"[CWE ADDED] {cve_id}")
+
                 if references and not existing.get("references"):
                     existing["references"] = references
                     updated = True
+
+                # 追加: cve_desc の補完（en / ja）
+                if cve_desc:
+                    cur_desc = existing.setdefault("cve_desc", {})
+                    if cve_desc.get("en") and not cur_desc.get("en"):
+                        cur_desc["en"] = cve_desc["en"]
+                        updated = True
+                    if cve_desc.get("ja") and not cur_desc.get("ja"):
+                        cur_desc["ja"] = cve_desc["ja"]
+                        existing["jvn_just_added"] = True
+                        updated = True
+                        important_update = True
+                        print(f"[CVE JA ADDED] {cve_id}")
+
                 if extra_meta.get("date_updated") and existing.get("date_updated") != extra_meta["date_updated"]:
                     existing["date_updated"] = extra_meta["date_updated"]
                     updated = True
 
-            if not existing.get("jvn"):
+            if not existing.get("cve_desc", {}).get("ja") and not existing.get("jvn"):
                 jvn_info = get_jvn_info(cve_id)
                 if jvn_info:
                     existing["jvn"] = jvn_info
