@@ -18,7 +18,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-11-18T15:50:17.080Z",
-      "date_updated": "2026-11-24T20:58:23.952Z",
+      "date_updated": "2026-11-25T04:56:49.347Z",
       "vectors": [
         {
           "source": "cna",
@@ -106,7 +106,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-25T20:35:50+09:00"
   },
   "CVE-2026-131914": {
     "cve_id": "CVE-2026-131914",
@@ -127,7 +127,7 @@
     "cve_details": {
       "assigner": "Mandiant",
       "date_published": "2026-11-19T01:29:12.970Z",
-      "date_updated": "2026-11-24T20:58:24.302Z",
+      "date_updated": "2026-11-25T04:56:50.583Z",
       "vectors": [
         {
           "source": "cna",
@@ -194,7 +194,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-25T20:35:50+09:00"
   },
   "CVE-2026-132165": {
     "cve_id": "CVE-2026-132165",
