@@ -468,7 +468,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
             title_badges.append("🆕 日本語補完")
 
         header_suffix = f" {' '.join(title_badges)}" if title_badges else ""
-        lines.append(f"## 🚨 {cve_id} — {vendor} {product}{header_suffix}")
+        lines.append(f"## [🚨](#{cve_id.lower()}) {cve_id} — {vendor} {product}{header_suffix}　{{#{cve_id.lower()}}}")
         if vuln_name:
             lines.append(f"**{vuln_name}**")
         lines.append("")

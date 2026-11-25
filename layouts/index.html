@@ -2,14 +2,53 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8">
-  <title>Redirecting to {{ "/posts" | relURL }}</title>
-  <link rel="canonical" href="{{ "/posts" | absURL }}">
-  <meta http-equiv="refresh" content="0; url={{ "/posts" | relURL }}">
-  <script>
-    window.location.replace("{{ "/posts" | relURL }}");
-  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Site.Title }} | 実悪用・一撃全掌握アラート</title>
+  <meta name="description" content="{{ .Site.Params.description }}">
+
+  <!-- OGP / Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ .Site.Title }}">
+  <meta property="og:title" content="💀 {{ .Site.Title }}（実悪用・一撃全掌握アラート）">
+  <meta property="og:description" content="{{ .Site.Params.description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ .Site.Params.ogpImage | absURL }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="💀 {{ .Site.Title }}（実悪用・一撃全掌握アラート）">
+  <meta name="twitter:description" content="{{ .Site.Params.description }}">
+  <meta name="twitter:image" content="{{ .Site.Params.ogpImage | absURL }}">
+
+  <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ "index.xml" | absURL }}">
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
 </head>
 <body>
-  <p><a href="{{ "/posts" | relURL }}">こちら</a>へ移動します。</p>
+  <h1>💀 {{ .Site.Title }}</h1>
+  <p class="desc">{{ .Site.Params.description }}</p>
+
+　　<h2>固定ページ一覧</h2>
+    <ul class="post-list">
+      {{ $pages := where site.RegularPages "Section" "" }}
+      {{ range $pages.ByTitle }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{ end }}
+    </ul>
+　　<h2>月別アラート一覧</h2>
+  {{ if .Pages }}
+    <ul class="post-list">
+	  {{ $posts := where site.RegularPages "Section" "posts" }}
+      {{ range $posts.ByDate.Reverse }}
+        <li>
+          <a href="{{ .Permalink }}">{{ .Title }}</a>
+          <div style="font-size:0.85rem; color:#8b949e;">最終更新: {{ .Lastmod.Format "2006-01-02 15:04" }}</div>
+        </li>
+      {{ end }}
+    </ul>
+  {{ else }}
+    <div class="empty">😴 現在、起きるべきRPE級の実悪用脆弱性はありません。<br><span style="font-size:0.85rem; color:#8b949e;">（CVSS 9.8の単発RCE程度で騒がずおやすみなさい）</span></div>
+  {{ end }}
+
+  <footer>
+    <a href="{{ "about/" | absURL }}">ℹ️ About（掲載基準・仕組み）</a> | <a href="{{ "index.xml" | absURL }}">📡 RSSフィード購読</a> | 監視ソース: CISA KEV + CVEProject + FIRST EPSS
+  </footer>
 </body>
 </html>

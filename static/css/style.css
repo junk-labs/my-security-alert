@@ -1,0 +1,220 @@
+/* =========================================
+   共通ベーススタイル
+   ========================================= */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0d1117;
+  color: #c9d1d9;
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #ff7b72;
+}
+
+a {
+  color: #58a6ff;
+  overflow-wrap: anywhere; /* 長い参照URLやXSSペイロードのリンクで横はみ出し防止 */
+}
+
+/* =========================================
+   一覧ページ（list）専用スタイル
+   ※ .post-list または .empty を含むページに自動適用
+   ========================================= */
+body:has(.post-list, .empty) h1 {
+  border-bottom: 1px solid #30363d;
+  padding-bottom: 0.5rem;
+}
+
+body:has(.post-list, .empty) a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+body:has(.post-list, .empty) a:hover {
+  text-decoration: underline;
+}
+
+.desc {
+  color: #8b949e;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+}
+
+.post-list li {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.empty {
+  background: #161b22;
+  border: 1px dashed #30363d;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 6px;
+  color: #7ee787;
+  font-size: 1.1rem;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.85rem;
+  color: #8b949e;
+  border-top: 1px solid #30363d;
+  padding-top: 1rem;
+}
+
+/* =========================================
+   記事詳細ページ（single）専用スタイル
+   ========================================= */
+h2 {
+  color: #79c0ff;
+  border-bottom: 1px solid #30363d;
+  padding-bottom: 0.3rem;
+}
+
+h2 a {
+  text-decoration: none;
+}
+
+h3 {
+  color: #ffa657;
+  background: #161b22;
+  padding: 0.5rem 0.8rem;
+  border-left: 4px solid #ff7b72;
+  border-radius: 4px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #30363d;
+  margin: 2rem 0;
+}
+
+/* Markdown変換要素（GitHub Dark風） */
+blockquote {
+  margin: 1rem 0;
+  padding: 0.4rem 1rem;
+  color: #8b949e;
+  border-left: 4px solid #30363d;
+  background: #161b22;
+  border-radius: 0 4px 4px 0;
+}
+
+blockquote > :first-child {
+  margin-top: 0;
+}
+
+blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+ul, ol {
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+li {
+  margin-bottom: 0.3rem;
+}
+
+del {
+  color: #8b949e;
+}
+
+/* インラインコード & コードブロック */
+code {
+  background: #21262d;
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+pre {
+  background: #161b22;
+  border: 1px solid #30363d;
+  padding: 1rem;
+  border-radius: 6px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+  font-size: 0.9em;
+}
+
+/* テーブル */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.95em;
+  display: block;
+  overflow-x: auto;
+}
+
+th, td {
+  border: 1px solid #30363d;
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+}
+
+th {
+  background: #161b22;
+  color: #f0f6fc;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+tr:nth-child(even) {
+  background: #161b22;
+}
+
+tr:hover {
+  background: #21262d;
+}
+
+/* 末尾のボタン類 & フッター免責事項 */
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+.share-btn {
+  display: inline-block;
+  background: #21262d;
+  color: #f0f6fc;
+  border: 1px solid #30363d;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.share-btn:hover {
+  background: #30363d;
+}
+
+.site-footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #30363d;
+  font-size: 0.85em;
+  color: #8b949e;
+}

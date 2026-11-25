@@ -3,7 +3,7 @@ languageCode = "ja"
 title = "RPEになったら起こして by ソラリス(@djed736)"
 
 [params]
-  description = "ただの単発RCEでは起きません。「認証不要・リモート全掌握 (AV:N/PR:N)」かつ「CISA KEV（実悪用確認済み）」の時だけ自動更新される超辛口アラート。"
+  description = "ただの単発RCEでは起きません。「CISA KEV（実悪用確認済み）」掲載かつ「認証不要・リモート全掌握 (AV:N/PR:N)」な“リモートからシステムの完全掌握（RPE：Remote Privilege Escalation 級）”又はランサムウェア繫殖中の時だけ自動更新される超辛口アラート。"
   ogpImage = "ogp.png"
 
 [outputs]
