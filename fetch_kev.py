@@ -418,8 +418,10 @@ def main():
             triage_required = needs_bod_triage(ssvc_info)
             matched_vectors = [(v, s) for v, s in vectors if is_rpe_grade(v)]
 
-            # 要トリアージでもなく、従来のRPE級条件も満たさない場合はスキップ
-            if not matched_vectors and not triage_required:
+            ransomware_use = vuln.get("knownRansomwareCampaignUse", "Unknown")
+
+            # 要トリアージでもなく、ランサム悪用済でもなく、従来のRPE級条件も満たさない場合はスキップ
+            if not matched_vectors and not triage_required and ransomware_use == "Unknown":
                 continue
 
             for cwe_id, eng_desc in cwes_map.items():
@@ -443,8 +445,6 @@ def main():
 
             desc = vuln.get("shortDescription", "")
             name = vuln.get("vulnerabilityName", "")
-
-            ransomware_use = vuln.get("knownRansomwareCampaignUse", "Unknown")
 
             # バッジ組み立て処理
             badges = extract_badges(f"{name} {desc}")
