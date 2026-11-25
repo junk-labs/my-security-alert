@@ -6,6 +6,9 @@ import re
 from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 
+import nh3
+from markdown_it import MarkdownIt
+
 JST = timezone(timedelta(hours=9))
 NOW = datetime.now(JST)
 
@@ -44,12 +47,45 @@ SSVC_DETAILS = {
     }
 }
 
+# markdonwnパーサーの初期化(CVEの内容にmarkdownが入っていたらmdに事前描画してから出力)
+# CVEがアタックサーフェスになったらシャレにならんがな笑
+_md = MarkdownIt("commonmark", {"html": False, "breaks": True, "linkify": True})
+_md.enable(["table", "strikethrough"])
+_md.disable(["emphasis", "code"])
+
+# パース時に許可するHTMLタグ（最小限のホワイトリスト）
+_ALLOWED_TAGS = {
+    "p", "br", "h1", "h2", "h3", "h4", "h5", "h6",
+    "ul", "ol", "li", "blockquote", "pre", "code",
+    "del", "a", "table", "thead", "tbody", "tr", "th", "td", "hr"
+}
+
 
 def load_json(path: str, default=None):
     if os.path.exists(path):
         with open(path, "r", encoding="utf-8") as f:
             return json.load(f)
     return {} if default is None else default
+
+
+def format_cve_text(text: str | None) -> str:
+    """JSONから取得したCVEテキストをHugo向けの安全なHTMLに変換する"""
+    if not text:
+        return ""
+    
+    # Markdown -> HTML（生HTMLはエスケープされる）
+    raw_html = _md.render(text)
+    
+    # サニタイズ（class属性も削除し、aタグのhref/titleとhttp/httpsのみ許可）
+    safe_html = nh3.clean(
+        raw_html,
+        tags=_ALLOWED_TAGS,
+        attributes={"a": {"href", "title"}},
+        url_schemes={"http", "https"},
+    )
+    
+    # Hugoのショートコード誤認によるビルドエラー防止
+    return safe_html.replace("{{", "&#123;&#123;").replace("}}", "&#125;&#125;")
 
 
 def format_cwe_inline(cwes: list[str], cwe_dict: dict[str, str]) -> str:
@@ -374,11 +410,11 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
 
         if cve_ja_desc:
             lines.append("#### 🇯🇵 日本語概要 (CNA)")
-            lines.append(cve_ja_desc)
+            lines.append(format_cve_text(cve_ja_desc))
             lines.append("")
         elif jvn and jvn.get("title"):
             lines.append(f"#### 🇯🇵 JVN日本語概要: {jvn['title']} ([{jvn['id']}]({jvn['link']}))")
-            lines.append(jvn["desc"])
+            lines.append(format_cve_text(jvn["desc"]))
             lines.append("")
 
         lines.append("#### 🇺🇸 英語要約 (KEV)")
@@ -387,13 +423,13 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
 
         if cve_en_desc and cve_en_desc != kev_desc:
             lines.append("#### 📄 英語詳細 (CNA)")
-            lines.append(cve_en_desc)
+            lines.append(format_cve_text(cve_en_desc))
             lines.append("")
 
         req_action = item.get("required_action", "").strip()
         if req_action:
             lines.append("#### 🛠️ CISA推奨アクション")
-            lines.append(req_action)
+            lines.append(format_cve_text(req_action))
             lines.append("")
 
         # 3. CISA SSVC 評価
