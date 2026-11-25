@@ -98,15 +98,15 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.41,
-    "epss_max": 0.41,
+    "epss": 0.78,
+    "epss_max": 0.78,
     "epss_up_diff": 0.0,
-    "percentile": 35.8,
+    "percentile": 52.5,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T20:35:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-131914": {
     "cve_id": "CVE-2026-131914",
@@ -177,10 +177,10 @@
         "CAPEC-586": "CAPEC-586 Object Injection"
       }
     },
-    "epss": 0.61,
-    "epss_max": 0.61,
+    "epss": 4.29,
+    "epss_max": 4.29,
     "epss_up_diff": 0.0,
-    "percentile": 50.2,
+    "percentile": 91.9,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -194,7 +194,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T20:35:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-132165": {
     "cve_id": "CVE-2026-132165",
@@ -322,10 +322,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 49.8,
+    "epss": 27.16,
     "epss_max": 49.8,
     "epss_up_diff": 0.0,
-    "percentile": 98.9,
+    "percentile": 98.5,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -355,7 +355,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-134624": {
     "cve_id": "CVE-2026-134624",
@@ -416,10 +416,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.62,
-    "epss_max": 0.62,
+    "epss": 1.79,
+    "epss_max": 1.79,
     "epss_up_diff": 0.0,
-    "percentile": 50.3,
+    "percentile": 78.9,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -433,7 +433,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -516,10 +516,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 40.07,
+    "epss": 24.16,
     "epss_max": 40.07,
     "epss_up_diff": 0.0,
-    "percentile": 98.7,
+    "percentile": 98.3,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -533,7 +533,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-123890": {
     "cve_id": "CVE-2026-123890",
@@ -637,10 +637,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 3.53,
-    "epss_max": 3.53,
+    "epss": 5.01,
+    "epss_max": 5.01,
     "epss_up_diff": 0.0,
-    "percentile": 89.4,
+    "percentile": 93.0,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -670,7 +670,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2025-42884": {
     "cve_id": "CVE-2025-42884",
@@ -737,10 +737,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.9,
-    "epss_max": 0.9,
+    "epss": 1.1,
+    "epss_max": 1.1,
     "epss_up_diff": 0.0,
-    "percentile": 60.5,
+    "percentile": 65.3,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -754,7 +754,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -825,10 +825,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.19,
+    "epss": 1.12,
     "epss_max": 2.19,
     "epss_up_diff": 0.0,
-    "percentile": 82.8,
+    "percentile": 65.7,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -842,7 +842,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2024-10441": {
     "cve_id": "CVE-2024-10441",
@@ -925,10 +925,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 3.13,
+    "epss": 2.76,
     "epss_max": 3.13,
     "epss_up_diff": 0.0,
-    "percentile": 88.1,
+    "percentile": 87.0,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -950,7 +950,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-40217": {
     "cve_id": "CVE-2026-40217",
@@ -1066,10 +1066,10 @@
       ],
       "capec": {}
     },
-    "epss": 82.8,
+    "epss": 20.21,
     "epss_max": 82.8,
     "epss_up_diff": 0.0,
-    "percentile": 99.7,
+    "percentile": 98.0,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1083,7 +1083,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-90817": {
     "cve_id": "CVE-2026-90817",
@@ -1152,10 +1152,10 @@
       ],
       "capec": {}
     },
-    "epss": 34.34,
+    "epss": 18.88,
     "epss_max": 34.34,
     "epss_up_diff": 0.0,
-    "percentile": 98.4,
+    "percentile": 97.9,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1185,7 +1185,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -1261,10 +1261,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 5.87,
+    "epss": 2.7,
     "epss_max": 5.87,
     "epss_up_diff": 0.0,
-    "percentile": 93.3,
+    "percentile": 86.6,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1286,7 +1286,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-115731": {
     "cve_id": "CVE-2026-115731",
@@ -1360,10 +1360,10 @@
         "CAPEC-242": "CAPEC-242 Code Injection"
       }
     },
-    "epss": 12.84,
+    "epss": 12.58,
     "epss_max": 12.84,
     "epss_up_diff": 0.0,
-    "percentile": 96.4,
+    "percentile": 96.9,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1377,7 +1377,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-114713": {
     "cve_id": "CVE-2026-114713",
@@ -1463,7 +1463,7 @@
     "epss": 1.35,
     "epss_max": 1.35,
     "epss_up_diff": 0.0,
-    "percentile": 72.1,
+    "percentile": 71.6,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1477,7 +1477,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-123039": {
     "cve_id": "CVE-2026-123039",
@@ -1776,10 +1776,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 3.27,
+    "epss": 0.23,
     "epss_max": 3.27,
     "epss_up_diff": 0.0,
-    "percentile": 88.6,
+    "percentile": 8.4,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1793,7 +1793,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-124194": {
     "cve_id": "CVE-2026-124194",
@@ -1866,10 +1866,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 24.89,
+    "epss": 1.04,
     "epss_max": 24.89,
     "epss_up_diff": 0.0,
-    "percentile": 97.9,
+    "percentile": 63.3,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1891,7 +1891,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-111793": {
     "cve_id": "CVE-2026-111793",
@@ -1964,10 +1964,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.17,
+    "epss": 0.98,
     "epss_max": 1.17,
     "epss_up_diff": 0.0,
-    "percentile": 68.1,
+    "percentile": 61.2,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1981,7 +1981,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-20320": {
     "cve_id": "CVE-2026-20320",
@@ -2055,10 +2055,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.68,
+    "epss": 1.3,
     "epss_max": 1.68,
     "epss_up_diff": 0.0,
-    "percentile": 77.4,
+    "percentile": 70.5,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -2072,7 +2072,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-111560": {
     "cve_id": "CVE-2026-111560",
@@ -2158,10 +2158,10 @@
         "CAPEC-88": "CAPEC-88 OS Command Injection"
       }
     },
-    "epss": 63.77,
+    "epss": 10.79,
     "epss_max": 63.77,
     "epss_up_diff": 0.0,
-    "percentile": 99.2,
+    "percentile": 96.6,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -2175,7 +2175,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-116606": {
     "cve_id": "CVE-2026-116606",
@@ -2252,10 +2252,10 @@
         "CAPEC-115": "CAPEC-115 Authentication Bypass"
       }
     },
-    "epss": 74.52,
+    "epss": 13.8,
     "epss_max": 74.52,
     "epss_up_diff": 0.0,
-    "percentile": 99.5,
+    "percentile": 97.2,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -2269,7 +2269,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-125350": {
     "cve_id": "CVE-2026-125350",
@@ -2339,7 +2339,7 @@
     "epss": 6.8,
     "epss_max": 6.8,
     "epss_up_diff": 0.0,
-    "percentile": 94.1,
+    "percentile": 94.8,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -2369,7 +2369,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-102895": {
     "cve_id": "CVE-2026-102895",
@@ -2456,10 +2456,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 18.79,
+    "epss": 8.55,
     "epss_max": 18.79,
     "epss_up_diff": 0.0,
-    "percentile": 97.3,
+    "percentile": 95.8,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -2473,7 +2473,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
@@ -2609,10 +2609,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 95.54,
+    "epss": 14.21,
     "epss_max": 95.54,
     "epss_up_diff": 0.0,
-    "percentile": 99.9,
+    "percentile": 97.2,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -2762,7 +2762,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -2849,10 +2849,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 44.11,
+    "epss": 43.69,
     "epss_max": 44.11,
     "epss_up_diff": 0.0,
-    "percentile": 98.8,
+    "percentile": 99.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -2898,7 +2898,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-123218": {
     "cve_id": "CVE-2026-123218",
@@ -2966,10 +2966,10 @@
       ],
       "capec": {}
     },
-    "epss": 1.01,
+    "epss": 0.78,
     "epss_max": 1.01,
     "epss_up_diff": 0.0,
-    "percentile": 63.9,
+    "percentile": 52.4,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -2983,7 +2983,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-19868": {
     "cve_id": "CVE-2026-19868",
@@ -3049,10 +3049,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 8.04,
+    "epss": 0.54,
     "epss_max": 8.04,
     "epss_up_diff": 0.0,
-    "percentile": 94.9,
+    "percentile": 38.9,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -3074,7 +3074,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2024-27834": {
     "cve_id": "CVE-2024-27834",
@@ -3272,15 +3272,15 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.56,
+    "epss": 0.79,
     "epss_max": 1.56,
     "epss_up_diff": 0.0,
-    "percentile": 75.7,
+    "percentile": 52.8,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
   },
   "CVE-2026-119977": {
     "cve_id": "CVE-2026-119977",
@@ -3401,10 +3401,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 8.05,
+    "epss": 2.15,
     "epss_max": 8.05,
     "epss_up_diff": 0.0,
-    "percentile": 94.9,
+    "percentile": 82.8,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -3450,6 +3450,841 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T05:38:15+09:00"
+  },
+  "CVE-2026-103406": {
+    "cve_id": "CVE-2026-103406",
+    "vendor": "Hewlett Packard Enterprise (HPE)",
+    "product": "Juniper Session Smart Conductor and Session Smart Router",
+    "vulnerability_name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+    "date_added": "2026-11-25",
+    "due_date": "2026-11-28",
+    "desc": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://supportportal.juniper.net/s/article/2026-10-On-Demand-Security-Bulletin-Session-Smart-Router-and-Session-Smart-Conductor-Multiple-internally-discovered-vulnerabilities-resolved ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-78"
+    ],
+    "cve_details": {
+      "assigner": "juniper",
+      "date_published": "2026-10-28T16:35:53.323Z",
+      "date_updated": "2026-11-25T17:32:56.503Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 9.8
+        }
+      ],
+      "affected": [
+        "Juniper Networks Session Smart Conductor (`0 〜 < 7.0.5, 7.1.0 〜 < 7.1.7, 7.2.0 〜 < 7.2.3`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-78": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+      },
+      "references": [
+        {
+          "url": "https://supportportal.juniper.net/JSA112183",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-103406",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "An Improper Neutralization of Special Elements used in an OS Command vulnerability in the AutomatedProvisioner in Juniper Networks Session Smart Conductor allows a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID."
+      },
+      "exploits": [
+        "At least one instance of malicious exploitation has been reported to the Juniper SIRT. Customers are encouraged to upgrade to a fixed release as soon as possible and in the meantime take steps to mitigate this vulnerability."
+      ],
+      "workarounds": [
+        "No available workarounds exist for this issue."
+      ],
+      "solutions": [
+        "The following software releases of Session Smart Conductor have been updated to resolve these specific issues:\n  *  7.0.5 \n\nand all subsequent releases;\n  *  7.1.7 \n\nand all subsequent releases;\n  *  7.2.3 and all subsequent releases."
+      ],
+      "capec": {}
+    },
+    "epss": 0.86,
+    "epss_max": 0.86,
+    "epss_up_diff": 0.0,
+    "percentile": 56.0,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "Frostmoon39206/CVE-2026-103406-PoC",
+        "url": "https://github.com/Frostmoon39206/CVE-2026-103406-PoC",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-11-25",
+        "desc": "Technical analysis of CVE-2026-103406 (Juniper Session Smart Conductor OS Command Injection). PoC Skeleton for patch verification. For full weaponized pipeline, contact: andysnyderef1982@proton.me"
+      }
+    ],
+    "first_seen": "2026-11-26T05:38:15+09:00",
+    "last_updated": "2026-11-26T05:38:15+09:00"
+  },
+  "CVE-2026-133469": {
+    "cve_id": "CVE-2026-133469",
+    "vendor": "Vates",
+    "product": "Xen Orchestra",
+    "vulnerability_name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+    "date_added": "2026-11-25",
+    "due_date": "2026-11-28",
+    "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-287",
+      "CWE-1287"
+    ],
+    "cve_details": {
+      "assigner": "GitHub_M",
+      "date_published": "2026-11-23T17:07:16.240Z",
+      "date_updated": "2026-11-25T20:17:23.054Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 9.8
+        }
+      ],
+      "affected": [
+        "vatesfr xen-orchestra (`< 6.9.2, >= 6.10.0, < 6.10.1`)",
+        "xen-orchestra xo-server (`< 5.211.2, >= 5.213.0, < 5.213.1`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-287": "Improper Authentication",
+        "CWE-1287": "Improper Validation of Specified Type of Input"
+      },
+      "references": [
+        {
+          "url": "https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-2r3w-c2vx-fv5g",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://github.com/vatesfr/xen-orchestra/pull/10748",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/vatesfr/xen-orchestra/commit/50166fe3a49c02069d35ba9046ca4a1f77f4e11d",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133469",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "XO (Xen Orchestra) is a solution to visualize, manage, backup and delegate your XCP-ng (or XenServer) infrastructure. Prior to 6.9.2 and 6.10.1, REST cookie parsing turns authenticationToken=j:%7B%7D into {}. REST authentication passes that object to the XO token provider without requiring a string. The token collection treats {} as an unfiltered lookup and returns its first token; the provider authenticates as that token's owner if it is unexpired. The authenticated /rest/v0/users/me/authentication_tokens route then returns reusable login token IDs. This vulnerability is actively exploited in the wild. This vulnerability is fixed in 6.9.2 and 6.10.1."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.1,
+    "epss_max": 1.1,
+    "epss_up_diff": 0.0,
+    "percentile": 65.3,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "googlesky/CVE-2026-133469",
+        "url": "https://github.com/googlesky/CVE-2026-133469",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-11-23",
+        "desc": "Xen Orchestra: cookie authenticationToken=j:{} decodes to an object that passes the token-ID truthiness check and triggers an unfiltered lookup — auth bypass as admin. Verbatim guard from 50166fe^ vs fix: admin auth on vuln, no lookup on fixed"
+      }
+    ],
+    "first_seen": "2026-11-26T05:38:15+09:00",
+    "last_updated": "2026-11-26T05:38:15+09:00"
+  },
+  "CVE-2025-41450": {
+    "cve_id": "CVE-2025-41450",
+    "vendor": "Danfoss",
+    "product": "AK-SM 800A Series",
+    "vulnerability_name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+    "date_added": "2026-11-25",
+    "due_date": "2026-12-09",
+    "desc": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2025-03-01 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
+    "cvss_score": 8.2,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:L/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-305"
+    ],
+    "cve_details": {
+      "assigner": "Danfoss",
+      "date_published": "2025-05-08T09:41:20.881Z",
+      "date_updated": "2026-11-25T20:17:18.902Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:L/A:H",
+          "score": 8.2
+        }
+      ],
+      "affected": [
+        "Danfoss AK-SM 8xxA Series (`0 〜 < 4.2`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-305": "Authentication Bypass by Primary Weakness"
+      },
+      "references": [
+        {
+          "url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2025-03-01/",
+          "tags": []
+        },
+        {
+          "url": "https://github.com/msuiche/fromagegate",
+          "tags": [
+            "exploit"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-41450",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Improper Authentication vulnerability in Danfoss AKSM8xxA Series.This issue affects Danfoss AK-SM 8xxA Series prior to version 4.2"
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.51,
+    "epss_max": 0.51,
+    "epss_up_diff": 0.0,
+    "percentile": 37.0,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "msuiche/fromagegate",
+        "url": "https://github.com/msuiche/fromagegate",
+        "stars": 11,
+        "forks": 2,
+        "created_at": "2026-10-13",
+        "desc": "FROMAGEGATE — PoC + detection toolkit for Danfoss AK-SM 8xxA CVE-2025-41450/-41451/-41452 (code-of-the-day auth bypass, alarm-to-mail RCE, nginx config injection). For detection-signature development."
+      },
+      {
+        "name": "Nero22k/CVE-2025-41450_poc",
+        "url": "https://github.com/Nero22k/CVE-2025-41450_poc",
+        "stars": 3,
+        "forks": 0,
+        "created_at": "2026-10-13",
+        "desc": "CVE-2025-41450"
+      },
+      {
+        "name": "GabrieleDattile/CVE-2025-41450-Fromagegate",
+        "url": "https://github.com/GabrieleDattile/CVE-2025-41450-Fromagegate",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-02",
+        "desc": "Technical post-mortem, vulnerability analysis, and OT defense blueprint for CVE-2025-41450 & the October 2026 Fromagegate retail cold-chain sabotage incident."
+      }
+    ],
+    "first_seen": "2026-11-26T05:38:15+09:00",
+    "last_updated": "2026-11-26T05:38:15+09:00"
+  },
+  "CVE-2023-25914": {
+    "cve_id": "CVE-2023-25914",
+    "vendor": "Danfoss",
+    "product": "AK-SM 800A Series",
+    "vulnerability_name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+    "date_added": "2026-11-25",
+    "due_date": "2026-11-28",
+    "desc": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2023-08-01 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
+    "cvss_score": 8.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-22"
+    ],
+    "cve_details": {
+      "assigner": "DIVD",
+      "date_published": "2023-08-21T20:30:03.122Z",
+      "date_updated": "2026-11-25T20:17:26.859Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "score": 8.8
+        }
+      ],
+      "affected": [
+        "Danfoss AK-SM800A (`< 3.3`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:o:danfoss:ak-sm_800a_firmware:*:*:*:*:*:*:*:*` (<= 3.3)"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-22": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+      },
+      "references": [
+        {
+          "url": "https://csirt.divd.nl/CVE-2023-25914",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://csirt.divd.nl/DIVD-2023-00025",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-25914",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Due to improper restriction, authenticated attackers could retrieve and read system files of the underlying server through the XML interface. The information that can be read can lead to a full system compromise."
+      },
+      "exploits": [],
+      "workarounds": [
+        "Upgrade to the latest patch, which is version 3.3."
+      ],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.08,
+    "epss_max": 1.08,
+    "epss_up_diff": 0.0,
+    "percentile": 64.6,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-11-26T05:38:15+09:00",
+    "last_updated": "2026-11-26T05:38:15+09:00"
+  },
+  "CVE-2023-25915": {
+    "cve_id": "CVE-2023-25915",
+    "vendor": "Danfoss",
+    "product": "AK-SM 800A Series",
+    "vulnerability_name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+    "date_added": "2026-11-25",
+    "due_date": "2026-11-28",
+    "desc": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2023-08-01 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
+    "cvss_score": 9.9,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-20"
+    ],
+    "cve_details": {
+      "assigner": "DIVD",
+      "date_published": "2023-08-21T20:30:02.375Z",
+      "date_updated": "2026-11-25T20:17:30.743Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "score": 9.9
+        }
+      ],
+      "affected": [
+        "Danfoss AK-SM800A (`< 3.3`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:o:danfoss:ak-sm_800a_firmware:*:*:*:*:*:*:*:*` (<= 3.3)"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-20": "Improper Input Validation"
+      },
+      "references": [
+        {
+          "url": "https://csirt.divd.nl/CVE-2023-25915",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://csirt.divd.nl/DIVD-2023-00025",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-25915",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Due to improper input validation, an authenticated remote attacker could execute arbitrary commands on the target system."
+      },
+      "exploits": [],
+      "workarounds": [
+        "Upgrade to the latest patch, which is version 3.3."
+      ],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.43,
+    "epss_max": 1.43,
+    "epss_up_diff": 0.0,
+    "percentile": 73.2,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-11-26T05:38:15+09:00",
+    "last_updated": "2026-11-26T05:38:15+09:00"
+  },
+  "CVE-2026-133324": {
+    "cve_id": "CVE-2026-133324",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab Not Failing Securely Vulnerability",
+    "date_added": "2026-11-25",
+    "due_date": "2026-11-28",
+    "desc": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
+    "cvss_score": 5.3,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-636"
+    ],
+    "cve_details": {
+      "assigner": "mitre",
+      "date_published": "2026-11-19T16:31:38.088Z",
+      "date_updated": "2026-11-25T20:17:36.076Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+          "score": 5.3
+        }
+      ],
+      "affected": [
+        "Mitel MiCollab (`0 〜 <= 10.3 (10.3.0.18)`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-636": "Not Failing Securely"
+      },
+      "references": [
+        {
+          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+          "tags": []
+        },
+        {
+          "url": "https://accenture.github.io/cyber-intelligence/micollab-exploitation/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133324",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an authentication bypass attack due to improper handling of authentication. A successful exploit could allow an attacker to bypass authentication and perform unauthorized actions within the context of the application. This is MTLVULN-1877."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.41,
+    "epss_max": 0.41,
+    "epss_up_diff": 0.0,
+    "percentile": 27.3,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-11-26T05:38:15+09:00",
+    "last_updated": "2026-11-26T05:38:15+09:00"
+  },
+  "CVE-2026-133275": {
+    "cve_id": "CVE-2026-133275",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "date_added": "2026-11-25",
+    "due_date": "2026-11-28",
+    "desc": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
+    "cvss_score": 5.3,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-434"
+    ],
+    "cve_details": {
+      "assigner": "mitre",
+      "date_published": "2026-11-19T16:09:46.386Z",
+      "date_updated": "2026-11-25T20:17:40.976Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+          "score": 5.3
+        }
+      ],
+      "affected": [
+        "Mitel MiCollab (`0 〜 <= 10.3 (10.3.0.18)`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-434": "Unrestricted Upload of File with Dangerous Type"
+      },
+      "references": [
+        {
+          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://accenture.github.io/cyber-intelligence/micollab-exploitation/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133275",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.32,
+    "epss_max": 0.32,
+    "epss_up_diff": 0.0,
+    "percentile": 16.9,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-11-26T05:38:15+09:00",
+    "last_updated": "2026-11-26T05:38:15+09:00"
+  },
+  "CVE-2026-133311": {
+    "cve_id": "CVE-2026-133311",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab Weak Authentication Vulnerability",
+    "date_added": "2026-11-25",
+    "due_date": "2026-12-09",
+    "desc": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133311",
+    "cvss_score": 5.9,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-1390"
+    ],
+    "cve_details": {
+      "assigner": "mitre",
+      "date_published": "2026-11-19T16:22:22.848Z",
+      "date_updated": "2026-11-25T20:17:45.615Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "score": 5.9
+        }
+      ],
+      "affected": [
+        "Mitel MiCollab (`0 〜 <= 10.3 (10.3.0.18)`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-1390": "Weak Authentication"
+      },
+      "references": [
+        {
+          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+          "tags": []
+        },
+        {
+          "url": "https://accenture.github.io/cyber-intelligence/micollab-exploitation/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133311",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system. This is MTLVULN-1863."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.4,
+    "epss_max": 0.4,
+    "epss_up_diff": 0.0,
+    "percentile": 25.4,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-11-26T05:38:15+09:00",
+    "last_updated": "2026-11-26T05:38:15+09:00"
+  },
+  "CVE-2026-133303": {
+    "cve_id": "CVE-2026-133303",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab XML Injection Vulnerability",
+    "date_added": "2026-11-25",
+    "due_date": "2026-11-28",
+    "desc": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
+    "cvss_score": 9,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-91"
+    ],
+    "cve_details": {
+      "assigner": "mitre",
+      "date_published": "2026-11-19T16:16:03.391Z",
+      "date_updated": "2026-11-25T20:17:49.498Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "score": 9
+        }
+      ],
+      "affected": [
+        "Mitel MiCollab (`0 〜 <= 10.3 (10.3.0.18)`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-91": "XML Injection"
+      },
+      "references": [
+        {
+          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+          "tags": []
+        },
+        {
+          "url": "https://accenture.github.io/cyber-intelligence/micollab-exploitation/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133303",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1862."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.52,
+    "epss_max": 0.52,
+    "epss_up_diff": 0.0,
+    "percentile": 37.1,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-11-26T05:38:15+09:00",
+    "last_updated": "2026-11-26T05:38:15+09:00"
+  },
+  "CVE-2026-133323": {
+    "cve_id": "CVE-2026-133323",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "vulnerability_name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "date_added": "2026-11-25",
+    "due_date": "2026-11-28",
+    "desc": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
+    "cvss_score": 10,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-78"
+    ],
+    "cve_details": {
+      "assigner": "mitre",
+      "date_published": "2026-11-19T16:27:10.095Z",
+      "date_updated": "2026-11-25T20:17:54.352Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+          "score": 10
+        }
+      ],
+      "affected": [
+        "Mitel MiCollab (`0 〜 <= 10.3 (10.3.0.18)`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-78": "Improper Neutralization of Special Elements used in an OS Command"
+      },
+      "references": [
+        {
+          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+          "tags": []
+        },
+        {
+          "url": "https://accenture.github.io/cyber-intelligence/micollab-exploitation/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133323",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 2.55,
+    "epss_max": 2.55,
+    "epss_up_diff": 0.0,
+    "percentile": 85.7,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "cveForge/CVE-2026-133323",
+        "url": "https://github.com/cveForge/CVE-2026-133323",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-11-24",
+        "desc": "PoC for CVE-2026-133323 — Mitel MiCollab OS Command Injection"
+      }
+    ],
+    "first_seen": "2026-11-26T05:38:15+09:00",
+    "last_updated": "2026-11-26T05:38:15+09:00"
   }
 }
