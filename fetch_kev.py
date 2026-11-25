@@ -201,9 +201,11 @@ def get_cve_details(cve_id) -> dict:
     ja_descs = []
 
     containers = data.get("containers", {})
-    sources = [containers.get("cna", {})] + containers.get("adp", [])
+    tagged_sources = [("cna", containers.get("cna", {}))] + [
+        ("adp", adp) for adp in containers.get("adp", [])
+    ]
 
-    for src in sources:
+    for src_type, src in tagged_sources:
         for d in src.get("descriptions", []):
             lang = d.get("lang", "").lower()
             val = d.get("value", "").strip()
@@ -230,6 +232,7 @@ def get_cve_details(cve_id) -> dict:
             for key in ("cvssV3_1", "cvssV3_0", "cvssV4_0"):
                 if key in metric and "vectorString" in metric[key]:
                     result["vectors"].append({
+                        "source": src_type,
                         "vector": metric[key]["vectorString"],
                         "score": metric[key].get("baseScore", "N/A"),
                     })
@@ -362,6 +365,28 @@ def is_rpe_grade(vector):
     has_pr_n = "PR:N" in vector
     has_full_impact = ("C:H/I:H/A:H" in vector) or ("VC:H/VI:H/VA:H" in vector)
     return has_av_n and has_pr_n and has_full_impact
+
+
+def select_primary_vector(vectors: list, prefer_cna: bool = True) -> dict:
+    """RPE条件・取得元(CNA/ADP)・スコア・CVSSバージョンの優先度で代表ベクターを選定する"""
+    if not vectors:
+        return {"vector": "N/A", "score": "N/A"}
+
+    def sort_key(v):
+        vec = v.get("vector", "")
+        src = v.get("source", "")
+        try:
+            score = float(v.get("score", -1))
+        except (ValueError, TypeError):
+            score = -1.0
+
+        is_cna = (src == "cna")
+        source_rank = 1 if (is_cna == prefer_cna) else 0
+        ver_rank = 3 if vec.startswith("CVSS:4.0") else (2 if vec.startswith("CVSS:3.1") else 1)
+
+        return (is_rpe_grade(vec), source_rank, score, ver_rank)
+
+    return max(vectors, key=sort_key)
 
 
 def needs_bod_triage(ssvc_info):
@@ -500,11 +525,10 @@ def main():
                 continue
 
             merged_cwes = list(dict.fromkeys(vuln.get("cwes", []) + list(details["cwes_map"].keys())))
-            cwe_dict_updated = sync_cwe_dict(details["cwes_map"], cwe_dict, merged_cwes)
+            if sync_cwe_dict(details["cwes_map"], cwe_dict, merged_cwes):
+                cwe_dict_updated = True
 
-            merged_cwes = list(dict.fromkeys(vuln.get("cwes", []) + list(details["cwes_map"].keys())))
-
-            primary_vec = matched_vectors[0] if matched_vectors else (vectors[0] if vectors else {"vector": "N/A", "score": "N/A"})
+            primary_vec = select_primary_vector(vectors)
 
             epss_cur, epss_pct = get_epss_score(cve_id)
             jvn_info = None if details["cve_desc"].get("ja") else get_jvn_info(cve_id)
@@ -600,7 +624,8 @@ def main():
                 new_details = get_cve_details(cve_id)
 
                 merged_cwes = list(dict.fromkeys(existing.get("cwes", []) + vuln.get("cwes", []) + list(new_details["cwes_map"].keys())))
-                cwe_dict_updated = sync_cwe_dict(new_details["cwes_map"], cwe_dict, merged_cwes)
+                if sync_cwe_dict(new_details["cwes_map"], cwe_dict, merged_cwes):
+                    cwe_dict_updated = True
 
                 if merged_cwes != existing.get("cwes", []):
                     existing["cwes"] = merged_cwes
@@ -608,7 +633,7 @@ def main():
                     print(f"[CWE UPDATED] {cve_id}")
 
                 for key, val in new_details.items():
-                    if key in ("date_updated"):
+                    if key in ("cve_desc", "date_updated"):
                         continue
                     if val and not cur_details.get(key):
                         cur_details[key] = val
@@ -622,6 +647,14 @@ def main():
                         existing["bod_triage"] = True
                         update_badge(existing["badges"], TRIAGE_BADGE)
                         important_update = True
+
+                if existing.get("cvss_score") == "N/A" and new_details.get("vectors"):
+                    primary_vec = select_primary_vector(new_details["vectors"])
+                    if primary_vec["score"] != "N/A":
+                        existing["cvss_score"] = primary_vec["score"]
+                        existing["cvss_vector"] = primary_vec["vector"]
+                        updated = True
+                        print(f"[CVSS ADDED] {cve_id} ({primary_vec['score']})")
 
                 if not existing.get("cwes"):
                     merged_cwes = list(dict.fromkeys(vuln.get("cwes", []) + list(new_details["cwes_map"].keys())))

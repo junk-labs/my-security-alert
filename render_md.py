@@ -137,6 +137,44 @@ def format_epss_inline(item: dict) -> str:
     return text
 
 
+def format_cvss_inline(item: dict, vectors: list) -> str:
+    """代表CVSSと取得元(CNA/ADP)を表示し、複数ある場合は折り畳みで全件出力する"""
+    primary_score = item.get("cvss_score", "N/A")
+    primary_vec = item.get("cvss_vector", "")
+
+    if not primary_vec or primary_vec == "N/A":
+        return "`N/A`"
+
+    # 代表ベクターに一致する取得元タグを特定
+    primary_src = ""
+    for v in vectors:
+        if v.get("vector") == primary_vec:
+            src = v.get("source", "").upper()
+            if src:
+                primary_src = f" **[{src}]**"
+            break
+
+    main_str = f"`{primary_score}` (`{primary_vec}`){primary_src}"
+
+    # 他にもベクター（別ソースや別バージョン）がある場合は折り畳みで表示
+    others = []
+    seen = {primary_vec}
+    for v in vectors:
+        vec = v.get("vector", "")
+        if not vec or vec in seen:
+            continue
+        seen.add(vec)
+        src = v.get("source", "").upper()
+        src_tag = f"[{src}] " if src else ""
+        others.append(f"{src_tag}`{v.get('score', 'N/A')}` (`{vec}`)")
+
+    if not others:
+        return main_str
+
+    others_html = "<br>".join(others)
+    return f"{main_str}<br><details><summary>他の評価 ({len(others)}件)</summary>{others_html}</details>"
+
+
 def format_zeroday_note(date_published: str, date_added: str) -> str:
     """CVE公開日とKEV追加日からゼロデイ判定の補足ラベルを返す"""
     if not date_published or not date_added:
@@ -382,7 +420,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
             if item.get("bod_triage")
             else "不要（通常の期限内パッチ適用で対応）"
         )
-        cvss_str = f"`{item.get('cvss_score', 'N/A')}` (`{item.get('cvss_vector', '')}`)"
+        cvss_str = format_cvss_inline(item, details.get("vectors", []))
         epss_str = format_epss_inline(item)
         cwe_str = format_cwe_inline(item.get("cwes", []), cwe_dict)
         zd_note = format_zeroday_note(details.get("date_published", ""), item.get("date_added", ""))
