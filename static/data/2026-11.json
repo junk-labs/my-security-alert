@@ -102,11 +102,16 @@
     "epss_max": 0.78,
     "epss_up_diff": 0.0,
     "percentile": 52.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-044941",
+      "title": "optimizelyのWeb Experimentationにおける重要な状態データの外部制御に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044941.html",
+      "desc": "Optimizely Web Experimentationの2026年11月17日以前のバージョンには、アカウント登録フローの取り扱いに不備があり、攻撃者が制御するコードが特定の cdn.optimizely.com のアセット内にある projectJS（別名 Project JavaScript）フィールドに存在する可能性がありました。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-131914": {
     "cve_id": "CVE-2026-131914",
@@ -181,8 +186,13 @@
     "epss_max": 4.29,
     "epss_up_diff": 0.0,
     "percentile": 91.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-044981",
+      "title": "blowdartのAntiCsrfにおける信頼できないデータのデシリアライゼーションに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044981.html",
+      "desc": "ASP.NET上のIdunno.AntiCsrfバージョン0.9.1 Betaまでにおいて、ダブルサブミットクッキーとフォームフィールドの検証における信頼されていないデータの逆シリアル化により、リモートの認証されていない攻撃者がオブジェクトインジェクションを介してコードを実行できる脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "dinosn/cve-2026-131914-poc",
@@ -194,7 +204,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-132165": {
     "cve_id": "CVE-2026-132165",
@@ -348,8 +358,13 @@
     "epss_max": 49.8,
     "epss_up_diff": 0.0,
     "percentile": 98.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-044983",
+      "title": "Project MONAIのMONAI Labelにおけるパストラバーサルの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044983.html",
+      "desc": "monailabel（別名 MONAI Label）0.8.6 未満のバージョンでは、PUT /datastore/image エンドポイントの image パラメータを介したディレクトリトラバーサルにより、リモートコード実行が可能になる脆弱性があります。この脆弱性は2026年9月から実際に悪用されていることが確認されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "foxcornlab/monai-label-scanner",
@@ -377,7 +392,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-134624": {
     "cve_id": "CVE-2026-134624",
@@ -442,8 +457,13 @@
     "epss_max": 1.79,
     "epss_up_diff": 0.0,
     "percentile": 78.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-044980",
+      "title": "n-ableのMailAssureにおけるサーバサイドのリクエストフォージェリの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044980.html",
+      "desc": "N-able MailAssure (SpamExperts) のバージョン 20261121.1943 より前のバージョンでは、リレーが設定されている場合に実行されるLDAP同期接続チェックに宛先制限がありません。認証されたAPIユーザーは、サーバーに任意の内部ホストおよびポートへ接続させることができ、その結果、到達可能なホストを特定し、内部サービスに対して細工されたデータを送信することが可能です。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "cveForge/CVE-2026-134624",
@@ -455,7 +475,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -959,8 +979,13 @@
     "epss_max": 3.13,
     "epss_up_diff": 0.0,
     "percentile": 87.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2024-029405",
+      "title": "Synology Inc. の Synology BeeStation OS および DiskStation Manager におけるエンコードおよびエスケープに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-029405.html",
+      "desc": "Synology Inc. の Synology BeeStation OS および DiskStation Manager には、エンコードおよびエスケープに関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "SHIFox8/synology-dsm-vuln-scanner",
@@ -980,7 +1005,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-40217": {
     "cve_id": "CVE-2026-40217",
@@ -1100,8 +1125,13 @@
     "epss_max": 82.8,
     "epss_up_diff": 0.0,
     "percentile": 98.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-013391",
+      "title": "LiteLLMにおける保護されていない代替チャネルに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-013391.html",
+      "desc": "LiteLLM は 2026年4月8日まで、/guardrails/test_custom_code URI におけるバイトコード書き換えを介してリモートの攻撃者が任意のコードを実行できる脆弱性を含んでいます。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "learner202649/CVE-2026-40217-PoC",
@@ -1113,7 +1143,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-90817": {
     "cve_id": "CVE-2026-90817",
@@ -1186,8 +1216,13 @@
     "epss_max": 34.34,
     "epss_up_diff": 0.0,
     "percentile": 97.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-044773",
+      "title": "Vanderbiltのredcapにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044773.html",
+      "desc": "認証されていないリモートコード実行の脆弱性が、サーベイのパススルー・ルーティングおよびデータインポート処理ロジックに見つかりました。この脆弱性により、悪意のあるユーザーがHTTPリクエストを操作してパブリックサーベイのコンテキストから意図しないコントローラールートへアクセスでき、インポート処理時に細工されたファイルパスやストリームパラメーターを供給して悪用する可能性があります。もし悪用に成功した場合、攻撃者はREDCapサーバー上で任意のコードをリモートで実行できます。攻撃者は認証されている必要はありませんが、悪用するには有効なパブリックサーベイのハッシュを知っている必要があります。この脆弱性はREDCap 13.3.0以降のバージョンに存在します。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "murrez/CVE-2026-90817",
@@ -1215,7 +1250,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -1394,8 +1429,13 @@
     "epss_max": 12.84,
     "epss_up_diff": 0.0,
     "percentile": 96.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-044025",
+      "title": "PuppetのPuppet等の複数製品における複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044025.html",
+      "desc": "影響を受けるリリースの Puppet Server で使用される Puppet のレポート処理コードにおいて、信頼されていないデータのデシリアライズにより、任意の CA が署名したエージェント証明書を所有するクライアントが、PUT リクエストで細工されたリッチデータタイプを含むレポートを送信することで、サービスユーザーとして Puppet Server 上で任意のコードを実行できる可能性があります。証明書機関が強力な検証なしにリクエストを自動署名する場合、認証されていないネットワークの攻撃者がそのような証明書を取得し得る可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "foxcornlab/puppet-enterprise-scanner",
@@ -1407,7 +1447,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-114713": {
     "cve_id": "CVE-2026-114713",
@@ -1494,8 +1534,13 @@
     "epss_max": 1.35,
     "epss_up_diff": 0.0,
     "percentile": 71.6,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-043565",
+      "title": "UnrealIRCdにおける区切り文字の不適切な無害化に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-043565.html",
+      "desc": "UnrealIRCd 6.0.0 から 6.2.7.1 より前のバージョンにおける labeled-response モジュールは、返信に IRCv3 の \"label\" メッセージタグをエスケープせずに反映してしまいます。これにより、2台以上のリンクされたサーバーが存在するネットワーク上の任意のユーザーが、サーバー権限で実行されるサーバー間コマンドを注入できるようになります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "Sable-Research/CVE-2026-114713",
@@ -1507,7 +1552,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-123039": {
     "cve_id": "CVE-2026-123039",
@@ -1810,8 +1855,13 @@
     "epss_max": 3.27,
     "epss_up_diff": 0.0,
     "percentile": 8.4,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-043676",
+      "title": "チェック・ポイント・ソフトウェア・テクノロジーズのGaia OS等の複数製品における複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-043676.html",
+      "desc": "Gaia OSのDynamicCLIデーモンはroot権限で動作しており、認証なしで接続プロセスを受け入れ、全ユーザーが書き込み可能なローカルソケット（/tmp/dynamic_socket）で待機しています。認証されたローカルユーザーはこのソケットにコマンドを送信し、そのコマンドをroot権限で実行させることが可能です。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "googlesky/CVE-2026-123039",
@@ -1823,7 +1873,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-124194": {
     "cve_id": "CVE-2026-124194",
@@ -1900,8 +1950,13 @@
     "epss_max": 24.89,
     "epss_up_diff": 0.0,
     "percentile": 63.3,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-042906",
+      "title": "マイクロソフトのMicrosoft 365 Apps等の複数製品におけるユーザによる危険なアクションに対する警告の非表示に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042906.html",
+      "desc": "Microsoft Office Outlookの製品UIはユーザーに対して安全でない操作の警告を行わず、そのため不正な攻撃者がネットワーク上でなりすましを実行できる状態になっています。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "AmesianX/CVE-2026-124194-poc",
@@ -1921,7 +1976,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-111793": {
     "cve_id": "CVE-2026-111793",
@@ -1998,8 +2053,13 @@
     "epss_max": 1.17,
     "epss_up_diff": 0.0,
     "percentile": 61.2,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-042611",
+      "title": "Webtop Media Transcoderにおける異なる領域間での不適切なリソースの移動の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042611.html",
+      "desc": "オープンウェーブメッセージング株式会社が提供するWebtop Media Transcoderには、次の脆弱性が存在します。<a href='https://cwe.mitre.org/data/definitions/669.html' target='_blank'></a><a href='https://www.cve.org/CVERecord?id=CVE-2026-111793' target='_blank'></a><ul><li>異なる領域間での不適切なリソースの移動（CWE-669） - CVE-2026-111793</li></ul>開発者によると、本脆弱性を悪用した攻撃が既に確認されているとのことです。\r\nこの脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "cveForge/CVE-2026-111793",
@@ -2011,7 +2071,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-20320": {
     "cve_id": "CVE-2026-20320",
@@ -2089,8 +2149,13 @@
     "epss_max": 1.68,
     "epss_up_diff": 0.0,
     "percentile": 70.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-043084",
+      "title": "シスコシステムズのCisco BroadWorks Application Delivery Platform等の複数製品におけるXML 外部エンティティの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-043084.html",
+      "desc": "Cisco BroadWorksのOpen Client Interface（OCI）XMLパーサに脆弱性が存在し、認証されていないリモートの攻撃者が影響を受けるシステム上の機密設定情報を読み取る可能性があります。この脆弱性は、外部エンティティの解決がデフォルトで許可されていることによりXMLエントリが不適切に解析されることが原因です。攻撃者は、細工されたXMLメッセージをOpen Client Interface - Provisioning（OCI-P）サービスに送信することで、この脆弱性を悪用できます。攻撃が成功すると、Cisco BroadWorksユーザーの権限でファイルシステム上の機密ファイルを閲覧できるようになります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "cveForge/CVE-2026-20320",
@@ -2102,7 +2167,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-111560": {
     "cve_id": "CVE-2026-111560",
@@ -2192,8 +2257,13 @@
     "epss_max": 63.77,
     "epss_up_diff": 0.0,
     "percentile": 96.6,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-043159",
+      "title": "バラクーダネットワークスのemail security gateway 300 ファームウェア等の複数製品におけるOS コマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-043159.html",
+      "desc": "特定のBarracudaアプライアンス製品において、共通のBarracudaコードを使用したタイムゾーン設定フィールド内のシェルメタ文字が不適切に無害化されるため、認証された管理者が細工されたタイムゾーン値を後に処理する際に、root権限で実行されるOSコマンドを注入できます。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "cveForge/CVE-2026-111560",
@@ -2205,7 +2275,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-116606": {
     "cve_id": "CVE-2026-116606",
@@ -2286,8 +2356,13 @@
     "epss_max": 74.52,
     "epss_up_diff": 0.0,
     "percentile": 97.2,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-043158",
+      "title": "バラクーダネットワークスのemail security gateway 300 ファームウェア等の複数製品における代替パスまたはチャネルを使用した認証回避に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-043158.html",
+      "desc": "Barracuda Email Security Gatewayのバージョン9.4.0.030より前のバージョンに存在する認証バイパスの脆弱性により、認証されていないリモート攻撃者が設定インポート機能を呼び出し、細工された互換性のあるバックアップアーカイブを復元できるようになっています。その結果、アプライアンスのグローバル設定が不正に変更される可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "watchtowrlabs/watchTowr-vs-Barracuda-RCE-CVE-2026-116606-CVE-2026-111560",
@@ -2299,7 +2374,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-125350": {
     "cve_id": "CVE-2026-125350",
@@ -2370,8 +2445,13 @@
     "epss_max": 6.8,
     "epss_up_diff": 0.0,
     "percentile": 94.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-042905",
+      "title": "GoogleのGoogle Chromeにおける解放済みメモリの使用に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042905.html",
+      "desc": "157.0.8103.50以前のGoogle ChromeにおけるXMLのUse after free脆弱性により、リモートの攻撃者が細工されたHTMLページを介してサンドボックス内で任意のコードを実行できる可能性がありました。(Chromiumセキュリティ重要度は高いです)"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "Frostmoon39206/CVE-2026-125350-PoC",
@@ -2399,7 +2479,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-102895": {
     "cve_id": "CVE-2026-102895",
@@ -2490,8 +2570,13 @@
     "epss_max": 18.79,
     "epss_up_diff": 0.0,
     "percentile": 95.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-042607",
+      "title": "GPUStackにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042607.html",
+      "desc": "GPUStackは、AIモデルのサービングおよびGPUインスタンスのプロビジョニングのためのオープンソースのGPUクラスター管理ツールです。バージョン2.2.0より前のgpustack/api/auth.py内のget_current_user関数では、force_auth_localhostがデフォルトでfalseの場合、ループバック要求の送信元を組み込みの管理者として扱っていました。リモートリクエストについては、client_ip_getterが同一ホストのリバースプロキシピアやクライアントが提供するX-GPUStack-Real-IPのループバック値を受け入れていたため、127.0.0.1から発信されたように見える可能性がありました。この回避策により、ユーザーやモデルの変更、永続的な管理者APIキーの作成、ワーカーおよびクラウドプロバイダーの秘密情報の漏洩、POST /v2/inference-backends/from-yamlを介したコード実行など、認証されていない管理者アクセスが許可されてしまっていました。この脆弱性は、バージョン2.1.1の展開環境で野外での悪用が確認されています。本問題はバージョン2.2.0で修正されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "fixedbyreboot/CVE-2026-102895-POC",
@@ -2503,7 +2588,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
@@ -2643,8 +2728,13 @@
     "epss_max": 95.54,
     "epss_up_diff": 0.0,
     "percentile": 97.2,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-042608",
+      "title": "OpenBSDのOpenSSHにおける予期せぬステータスコードまたは戻り値に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042608.html",
+      "desc": "Linux上のOpenSSH 10.6p2より前のバージョンのsshdは、musl libcがPAMなしで使用される場合に、パスワード認証のバイパスに対する回避策を欠いています（これは、文字列がパスワードハッシュとして意図されているかどうかの誤解釈に関連しています）。特定のアカウント設定では、256文字から1024文字の間の任意のパスワードが認証に成功します。musl libcをPAMなしで使用しているプラットフォームの例としてはAlpine Linuxが挙げられます。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "gabrielunknown/CVE-2026-123158_SSHole",
@@ -2800,7 +2890,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T12:04:12+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -2891,8 +2981,13 @@
     "epss_max": 44.11,
     "epss_up_diff": 0.0,
     "percentile": 99.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-042579",
+      "title": "FreeSWITCHにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042579.html",
+      "desc": "FreeSWITCHは、専用の電話交換機から任意の汎用ハードウェア上で動作するソフトウェア実装へのデジタルトランスフォーメーションを可能にする、ソフトウェア定義型テレコムスタックです。バージョン1.11.3以前では、sofia_presence_handle_sip_i_message()関数が受信したSIP MESSAGEのToユーザー部分をプラス記号で分割し、その左側をチャットプロトコルのセレクターとして扱っていました。apiチャットプロトコルを選択するとswitch_api_execute()に到達し、MESSAGEを受け入れたピアがFreeSWITCHのAPIコマンド（オペレーティングシステムのコマンドシェルを含む）をデーモンの権限で実行できてしまいました。内部および外部の標準プロファイルではインバウンドチャットが有効であり、認証済みプロファイルアカウントがあれば十分です。さらに、パスワード情報を持たない標準のディレクトリユーザーも影響を受ける設定で、この制限を解除することが可能です。この脆弱性により、設定情報や資格情報の漏洩、任意の通話制御、コマンド実行が可能となり、実際に野外での悪用も確認されています。本問題はバージョン1.11.3で修正されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "DeathShotXD/SIP2Shell",
@@ -2936,7 +3031,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-123218": {
     "cve_id": "CVE-2026-123218",
@@ -3008,8 +3103,13 @@
     "epss_max": 1.01,
     "epss_up_diff": 0.0,
     "percentile": 52.4,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-042936",
+      "title": "IBMのIBM Aspera Faspexにおける不正な認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042936.html",
+      "desc": "IBM Aspera Faspex 5.0.0から5.0.19までのバージョンにおいて、認可されたユーザーが特定のメッセージを作成することで、ユーザー認証を回避し、完全な管理者権限を取得する可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "foxcornlab/faspex-scanner",
@@ -3021,7 +3121,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-19868": {
     "cve_id": "CVE-2026-19868",
@@ -3091,8 +3191,13 @@
     "epss_max": 8.04,
     "epss_up_diff": 0.0,
     "percentile": 38.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-042565",
+      "title": "SonicWALLのSonicOSにおける単一要素認証の使用に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042565.html",
+      "desc": "SonicOS SSLVPNサービスにおける認証強制の脆弱性により、代替認証方法の有効な資格情報を持つユーザーがSAML認証の制御を回避できる可能性があります。攻撃が成功すると、SAMLによって強制される多要素認証（MFA）も回避される可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "cveForge/CVE-2026-19868",
@@ -3112,7 +3217,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2024-27834": {
     "cve_id": "CVE-2024-27834",
@@ -3314,11 +3419,16 @@
     "epss_max": 1.56,
     "epss_up_diff": 0.0,
     "percentile": 52.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2024-014524",
+      "title": "アップルの Safari 等複数ベンダの製品における脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-014524.html",
+      "desc": "アップルの Safari 等複数ベンダの製品には、不特定の脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-119977": {
     "cve_id": "CVE-2026-119977",
@@ -3443,8 +3553,13 @@
     "epss_max": 8.05,
     "epss_up_diff": 0.0,
     "percentile": 82.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-041898",
+      "title": "WordPress.orgのWordPress用WordPressにおけるTime-of-check Time-of-use (TOCTOU) 競合状態の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-041898.html",
+      "desc": "WordPressのコアはバージョン4.7から7.1.3までの間にリモートコード実行の脆弱性が存在します。これは、フルパッケージのコアアップグレード時に使用される予測可能でウェブアクセス可能なステージングパスが原因となっています。このため、認証されていない攻撃者がアップグレードのウィンドウ中にサーバー上でコードを実行できる可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "tc4dy/CVE-2026-119977-Toolkit",
@@ -3488,7 +3603,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-103406": {
     "cve_id": "CVE-2026-103406",
@@ -3509,7 +3624,7 @@
     "cve_details": {
       "assigner": "juniper",
       "date_published": "2026-10-28T16:35:53.323Z",
-      "date_updated": "2026-11-25T17:32:56.503Z",
+      "date_updated": "2026-11-26T04:55:45.890Z",
       "vectors": [
         {
           "source": "cna",
@@ -3574,7 +3689,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-133469": {
     "cve_id": "CVE-2026-133469",
@@ -3596,7 +3711,7 @@
     "cve_details": {
       "assigner": "GitHub_M",
       "date_published": "2026-11-23T17:07:16.240Z",
-      "date_updated": "2026-11-25T20:17:23.054Z",
+      "date_updated": "2026-11-26T04:55:46.967Z",
       "vectors": [
         {
           "source": "cna",
@@ -3675,7 +3790,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2025-41450": {
     "cve_id": "CVE-2025-41450",
@@ -3696,7 +3811,7 @@
     "cve_details": {
       "assigner": "Danfoss",
       "date_published": "2025-05-08T09:41:20.881Z",
-      "date_updated": "2026-11-25T20:17:18.902Z",
+      "date_updated": "2026-11-26T04:55:48.098Z",
       "vectors": [
         {
           "source": "cna",
@@ -3746,8 +3861,13 @@
     "epss_max": 0.51,
     "epss_up_diff": 0.0,
     "percentile": 37.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2025-005564",
+      "title": "Danfoss 製 AK-SM 8xxA シリーズにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-005564.html",
+      "desc": "Danfoss が提供する AK-SM 8xxA シリーズには、次の複数の脆弱性が存在します。\r\n\r\n　* 不適切な認証（CWE-287） - CVE-2025-41450\r\n　* コマンドインジェクション (CWE-77) - CVE-2025-41451\r\n　* システム構成または設定の外部制御 (CWE-15) - CVE-2025-41452"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "msuiche/fromagegate",
@@ -3775,7 +3895,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2023-25914": {
     "cve_id": "CVE-2023-25914",
@@ -3796,7 +3916,7 @@
     "cve_details": {
       "assigner": "DIVD",
       "date_published": "2023-08-21T20:30:03.122Z",
-      "date_updated": "2026-11-25T20:17:26.859Z",
+      "date_updated": "2026-11-26T04:55:52.508Z",
       "vectors": [
         {
           "source": "cna",
@@ -3852,11 +3972,16 @@
     "epss_max": 1.08,
     "epss_up_diff": 0.0,
     "percentile": 64.6,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2023-022350",
+      "title": "Danfoss A/S の AK-SM 800A ファームウェアにおけるパストラバーサルの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2023/JVNDB-2023-022350.html",
+      "desc": "Danfoss A/S の AK-SM 800A ファームウェアには、パストラバーサルの脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2023-25915": {
     "cve_id": "CVE-2023-25915",
@@ -3877,7 +4002,7 @@
     "cve_details": {
       "assigner": "DIVD",
       "date_published": "2023-08-21T20:30:02.375Z",
-      "date_updated": "2026-11-25T20:17:30.743Z",
+      "date_updated": "2026-11-26T04:55:53.610Z",
       "vectors": [
         {
           "source": "cna",
@@ -3933,11 +4058,16 @@
     "epss_max": 1.43,
     "epss_up_diff": 0.0,
     "percentile": 73.2,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2023-022351",
+      "title": "Danfoss A/S の AK-SM 800A ファームウェアにおける脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2023/JVNDB-2023-022351.html",
+      "desc": "Danfoss A/S の AK-SM 800A ファームウェアには、不特定の脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-133324": {
     "cve_id": "CVE-2026-133324",
@@ -3958,7 +4088,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-11-19T16:31:38.088Z",
-      "date_updated": "2026-11-25T20:17:36.076Z",
+      "date_updated": "2026-11-26T04:55:50.300Z",
       "vectors": [
         {
           "source": "cna",
@@ -4012,7 +4142,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-133275": {
     "cve_id": "CVE-2026-133275",
@@ -4033,7 +4163,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-11-19T16:09:46.386Z",
-      "date_updated": "2026-11-25T20:17:40.976Z",
+      "date_updated": "2026-11-26T04:55:51.407Z",
       "vectors": [
         {
           "source": "cna",
@@ -4089,7 +4219,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-133311": {
     "cve_id": "CVE-2026-133311",
@@ -4110,7 +4240,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-11-19T16:22:22.848Z",
-      "date_updated": "2026-11-25T20:17:45.615Z",
+      "date_updated": "2026-11-26T04:55:54.727Z",
       "vectors": [
         {
           "source": "cna",
@@ -4164,7 +4294,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-133303": {
     "cve_id": "CVE-2026-133303",
@@ -4185,7 +4315,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-11-19T16:16:03.391Z",
-      "date_updated": "2026-11-25T20:17:49.498Z",
+      "date_updated": "2026-11-26T04:55:55.907Z",
       "vectors": [
         {
           "source": "cna",
@@ -4239,7 +4369,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
@@ -4260,7 +4390,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-11-19T16:27:10.095Z",
-      "date_updated": "2026-11-25T20:17:54.352Z",
+      "date_updated": "2026-11-26T04:55:49.206Z",
       "vectors": [
         {
           "source": "cna",
@@ -4323,6 +4453,6 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   }
 }

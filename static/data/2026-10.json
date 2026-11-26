@@ -64,7 +64,12 @@
     "epss_max": 0.99,
     "epss_up_diff": 0.0,
     "percentile": 54.9,
-    "jvn": null,
+    "jvn": {
+      "id": "JVNDB-2026-041866",
+      "title": "Ivantiのconnect secureにおける予測可能な数字や識別子の生成に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-041866.html",
+      "desc": "バージョン25.1.1.3および22.8R2.6より前のIvanti Connect Secureには、予測可能なファイル名の使用が原因で、リモートの認証済み攻撃者が攻撃者が制御する内容のファイルをディスク上の既知の場所にアップロードできる脆弱性があります。"
+    },
     "jvn_just_added": false,
     "pocs": [
       {
@@ -77,7 +82,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-111357": {
     "cve_id": "CVE-2026-111357",
@@ -153,7 +158,12 @@
     "epss_max": 0.8,
     "epss_up_diff": 0.0,
     "percentile": 40.2,
-    "jvn": null,
+    "jvn": {
+      "id": "JVNDB-2026-041033",
+      "title": "Ivantiのconnect secureにおける信頼できない制御領域からの機能の組み込みに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-041033.html",
+      "desc": "Ivanti Connect Secure 22.8R2.4 は、dsinvoked ブローカーが DSCache の構成データを誤って信頼する方法を処理したため、実際に2026年10月に悪用され、権限昇格（root権限を取得すること）につながりました。"
+    },
     "jvn_just_added": false,
     "pocs": [
       {
@@ -166,7 +176,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-97229": {
     "cve_id": "CVE-2026-97229",
@@ -263,7 +273,12 @@
     "epss_max": 74.31,
     "epss_up_diff": 0.0,
     "percentile": 96.8,
-    "jvn": null,
+    "jvn": {
+      "id": "JVNDB-2026-037883",
+      "title": "GitLab.orgのGitLabにおける整数オーバーフローの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-037883.html",
+      "desc": "GitLabは、GitLab CE/EEのすべてのバージョン（19.2の19.2.8未満、19.3の19.3.5未満、および19.4の19.4.2未満）に影響を与える問題を修正しました。この問題は、特定の条件下で認証されていないユーザーが、CI/CD設定内で特別に細工された正規表現を利用し、正規表現の検証が不十分であったためにGitLabサーバー上で任意のコードを実行できる可能性があったものです。"
+    },
     "jvn_just_added": false,
     "pocs": [
       {
@@ -308,7 +323,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-76418": {
     "cve_id": "CVE-2026-76418",
@@ -376,11 +391,16 @@
     "epss_max": 8.55,
     "epss_up_diff": 0.0,
     "percentile": 61.4,
-    "jvn": null,
+    "jvn": {
+      "id": "JVNDB-2026-041069",
+      "title": "シスコシステムズのAdaptive Security Appliance (ASA) Software等の複数製品におけるNULL ポインタデリファレンスへの未チェックの戻り値に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-041069.html",
+      "desc": "Cisco Secure Firewall Adaptive Security Appliance（ASA）ソフトウェアおよび Cisco Secure Firewall Threat Defense（FTD）ソフトウェアのリモートアクセスSSL VPNサービスに存在する脆弱性により、認証されていないリモートの攻撃者がデバイスを予期せず再起動させ、サービス拒否（DoS）状態を引き起こす可能性があります。この脆弱性は、トンネルグループで二次認証が構成されている場合のロジックエラーに起因します。攻撃者は、SSLリモートアクセスVPNに接続する際に細工されたリクエストを送信することでこの脆弱性を悪用できます。攻撃が成功すると、影響を受けるデバイスが再起動し、DoS状態を引き起こすことになります。"
+    },
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-41709": {
     "cve_id": "CVE-2026-41709",
@@ -477,11 +497,16 @@
     "epss_max": 0.9,
     "epss_up_diff": 0.0,
     "percentile": 32.5,
-    "jvn": null,
+    "jvn": {
+      "id": "JVNDB-2026-040719",
+      "title": "VMwareのVMware ESXiにおける不十分なロギングに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-040719.html",
+      "desc": "VMware ESXにはログ記録が不十分であるという脆弱性があります。悪意のある管理者は、この問題を悪用して、特定の操作をログに記録されることなく実行する可能性があります。"
+    },
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-46300": {
     "cve_id": "CVE-2026-46300",
@@ -965,7 +990,12 @@
     "epss_max": 17.2,
     "epss_up_diff": 0.0,
     "percentile": 87.9,
-    "jvn": null,
+    "jvn": {
+      "id": "JVNDB-2026-017109",
+      "title": "LinuxのLinux Kernelにおける境界外書き込みに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-017109.html",
+      "desc": "Linuxカーネルにおいて、以下の脆弱性が修正されました。net: skbuffに関する連結処理時に共有フラグマーカーを保持する問題です。skb_try_coalesce()は@fromから@toへページ化されたフラグメントを添付できます。もし@fromにSKBFL_SHARED_FRAGが設定されている場合、結果としてできる@to skbは同じ外部所有もしくはページキャッシュ対応のフラグメントを含みますが、共有フラグマーカーが現在失われています。それにより、後続のインプレースライターが依存する不変条件が破られます。特にESPは、クローンされていない非線形skbがskb_cow_data()をスキップできるかを決定する前にskb_has_shared_frag()をチェックします。TCPの受信連結が共有フラグメントを未マーキングのskbに移動した場合、ESPはskb_has_shared_frag()をfalseと判断し、ページキャッシュ対応フラグメント上にインプレースで復号を行ってしまう可能性があります。skb_try_coalesce()がページ化フラグメントを転送する際にSKBFL_SHARED_FRAGを伝搬させる修正が加えられました。テールルームコピー経路では、バイトを@toの線形データにコピーするためフラグマーカーは不要です。"
+    },
     "jvn_just_added": false,
     "pocs": [
       {
@@ -1034,7 +1064,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-48356": {
     "cve_id": "CVE-2026-48356",
@@ -1288,7 +1318,12 @@
     "epss_max": 81.62,
     "epss_up_diff": 0.0,
     "percentile": 95.4,
-    "jvn": null,
+    "jvn": {
+      "id": "JVNDB-2026-023891",
+      "title": "アドビのAdobe Commerce等の複数製品における危険なタイプのファイルの無制限アップロードに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-023891.html",
+      "desc": "Adobe Commerceは、危険なタイプのファイルを無制限にアップロードできる脆弱性の影響を受けており、これにより現在のユーザーのコンテキストで任意のコードを実行される可能性があります。攻撃者はこの脆弱性を悪用して、悪意のあるスクリプトをウェブページに注入し、被害者のアカウントやセッションの権限を昇格させ、制御を奪う可能性があります。この問題を悪用するには、被害者が悪意のあるURLを訪問するか、改ざんされたウェブページと対話するというユーザーの操作が必要です。範囲が変更されました。"
+    },
     "jvn_just_added": false,
     "pocs": [
       {
@@ -1317,7 +1352,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-111497": {
     "cve_id": "CVE-2026-111497",
@@ -1663,7 +1698,12 @@
     "epss_max": 99.99,
     "epss_up_diff": 0.0,
     "percentile": 98.7,
-    "jvn": null,
+    "jvn": {
+      "id": "JVNDB-2026-039915",
+      "title": "BrotliのC言語実装における境界外書き込みの脆弱性（CVE-2026-111497）",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-039915.html",
+      "desc": "Googleのデータ圧縮アルゴリズムBrotliのC言語実装における脆弱性（CVE-2026-111497）に対するアドバイザリが公開されました。\r\n\r\n本脆弱性は「HTTP2Shell」や「Node2Shell」とも呼ばれています。<ul><li><a href='https://github.com/google/brotli/releases/tag/v1.2.1' target='_blank'>Release v1.2.1 &#183; google/brotli &#183; GitHub</a></li><li><a href='https://github.com/google/brotli/releases/tag/v1.1.1' target='_blank'>Release v1.1.1 &#183; google/brotli &#183; GitHub</a></li><li><a href='https://github.com/google/brotli/releases/tag/v1.0.10' target='_blank'>Release v1.0.10 &#183; google/brotli &#183; GitHub</a></li></ul>"
+    },
     "jvn_just_added": false,
     "pocs": [
       {
@@ -2068,7 +2108,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-26T16:41:09+09:00"
   },
   "CVE-2026-109618": {
     "cve_id": "CVE-2026-109618",
@@ -2721,17 +2761,22 @@
         "CAPEC-234": "CAPEC-234 Hijacking a privileged process"
       }
     },
-    "epss": 100.0,
+    "epss": 45.08,
     "epss_max": 100.0,
     "epss_up_diff": 0.0,
-    "percentile": 100.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 99.1,
+    "jvn": {
+      "id": "JVNDB-2026-039073",
+      "title": "PHPにおける複数の任意のコードが実行可能な脆弱性（CVE-2026-109618、CVE-2026-109619）",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-039073.html",
+      "desc": "The PHP Groupから、PHPの2件の脆弱性（CVE-2026-109618、CVE-2026-109619）に対してアドバイザリが公開されました。<ul><li><a href='https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w' target='_blank'>CVE-2026-109618: RCE via OOM corruption（GHSA-w8hw-w9fx-j79w）</a></li><li><a href='https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp' target='_blank'>CVE-2026-109619: RCE via stale global state（GHSA-6wmf-4rv5-p3rp）</a></li>"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "ikow/php2shell-poc",
         "url": "https://github.com/ikow/php2shell-poc",
-        "stars": 1996,
+        "stars": 1999,
         "forks": 665,
         "created_at": "2026-10-21",
         "desc": "CVE-2026-109618/109619 — 5 RCE chains + detection rules (Suricata, Sigma, ModSecurity). PHP session.upload_progress pre-auth exploit research."
@@ -2739,8 +2784,8 @@
       {
         "name": "eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC",
         "url": "https://github.com/eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC",
-        "stars": 1088,
-        "forks": 273,
+        "stars": 1090,
+        "forks": 274,
         "created_at": "2026-10-21",
         "desc": "Proof-of-Concept (PoC) exploit for php2shell (CVE-2026-109618 / CVE-2026-109619), demonstrating remote code execution in vulnerable PHP environments. For security research and educational purposes only."
       },
@@ -2755,7 +2800,7 @@
       {
         "name": "devploit/php2shell",
         "url": "https://github.com/devploit/php2shell",
-        "stars": 302,
+        "stars": 304,
         "forks": 82,
         "created_at": "2026-10-21",
         "desc": "CVE-2026-109618 / CVE-2026-109619 pre-auth RCE in PHP session.upload_progress (mod_php): version-aware exploit profiles, Docker labs, heap calibration and detection guidance."
@@ -2779,7 +2824,7 @@
       {
         "name": "Anton-Barinov/php2shell-patches",
         "url": "https://github.com/Anton-Barinov/php2shell-patches",
-        "stars": 144,
+        "stars": 146,
         "forks": 25,
         "created_at": "2026-10-21",
         "desc": "php2shell (CVE-2026-109618 & CVE-2026-109619) security patches for EOL PHP 5.4–8.1. Official & enhanced backports for vanilla php.net and Remi Collet trees. Restores safe file uploads & progress bars without RCE. Fleet-tested on OpenCart, WordPress, HestiaCP, aaPanel."
@@ -2787,7 +2832,7 @@
       {
         "name": "junaire/CVE-2026-109618-exploit",
         "url": "https://github.com/junaire/CVE-2026-109618-exploit",
-        "stars": 142,
+        "stars": 141,
         "forks": 81,
         "created_at": "2026-10-21",
         "desc": ""
@@ -3057,14 +3102,6 @@
         "desc": "PHP2Shell proof of concept for CVE-2026-109618 and CVE-2026-109619, with Docker labs and build-specific profiles for security research."
       },
       {
-        "name": "mnk-works/php2shell-verify",
-        "url": "https://github.com/mnk-works/php2shell-verify",
-        "stars": 9,
-        "forks": 3,
-        "created_at": "2026-10-21",
-        "desc": "Independent verification lab + PoCs: PHP session.upload_progress pre-auth RCE chains (CVE-2026-109618/109619)"
-      },
-      {
         "name": "cumakurt/php2shell-scan",
         "url": "https://github.com/cumakurt/php2shell-scan",
         "stars": 9,
@@ -3102,7 +3139,7 @@
         "stars": 9,
         "forks": 0,
         "created_at": "2026-10-26",
-        "desc": "Analysis and negative control for CVE-2026-109618/109619: which PHP builds still arm, why 8.4.27 does not, and why the chain does not transfer to PHP-FPM. Exploit withheld until 2026-11-25."
+        "desc": "Analysis and negative control for CVE-2026-109618/109619: which PHP builds still arm, why 8.4.27 does not, and why the chain does not transfer to PHP-FPM. The exploit is in ggsec-de/php2shell-lab (public since 2026-11-25)."
       },
       {
         "name": "ericmann/php2shell-ioc",
@@ -3135,6 +3172,14 @@
         "forks": 3,
         "created_at": "2026-10-21",
         "desc": "One-line mitigation for php2shell (CVE-2026-109618 / CVE-2026-109619): disables session.upload_progress across all PHP installs"
+      },
+      {
+        "name": "mnk-works/php2shell-verify",
+        "url": "https://github.com/mnk-works/php2shell-verify",
+        "stars": 8,
+        "forks": 3,
+        "created_at": "2026-10-21",
+        "desc": "Independent verification lab + PoCs: PHP session.upload_progress pre-auth RCE chains (CVE-2026-109618/109619)"
       },
       {
         "name": "mirrored-projects/PHP74-Windows-CVE2026",
@@ -3782,7 +3827,7 @@
         "stars": 2,
         "forks": 1,
         "created_at": "2026-10-21",
-        "desc": ""
+        "desc": "Defensive PHP fleet inventory and authenticated Linux shell-process canary for server administrators."
       },
       {
         "name": "zenzue/CVE-2026-109618_19",
@@ -3959,6 +4004,14 @@
         "forks": 0,
         "created_at": "2026-10-22",
         "desc": "Research notes, a calibrated exploit and a detection template for the PHP session upload-progress RCEs (CVE-2026-109618 / CVE-2026-109619)."
+      },
+      {
+        "name": "Anwar0904/php2shell-guard",
+        "url": "https://github.com/Anwar0904/php2shell-guard",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-10-22",
+        "desc": "Open-source PHP security assessment tool for CVE-2026-109618 and CVE-2026-109619. Built with React, TypeScript and Cloudflare Workers."
       },
       {
         "name": "PHPatch/phpscan",
@@ -4225,6 +4278,14 @@
         "desc": ""
       },
       {
+        "name": "Ghost-Bx1/php-exploits-CVE-2026-109618-CVE-2026-109619-CVE-2024-4577",
+        "url": "https://github.com/Ghost-Bx1/php-exploits-CVE-2026-109618-CVE-2026-109619-CVE-2024-4577",
+        "stars": 1,
+        "forks": 2,
+        "created_at": "2026-10-23",
+        "desc": "Full exploits and PoCs for php2shell (CVE-2026-109618, CVE-2026-109619) and CVE-2024-4577 - PHP critical RCE (CVSS 9.2-9.8)"
+      },
+      {
         "name": "fletto2/php56-php2shell-patches",
         "url": "https://github.com/fletto2/php56-php2shell-patches",
         "stars": 1,
@@ -4321,14 +4382,6 @@
         "desc": "CVE-2026-109618/109619 — PHP session.upload_progress pre-auth RCE toolkit + hands-on labs"
       },
       {
-        "name": "Ghost-Bx1/php-exploits-CVE-2026-109618-CVE-2026-109619-CVE-2024-4577",
-        "url": "https://github.com/Ghost-Bx1/php-exploits-CVE-2026-109618-CVE-2026-109619-CVE-2024-4577",
-        "stars": 1,
-        "forks": 1,
-        "created_at": "2026-10-23",
-        "desc": "Full exploits and PoCs for php2shell (CVE-2026-109618, CVE-2026-109619) and CVE-2024-4577 - PHP critical RCE (CVSS 9.2-9.8)"
-      },
-      {
         "name": "securibee/php2shell-tenable-skill",
         "url": "https://github.com/securibee/php2shell-tenable-skill",
         "stars": 1,
@@ -4407,6 +4460,14 @@
         "forks": 1,
         "created_at": "2026-10-21",
         "desc": "php2shell response kit. (CVE-2026-109618 / CVE-2026-109619)"
+      },
+      {
+        "name": "ashrafzaryouh/CVE-2026-109618",
+        "url": "https://github.com/ashrafzaryouh/CVE-2026-109618",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-10-21",
+        "desc": "CVE-2026-109618"
       },
       {
         "name": "scadastrangelove/php2shell",
@@ -4535,6 +4596,14 @@
         "forks": 0,
         "created_at": "2026-10-27",
         "desc": "Scanner for php2shell (CVE-2026-109618 and CVE-2026-109619)"
+      },
+      {
+        "name": "franckferman/CVE-2026-109618",
+        "url": "https://github.com/franckferman/CVE-2026-109618",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-10-26",
+        "desc": "CVE-2026-109618 - PHP session.upload_progress Heap UAF Pre-Auth RCE (CVSS 9.2)"
       },
       {
         "name": "tranlammankg/php2shell-scanner",
@@ -4889,14 +4958,6 @@
         "desc": "Backport del fix oficial de CVE-2026-109618 / CVE-2026-109619 (RCE no autenticada de PHP) a ramas EOL 5.4 a 8.1"
       },
       {
-        "name": "Anwar0904/php2shell-guard",
-        "url": "https://github.com/Anwar0904/php2shell-guard",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-10-22",
-        "desc": "Open-source PHP security assessment tool for CVE-2026-109618 and CVE-2026-109619. Built with React, TypeScript and Cloudflare Workers."
-      },
-      {
         "name": "zNexoraTech/php2shell-detector",
         "url": "https://github.com/zNexoraTech/php2shell-detector",
         "stars": 1,
@@ -4935,6 +4996,14 @@
         "forks": 0,
         "created_at": "2026-10-22",
         "desc": "PoC demonstrations for PHP vulnerabilities CVE-2026-109618 & CVE-2026-109619"
+      },
+      {
+        "name": "JumpsecLabs/phpocalypse",
+        "url": "https://github.com/JumpsecLabs/phpocalypse",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-10-22",
+        "desc": "Read-only triage script for the PHP2Shell vulnerabilities (CVE-2026-109618, CVE-2026-109619)."
       },
       {
         "name": "latadeloco/agent-php2shell",
@@ -5201,14 +5270,6 @@
         "desc": "php2shell | CVE-2026-109618 & CVE-2026-109619"
       },
       {
-        "name": "ashrafzaryouh/CVE-2026-109618",
-        "url": "https://github.com/ashrafzaryouh/CVE-2026-109618",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-10-21",
-        "desc": "CVE-2026-109618"
-      },
-      {
         "name": "ecomyseo/ecom_blockrceflaws",
         "url": "https://github.com/ecomyseo/ecom_blockrceflaws",
         "stars": 1,
@@ -5465,6 +5526,14 @@
         "desc": "Pre-auth PHP RCE framework for CVE-2026-109618/619 — ArchonX_DeadLock_Security"
       },
       {
+        "name": "spade-kk/php2shell-exploit",
+        "url": "https://github.com/spade-kk/php2shell-exploit",
+        "stars": 0,
+        "forks": 2,
+        "created_at": "2026-10-23",
+        "desc": "php2shell (CVE-2026-109618/109619) 利用工具：带来源与日期的指纹库、两条引擎、免 gdb 标定；含源码级结论——本链下限 PHP 7.0。"
+      },
+      {
         "name": "denizkoekden/php56-el-backports",
         "url": "https://github.com/denizkoekden/php56-el-backports",
         "stars": 0,
@@ -5487,14 +5556,6 @@
         "forks": 1,
         "created_at": "2026-10-23",
         "desc": "Safe, passive PHP2Shell (CVE-2026-109618/109619) exposure checker with CLI + web UI. Published by LsCom CSIRT."
-      },
-      {
-        "name": "spade-kk/php2shell-exploit",
-        "url": "https://github.com/spade-kk/php2shell-exploit",
-        "stars": 0,
-        "forks": 1,
-        "created_at": "2026-10-23",
-        "desc": "php2shell (CVE-2026-109618/109619) 利用工具：带来源与日期的指纹库、两条引擎、免 gdb 标定；含源码级结论——本链下限 PHP 7.0。"
       },
       {
         "name": "amier-ge/php2shell",
@@ -5586,7 +5647,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-109619": {
     "cve_id": "CVE-2026-109619",
@@ -6268,12 +6329,17 @@
         "CAPEC-234": "CAPEC-234 Hijacking a privileged process"
       }
     },
-    "epss": 100.0,
+    "epss": 20.75,
     "epss_max": 100.0,
     "epss_up_diff": 0.0,
-    "percentile": 100.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 98.1,
+    "jvn": {
+      "id": "JVNDB-2026-039073",
+      "title": "PHPにおける複数の任意のコードが実行可能な脆弱性（CVE-2026-109618、CVE-2026-109619）",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-039073.html",
+      "desc": "The PHP Groupから、PHPの2件の脆弱性（CVE-2026-109618、CVE-2026-109619）に対してアドバイザリが公開されました。<ul><li><a href='https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w' target='_blank'>CVE-2026-109618: RCE via OOM corruption（GHSA-w8hw-w9fx-j79w）</a></li><li><a href='https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp' target='_blank'>CVE-2026-109619: RCE via stale global state（GHSA-6wmf-4rv5-p3rp）</a></li>"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "aarsaputra/php2shell",
@@ -6326,10 +6392,18 @@
       {
         "name": "luckythandel/archivist-vm",
         "url": "https://github.com/luckythandel/archivist-vm",
-        "stars": 1,
+        "stars": 2,
         "forks": 0,
         "created_at": "2026-11-12",
         "desc": "Hard-difficulty vulnerable VM (CVE-2026-109619 attack chain). Built for OffSec UGC, released free for the community."
+      },
+      {
+        "name": "franckferman/CVE-2026-109619",
+        "url": "https://github.com/franckferman/CVE-2026-109619",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-10-26",
+        "desc": "CVE-2026-109619 - PHP session.upload_progress File Poisoning + LFI RCE (CVSS 9.2)"
       },
       {
         "name": "DarynOngera/solid-palm-tree",
@@ -6389,7 +6463,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-114625": {
     "cve_id": "CVE-2026-114625",
@@ -6467,12 +6541,17 @@
         "CAPEC-66": "CAPEC-66 SQL Injection"
       }
     },
-    "epss": 7.67,
+    "epss": 0.94,
     "epss_max": 7.67,
     "epss_up_diff": 0.0,
-    "percentile": 94.7,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 59.3,
+    "jvn": {
+      "id": "JVNDB-2026-039586",
+      "title": "Arista Networks, Inc.のVeloCloud OrchestratorにおけるSQL インジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-039586.html",
+      "desc": "VeloCloud Orchestrator (VCO) オンプレミス版にはセキュリティ上の問題が存在し、この問題によりリモートの攻撃者が特権的な内部機能にアクセスして VCO ホストに影響を与える可能性があります。攻撃が成功した場合、オーケストレーターおよびオーケストレーターによって管理されるデータの機密性、完全性、および可用性が損なわれる恐れがあります。影響を受けるシステムでは、認証済みの任意のユーザーがオペレーター権限を取得し、ローカルの「スーパーユーザーオペレーター」としてなりすますことが可能です。これには内部使用のみを目的とし、リモートアクセスが意図されていない機能へもアクセスできることが含まれます。ホスティング版（専用版を含む）の VCO も影響を受けており、すでにパッチが適用されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "definitiveref/CVE-2026-114625-Proof-Of-Concept",
@@ -6484,7 +6563,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-110447": {
     "cve_id": "CVE-2026-110447",
@@ -6555,12 +6634,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 76.15,
+    "epss": 32.87,
     "epss_max": 76.15,
     "epss_up_diff": 0.0,
-    "percentile": 99.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 98.7,
+    "jvn": {
+      "id": "JVNDB-2026-040070",
+      "title": "CollaboraのCollabora OnlineにおけるOS コマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-040070.html",
+      "desc": "NextcloudアプリであるCollabora Online内蔵のCODEサーバー（バージョン26.4.303より前のrichdocumentscode）には、2026年9月および10月に実際に悪用されたリモートコード実行の脆弱性が存在します。これはCVE-2025-66208とは異なる脆弱性であり、CODEサーバーが稼働していない場合（例：製品が最近再起動された場合）におけるproxy.phpのOSコマンドインジェクションに関するものです。この脆弱性は独立したCollabora Onlineサーバーには存在せず、CODEサーバーを用いたこの配置にのみ影響します。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "CyRouteWolf/cve-2026-110447-poc",
@@ -6580,7 +6664,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-106931": {
     "cve_id": "CVE-2026-106931",
@@ -6682,15 +6766,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.53,
+    "epss": 1.61,
     "epss_max": 2.53,
     "epss_up_diff": 0.0,
-    "percentile": 85.2,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 76.3,
+    "jvn": {
+      "id": "JVNDB-2026-000148",
+      "title": "SiteGuard Server EditionにおけるOSコマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000148.html",
+      "desc": "EGセキュアソリューションズ株式会社が提供するSiteGuard Server Editionは、Webサーバに組み込んで使用するホスト型のWAF（Web Application Firewall）です。SiteGuard Server Editionの統計機能には次の脆弱性が存在します。\r\n<ul><li>OSコマンドインジェクション（CWE-78）- CVE-2026-106931</li></ul>なお、本脆弱性の悪用が確認されています。\r\n\r\nこの脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき開発者がIPAに報告し、JPCERT/CCが開発者との調整を行いました。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-96656": {
     "cve_id": "CVE-2026-96656",
@@ -6784,12 +6873,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 19.77,
+    "epss": 14.89,
     "epss_max": 19.77,
     "epss_up_diff": 0.0,
-    "percentile": 97.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 97.3,
+    "jvn": {
+      "id": "JVNDB-2026-036173",
+      "title": "Plex, Inc.のPlex Media Serverにおけるファイル名やパス名の外部制御に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-036173.html",
+      "desc": "Plex Media Serverのバージョン1.43.3.10861以前では、管理者ユーザーが任意のファイルを書き込み可能であり、そのファイルはロード時に実行される可能性があります。設定項目のTranscoderH264Optionsは、すべてのトランスコード時にx264のオプション文字列にそのまま追加されます。起動時には、すべての.soファイルが署名や実行権限、シンボルチェックなしで実行されます。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "a3igner/plex-codec-cache-implant",
@@ -6801,7 +6895,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-96655": {
     "cve_id": "CVE-2026-96655",
@@ -6889,15 +6983,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 10.72,
+    "epss": 5.45,
     "epss_max": 10.72,
     "epss_up_diff": 0.0,
-    "percentile": 95.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 93.5,
+    "jvn": {
+      "id": "JVNDB-2026-036174",
+      "title": "Plex, Inc.のPlex Media Serverにおけるサーバサイドのリクエストフォージェリの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-036174.html",
+      "desc": "Plex Media Serverのバージョン1.43.3.10861より前のバージョンでは、認証済みユーザーが「/video/:/transcode/universal」パスパラメータを介して任意の内部または外部アドレスにリクエストを送信することが可能です。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-96654": {
     "cve_id": "CVE-2026-96654",
@@ -6985,15 +7084,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 12.69,
+    "epss": 5.73,
     "epss_max": 12.69,
     "epss_up_diff": 0.0,
-    "percentile": 96.3,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 93.8,
+    "jvn": {
+      "id": "JVNDB-2026-036175",
+      "title": "Plex, Inc.のPlex Media ServerにおけるWeb ページ内のエンコードされた URI スキームの無害化に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-036175.html",
+      "desc": "Plex Media Server 1.43.3.10861以前のバージョンには、'searchOne'に含まれるURL値を正しく無害化しない脆弱性があり、攻撃者が他のプラグインの関数を呼び出して自身のパラメータを供給することが可能です。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-96652": {
     "cve_id": "CVE-2026-96652",
@@ -7081,12 +7185,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 14.9,
+    "epss": 5.45,
     "epss_max": 14.9,
     "epss_up_diff": 0.0,
-    "percentile": 96.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 93.5,
+    "jvn": {
+      "id": "JVNDB-2026-036176",
+      "title": "Plex, Inc.のPlex Media Serverにおけるサーバサイドのリクエストフォージェリの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-036176.html",
+      "desc": "Plex Media Server 1.43.3.10861以前のバージョンは、'/player/timeline'を介したSSRFを許可していました。攻撃者は任意のX-Plex-Token値を使用し、'protocol'パラメータに完全なURLを含めることで、Plexサーバーに対して攻撃者が選択した宛先へPOSTリクエストを強制的に送信させることが可能です。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "code-zm/plex2shell",
@@ -7122,7 +7231,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-110936": {
     "cve_id": "CVE-2026-110936",
@@ -7196,12 +7305,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.97,
+    "epss": 0.35,
     "epss_max": 0.97,
     "epss_up_diff": 0.0,
-    "percentile": 62.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 20.8,
+    "jvn": {
+      "id": "JVNDB-2026-039113",
+      "title": "シーメンスのsoftware centerにおける制御されていない検索パスの要素に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-039113.html",
+      "desc": "Siemens Software Center（すべてのバージョン ＜ V4.0.9.8）に脆弱性が確認されました。影響を受けるアプリケーションは、制御されていない検索パスから動的リンクライブラリ（DLL）を読み込みます。これにより、認証されたローカルの攻撃者が、アプリケーションが検索するディレクトリに特別に細工されたDLLを配置できる可能性があり、その結果、影響を受けるアプリケーションの権限で任意のコードが実行される恐れがあります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "DAS-Bodhi/CVE-2026-110936-Siemens-Attack",
@@ -7213,7 +7327,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-102764": {
     "cve_id": "CVE-2026-102764",
@@ -7286,12 +7400,17 @@
         "CAPEC-194": "CAPEC-194 Fake the Source of Data"
       }
     },
-    "epss": 57.9,
+    "epss": 3.15,
     "epss_max": 57.9,
     "epss_up_diff": 0.0,
-    "percentile": 99.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 88.7,
+    "jvn": {
+      "id": "JVNDB-2026-038868",
+      "title": "BeyondTrust Corporationのremote supportにおけるスプーフィングによる認証回避に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-038868.html",
+      "desc": "この脆弱性は、BeyondTrustのRemote Support製品の内部コンポーネントに存在します。これらのコンポーネントは、受信したメッセージの送信元を適切に検証していませんでした。特定の条件下で、攻撃者がアプライアンス上でファイル操作を実行できるリスクがあります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "Worthes/CVE-2026-102764-Proof-of-concept",
@@ -7311,7 +7430,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2025-61624": {
     "cve_id": "CVE-2025-61624",
@@ -7548,15 +7667,20 @@
       ],
       "capec": {}
     },
-    "epss": 1.4,
+    "epss": 0.83,
     "epss_max": 1.4,
     "epss_up_diff": 0.0,
-    "percentile": 73.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 54.6,
+    "jvn": {
+      "id": "JVNDB-2026-012333",
+      "title": "フォーティネットのFortiOS等の複数製品におけるパストラバーサルの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-012333.html",
+      "desc": "Fortinet FortiOS 7.6.0から7.6.4、FortiOS 7.4.0から7.4.9、FortiOS 7.2の全バージョン、FortiOS 7.0の全バージョン、FortiOS 6.4の全バージョン、FortiPAM 1.7.0、FortiPAM 1.6の全バージョン、FortiPAM 1.5の全バージョン、FortiPAM 1.4の全バージョン、FortiPAM 1.3の全バージョン、FortiPAM 1.2の全バージョン、FortiPAM 1.1の全バージョン、FortiPAM 1.0の全バージョン、FortiProxy 7.6.0から7.6.4、FortiProxy 7.4.0から7.4.11、FortiProxy 7.2の全バージョン、FortiProxy 7.0の全バージョン、FortiSwitchManager 7.2.0から7.2.7、FortiSwitchManager 7.0.0から7.0.6において、管理者プロファイルかつ少なくとも読み書き権限を持つ認証済み攻撃者が、特定のCLIコマンドを介して任意のファイルを書き込みまたは削除できる可能性がある、制限されたディレクトリへのパス名の不適切な制限（「パストラバーサル」）[CWE-22]の脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-25T18:09:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-21589": {
     "cve_id": "CVE-2026-21589",
@@ -7680,12 +7804,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 90.95,
+    "epss": 4.28,
     "epss_max": 90.95,
     "epss_up_diff": 0.0,
-    "percentile": 99.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 91.9,
+    "jvn": {
+      "id": "JVNDB-2026-038427",
+      "title": "AtlassianのBamboo等の複数製品における外部からアクセス可能なファイルまたはディレクトリに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-038427.html",
+      "desc": "これは、Bitbucket Data Center、Confluence Data Center、Jira Service Management Data Center、Jira Software Data Center、Bamboo Data Center、Crowd Data Center、Crucible、および Fisheye に存在する脆弱性です。この任意ファイルアクセスの脆弱性により、認証されていない攻撃者が影響を受けるバージョンのウェブアプリケーションのルートディレクトリ内の特定ファイルにアクセスできるようになります。攻撃の実行には、対象ファイルの正確な名前とパスを事前に知っている必要があり、この脆弱性は攻撃者によるディレクトリ内容の列挙や一覧表示を許可しません。設定によっては機密性の高いファイルが含まれている場合があり、極めて深刻な影響を及ぼす可能性があります。この脆弱性により、認証されていないリモート攻撃者が影響を受けるバージョンのウェブアプリケーションのルートディレクトリ内の特定ファイルにアクセスできる状態となります。以下の影響を受けるバージョンでは、脆弱性の修正が必要です。-- Bitbucket Data Center: バージョン4.6.0以降、修正バージョン9.4.26、10.2.8、10.5.1 -- Confluence Data Center: バージョン5.10.0以降、修正バージョン9.2.26、10.2.19 -- Crowd Data Center: バージョン2.11.0以降、修正バージョン6.3.7、7.0.3、7.1.7、7.2.4 -- Jira Software Data Center: バージョン7.1.0以降、修正バージョン9.12.40、10.3.26、11.3.12 -- Jira Service Management Data Center: バージョン3.1.0以降、修正バージョン5.12.40、10.3.26、11.3.12 -- Bamboo Data Center: バージョン7.0.1以降、修正バージョン10.2.24、12.1.12 -- Crucible: 修正バージョン4.9.15 -- Fisheye: 修正バージョン4.9.15 -- 攻撃の実行には対象ファイルの正確な名前とパスの事前知識が必要であり、この脆弱性によりディレクトリ内容の列挙や一覧表示はできません。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "watchtowrlabs/watchTowr-vs-Atlassian-CVE-2026-21589",
@@ -7761,7 +7890,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-105134": {
     "cve_id": "CVE-2026-105134",
@@ -7871,12 +8000,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 81.76,
+    "epss": 54.97,
     "epss_max": 81.76,
     "epss_up_diff": 0.0,
-    "percentile": 99.7,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 99.3,
+    "jvn": {
+      "id": "JVNDB-2026-038462",
+      "title": "AhsayのCloud Backup Suiteにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-038462.html",
+      "desc": "Ahsay AhsayCBS バージョン10.3.2までに脆弱性が発見されました。この脆弱性はReplication Receiverコンポーネントのファイル /rps/api/json/UpdateReceivers.do に存在する不明なコードに影響を与えます。引数 random を操作することでOSコマンドインジェクションが引き起こされる可能性があります。この攻撃はリモートから実行可能です。エクスプロイトが公開されており、悪用される恐れがあります。本問題はバージョン10.3.4へのアップグレードによって解決されます。影響を受けるコンポーネントのアップグレードを推奨します。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "RayanAlmulhim/CVE-2026-105134-lab",
@@ -7888,7 +8022,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-76519": {
     "cve_id": "CVE-2026-76519",
@@ -7954,15 +8088,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 5.71,
+    "epss": 2.72,
     "epss_max": 5.71,
     "epss_up_diff": 0.0,
-    "percentile": 93.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 86.8,
+    "jvn": {
+      "id": "JVNDB-2026-038394",
+      "title": "シスコシステムズのAsyncOSにおける相対パストラバーサルの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-038394.html",
+      "desc": "Cisco Secure Email GatewayのAdvanced Malware Protection（AMP）機能に存在する脆弱性により、認証されていないリモートの攻撃者が基盤となるオペレーティングシステム上に任意のファイルを書き込む可能性があります。この脆弱性は、ファイルレピュテーションサービスが有効になっている場合にメール添付ファイルが不適切に処理されることが原因です。攻撃者は、脆弱なデバイスを経由して細工された添付ファイルを含むメールを送信することで、この脆弱性を悪用できます。悪用に成功すると、攻撃者は任意のファイルを書き込めるだけでなく、基盤となるオペレーティングシステム上でroot権限を持つコマンドを実行することが可能になります。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-105133": {
     "cve_id": "CVE-2026-105133",
@@ -8070,12 +8209,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 84.48,
+    "epss": 9.16,
     "epss_max": 84.48,
     "epss_up_diff": 0.0,
-    "percentile": 99.7,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 96.1,
+    "jvn": {
+      "id": "JVNDB-2026-038463",
+      "title": "AhsayのCloud Backup Suiteにおける認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-038463.html",
+      "desc": "Ahsay AhsayCBS バージョン10.3.2までに脆弱性が検出されました。この脆弱性は、コンポーネントAPIのファイル com/ahsay/obs/api/ApiStructsAction.java 内の関数 checkSysPwd に影響を与えます。引数 random を操作することで不適切な認証が行われる可能性があります。この攻撃はリモートで実行可能です。エクスプロイトは既に公開されており、悪用される恐れがあります。本問題を緩和するためにはバージョン10.3.4へのアップグレードが有効です。影響を受けるコンポーネントはアップグレードすることが推奨されます。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "horizon3ai/AhsayCBS-Auth-Bypass-RCE",
@@ -8087,7 +8231,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-0322": {
     "cve_id": "CVE-2026-0322",
@@ -8454,12 +8598,17 @@
         "CAPEC-242": "CAPEC-242 Code Injection"
       }
     },
-    "epss": 2.15,
+    "epss": 1.97,
     "epss_max": 2.15,
     "epss_up_diff": 0.0,
-    "percentile": 82.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 81.0,
+    "jvn": {
+      "id": "JVNDB-2026-038503",
+      "title": "Palo Alto NetworksのPAN-OSにおけるコードインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-038503.html",
+      "desc": "Palo Alto NetworksのPAN-OSソフトウェアの管理インターフェースにはリモートコード実行（RCE）の脆弱性が存在します。この脆弱性により、ネットワークアクセス権を持つ認証済み攻撃者がファイアウォール上で任意のコードをroot権限で実行できます。この問題によるセキュリティリスクは、管理インターフェースへのアクセスを信頼された内部IPアドレスのみに制限することで最小化可能です。これは当社が推奨するベストプラクティスの展開ガイドライン（https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431）に沿っています。この問題は、PAシリーズおよびVMシリーズのファイアウォール、並びにPanorama（仮想およびMシリーズ）上のPAN-OSソフトウェアに該当します。なお、Cloud NGFWおよびPrisma Accessはこの脆弱性の影響を受けません。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "Ife-ella/CVE-vulnerability",
@@ -8471,7 +8620,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-104935": {
     "cve_id": "CVE-2026-104935",
@@ -8542,12 +8691,17 @@
         "CAPEC-115": "CAPEC-115 Authentication Bypass"
       }
     },
-    "epss": 93.1,
+    "epss": 24.5,
     "epss_max": 93.1,
     "epss_up_diff": 0.0,
-    "percentile": 99.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 98.4,
+    "jvn": {
+      "id": "JVNDB-2026-037790",
+      "title": "Ivantiのconnect secureにおけるスプーフィングによる認証回避に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-037790.html",
+      "desc": "バージョン25.1.3.0未満のICSにおいて、なりすましによる認証バイパスを悪用すると、リモートの未認証攻撃者が任意のコマンドを実行することが可能です。この脆弱性はICSバージョン22.7R2.14以前には影響しません。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "0x45dd/ivanti-cve-2026-104935-check",
@@ -8567,7 +8721,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-96951": {
     "cve_id": "CVE-2026-96951",
@@ -8678,15 +8832,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 9.81,
+    "epss": 0.98,
     "epss_max": 9.81,
     "epss_up_diff": 0.0,
-    "percentile": 95.6,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 60.9,
+    "jvn": {
+      "id": "JVNDB-2026-038284",
+      "title": "マイクロソフトのOutlook Web (Outlook.com)等の複数製品におけるコマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-038284.html",
+      "desc": "Windowsシェルのコマンドで使用される特殊要素が不適切に無効化される（『コマンドインジェクション』）ため、不正な攻撃者がネットワーク経由でセキュリティ機能を回避できる可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2015-5477": {
     "cve_id": "CVE-2015-5477",
@@ -9180,9 +9339,14 @@
     "epss": 99.58,
     "epss_max": 99.58,
     "epss_up_diff": 0.0,
-    "percentile": 99.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 100.0,
+    "jvn": {
+      "id": "JVNDB-2015-003942",
+      "title": "ISC BIND 9 にサービス運用妨害 (DoS) の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2015/JVNDB-2015-003942.html",
+      "desc": "ISC BIND 9 には、サービス運用妨害 (DoS) の脆弱性が存在します。\r\n\r\nISC BIND 9 には、TKEY クエリの処理に起因するサービス運用妨害 (DoS) の脆弱性が存在します。\r\n\r\nISC のアドバイザリには次のように記載されています。\r\n\r\nISC アドバイザリ\r\nhttps://kb.isc.org/article/AA-01272/\r\n\r\n　\"An error in the handling of TKEY queries can be exploited by an attacker for use as a denial-of-service vector, as a constructed packet can use the defect to trigger a REQUIRE assertion failure, causing BIND to exit.\"\r\n\r\nまた、問題となる処理は、パケット処理のなかで境界チェックが行われる前に実行されているため、ACL や設定によって本脆弱性への攻撃を防ぐことはできません。\r\n\r\nなお、本脆弱性を使用した攻撃コードが公開されており、攻撃も確認されています。\r\n\r\nまた、National Vulnerability Database (NVD) では、CWE-19 として公開されています。\r\n\r\nCWE-19: Data Handling\r\nhttp://cwe.mitre.org/data/definitions/19.html"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "robertdavidgraham/cve-2015-5477",
@@ -9226,7 +9390,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2016-3081": {
     "cve_id": "CVE-2016-3081",
@@ -9424,11 +9588,16 @@
     "epss_max": 96.92,
     "epss_up_diff": 0.0,
     "percentile": 99.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2016-002326",
+      "title": "Apache Struts2 に任意のコード実行の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2016/JVNDB-2016-002326.html",
+      "desc": "Apache Struts2 には、任意のコードを実行可能な脆弱性が存在します。\r\n\r\nApache Struts2 には、Dynamic Method Invocation を有効にしている場合、任意のコードを実行可能な脆弱性が存在します。\r\n\r\nなお、本脆弱性を使用した proof-of-concept コードが公開されています。\r\n\r\nNational Vulnerability Database (NVD) では、CWE-77 として公開されています。\r\n\r\nCWE-77: Improper Neutralization of Special Elements used in a Command (コマンドインジェクション)\r\nhttp://cwe.mitre.org/data/definitions/77.html"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2023-22894": {
     "cve_id": "CVE-2023-22894",
@@ -9499,12 +9668,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 4.11,
+    "epss": 3.85,
     "epss_max": 4.11,
     "epss_up_diff": 0.0,
     "percentile": 90.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2023-009122",
+      "title": "strapi における重要な情報の平文保存に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2023/JVNDB-2023-009122.html",
+      "desc": "strapi には、重要な情報の平文保存に関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "Saboor-Hakimi/CVE-2023-22894",
@@ -9516,7 +9690,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2021-3199": {
     "cve_id": "CVE-2021-3199",
@@ -9593,15 +9767,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 88.14,
-    "epss_max": 88.14,
+    "epss": 88.6,
+    "epss_max": 88.6,
     "epss_up_diff": 0.0,
-    "percentile": 99.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 99.9,
+    "jvn": {
+      "id": "JVNDB-2021-002911",
+      "title": "ONLYOFFICE Document Server におけるパストラバーサルの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2021/JVNDB-2021-002911.html",
+      "desc": "ONLYOFFICE Document Server には、パストラバーサルの脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2015-3306": {
     "cve_id": "CVE-2015-3306",
@@ -9764,9 +9943,14 @@
     "epss": 99.5,
     "epss_max": 99.5,
     "epss_up_diff": 0.0,
-    "percentile": 99.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 100.0,
+    "jvn": {
+      "id": "JVNDB-2015-002727",
+      "title": "ProFTPD の mod_copy モジュールにおける任意のファイルを読み書きされる脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2015/JVNDB-2015-002727.html",
+      "desc": "ProFTPD の mod_copy モジュールには、任意のファイルを読み書きされる脆弱性が存在します。\r\n\r\n補足情報 : CWE による脆弱性タイプは、CWE-284: Improper Access Control (不適切なアクセス制御) と識別されています。\r\nhttp://cwe.mitre.org/data/definitions/284.html"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "t0kx/exploit-CVE-2015-3306",
@@ -9842,7 +10026,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:12:50+09:00",
-    "last_updated": "2026-11-25T18:12:50+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-88779": {
     "cve_id": "CVE-2026-88779",
@@ -9910,15 +10094,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 11.39,
+    "epss": 1.2,
     "epss_max": 11.39,
     "epss_up_diff": 0.0,
-    "percentile": 96.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 68.0,
+    "jvn": {
+      "id": "JVNDB-2026-036704",
+      "title": "シトリックス・システムズのnetscaler application delivery controller等の複数製品におけるバッファエラーの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-036704.html",
+      "desc": "NetScaler ADCおよびNetScaler Gatewayに脆弱性があります。この問題は以下のバージョンに影響を与えます。ADCは14.1-73.41未満、13.1-64.28未満、14.1-73.41 FIPS未満、および13.1-37.282未満です。Gatewayは14.1-73.41未満および13.1-64.28未満です。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:15:08+09:00",
-    "last_updated": "2026-11-25T18:15:08+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-102490": {
     "cve_id": "CVE-2026-102490",
@@ -10007,15 +10196,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 10.94,
+    "epss": 6.51,
     "epss_max": 10.94,
     "epss_up_diff": 0.0,
-    "percentile": 96.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 94.5,
+    "jvn": {
+      "id": "JVNDB-2026-036500",
+      "title": "Zammadにおける権限管理に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-036500.html",
+      "desc": "最新のアルファ版を含むすべてのバージョンのZammadでは、ローカルのzammadユーザーが権限を昇格してroot権限を取得できてしまいます。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-25T18:15:08+09:00",
-    "last_updated": "2026-11-25T18:15:08+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-102489": {
     "cve_id": "CVE-2026-102489",
@@ -10103,12 +10297,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 49.91,
+    "epss": 14.52,
     "epss_max": 49.91,
     "epss_up_diff": 0.0,
-    "percentile": 98.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 97.3,
+    "jvn": {
+      "id": "JVNDB-2026-036501",
+      "title": "Zammadにおけるセッションの固定化の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-036501.html",
+      "desc": "Zammadのバージョン6.3.0から6.5.4にかけて、zammadユーザーとしてリモートコード実行を引き起こすセッションハイジャックの脆弱性が存在します。この脆弱性はバージョン7.0.0から7.1.3にもありますが、環境条件により悪用できません。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "horizon3ai/CVE-2026-102489",
@@ -10128,7 +10327,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:15:08+09:00",
-    "last_updated": "2026-11-25T18:15:08+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   },
   "CVE-2026-104286": {
     "cve_id": "CVE-2026-104286",
@@ -10231,12 +10430,17 @@
       ],
       "capec": {}
     },
-    "epss": 4.57,
+    "epss": 1.47,
     "epss_max": 4.57,
     "epss_up_diff": 0.0,
-    "percentile": 91.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 74.0,
+    "jvn": {
+      "id": "JVNDB-2026-036498",
+      "title": "フォーティネットのFortiMailにおけるパストラバーサルの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-036498.html",
+      "desc": "Fortinet FortiMail 8.0.0から8.0.1、FortiMail 7.6.0から7.6.6、FortiMail 7.4.0から7.4.8、FortiMail 7.2.0から7.2.9において、制限されたディレクトリへのパス名の不適切な制限（「パストラバーサル」）の脆弱性が存在します。この脆弱性により、認証されていない攻撃者が細工されたHTTPまたはHTTPSリクエストを介して基盤となるシステム上に任意のファイルを書き込むことが可能になる場合があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "CompleteTech-Security/fortimail-cve-2026-104286-check",
@@ -10256,6 +10460,6 @@
       }
     ],
     "first_seen": "2026-11-25T18:15:08+09:00",
-    "last_updated": "2026-11-25T18:15:08+09:00"
+    "last_updated": "2026-11-26T16:45:54+09:00"
   }
 }
