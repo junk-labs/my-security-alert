@@ -43,8 +43,10 @@ draft: false
 * **悪用実績の判定**: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 * **CVSSベクトル・影響製品（CPE）等の補完**: [CVEProject (cvelistV5)](https://github.com/CVEProject/cvelistv5) / [NVD API](https://nvd.nist.gov/developers/vulnerabilities)
 * **Githubに公開されているPoCのリンク集**: [nomi-sec/PoC-in-GitHub](https://github.com/nomi-sec/PoC-in-GitHub)
+* **CVSS補完用非公式NVDミラー**: [nomi-sec/NVD-Database](https://github.com/nomi-sec/NVD-Database)
 * **30日以内の悪用確率**: [FIRST EPSS](https://www.first.org/epss/)
 * **日本語解説の自動補完**: [JVN iPedia (MyJVN API)](https://jvn.jp)
+* **JVNの非公式JSONミラー**: [junk-labs/jvn-cve-json](https://github.com/junk-labs/jvn-cve-json)
 
 ---
 
