@@ -514,7 +514,7 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
             lines.append("#### 🇯🇵 日本語概要 (CNA)")
             lines.append(format_cve_text(cve_ja_desc))
             lines.append("")
-        if jvn and jvn.get("title")
+        if jvn and jvn.get("title"):
             jvn_desc = jvn["desc"]
             if cve_ja_desc != jvn_desc:
                 lines.append(f"#### 🇯🇵 日本語概要 (JVN)")
