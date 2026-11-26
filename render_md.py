@@ -514,12 +514,14 @@ def render_markdown(ym: str, month_data: dict, cwe_dict: dict[str, str]):
             lines.append("#### 🇯🇵 日本語概要 (CNA)")
             lines.append(format_cve_text(cve_ja_desc))
             lines.append("")
-        if jvn and jvn.get("title"):
-            lines.append(f"#### 🇯🇵 日本語概要 (JVN)")
-            lines.append(f"**{jvn['title']}** ([{jvn['id']}]({jvn['link']}))")
-            lines.append("")
-            lines.append(format_cve_text(jvn["desc"]))
-            lines.append("")
+        if jvn and jvn.get("title")
+            jvn_desc = jvn["desc"]
+            if cve_ja_desc != jvn_desc:
+                lines.append(f"#### 🇯🇵 日本語概要 (JVN)")
+                lines.append(f"**{jvn['title']}** ([{jvn['id']}]({jvn['link']}))")
+                lines.append("")
+                lines.append(format_cve_text(jvn_desc))
+                lines.append("")
 
         lines.append("#### 🇺🇸 英語要約 (KEV)")
         lines.append(format_cve_text(kev_desc))
