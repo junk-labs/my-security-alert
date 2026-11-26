@@ -108,7 +108,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044941.html",
       "desc": "Optimizely Web Experimentationの2026年11月17日以前のバージョンには、アカウント登録フローの取り扱いに不備があり、攻撃者が制御するコードが特定の cdn.optimizely.com のアセット内にある projectJS（別名 Project JavaScript）フィールドに存在する可能性がありました。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
     "last_updated": "2026-11-26T16:41:09+09:00"
@@ -192,7 +192,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044981.html",
       "desc": "ASP.NET上のIdunno.AntiCsrfバージョン0.9.1 Betaまでにおいて、ダブルサブミットクッキーとフォームフィールドの検証における信頼されていないデータの逆シリアル化により、リモートの認証されていない攻撃者がオブジェクトインジェクションを介してコードを実行できる脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "dinosn/cve-2026-131914-poc",
@@ -364,7 +364,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044983.html",
       "desc": "monailabel（別名 MONAI Label）0.8.6 未満のバージョンでは、PUT /datastore/image エンドポイントの image パラメータを介したディレクトリトラバーサルにより、リモートコード実行が可能になる脆弱性があります。この脆弱性は2026年9月から実際に悪用されていることが確認されています。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "foxcornlab/monai-label-scanner",
@@ -463,7 +463,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044980.html",
       "desc": "N-able MailAssure (SpamExperts) のバージョン 20261121.1943 より前のバージョンでは、リレーが設定されている場合に実行されるLDAP同期接続チェックに宛先制限がありません。認証されたAPIユーザーは、サーバーに任意の内部ホストおよびポートへ接続させることができ、その結果、到達可能なホストを特定し、内部サービスに対して細工されたデータを送信することが可能です。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "cveForge/CVE-2026-134624",
@@ -985,7 +985,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-029405.html",
       "desc": "Synology Inc. の Synology BeeStation OS および DiskStation Manager には、エンコードおよびエスケープに関する脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "SHIFox8/synology-dsm-vuln-scanner",
@@ -1131,7 +1131,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-013391.html",
       "desc": "LiteLLM は 2026年4月8日まで、/guardrails/test_custom_code URI におけるバイトコード書き換えを介してリモートの攻撃者が任意のコードを実行できる脆弱性を含んでいます。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "learner202649/CVE-2026-40217-PoC",
@@ -1222,7 +1222,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044773.html",
       "desc": "認証されていないリモートコード実行の脆弱性が、サーベイのパススルー・ルーティングおよびデータインポート処理ロジックに見つかりました。この脆弱性により、悪意のあるユーザーがHTTPリクエストを操作してパブリックサーベイのコンテキストから意図しないコントローラールートへアクセスでき、インポート処理時に細工されたファイルパスやストリームパラメーターを供給して悪用する可能性があります。もし悪用に成功した場合、攻撃者はREDCapサーバー上で任意のコードをリモートで実行できます。攻撃者は認証されている必要はありませんが、悪用するには有効なパブリックサーベイのハッシュを知っている必要があります。この脆弱性はREDCap 13.3.0以降のバージョンに存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "murrez/CVE-2026-90817",
@@ -1435,7 +1435,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-044025.html",
       "desc": "影響を受けるリリースの Puppet Server で使用される Puppet のレポート処理コードにおいて、信頼されていないデータのデシリアライズにより、任意の CA が署名したエージェント証明書を所有するクライアントが、PUT リクエストで細工されたリッチデータタイプを含むレポートを送信することで、サービスユーザーとして Puppet Server 上で任意のコードを実行できる可能性があります。証明書機関が強力な検証なしにリクエストを自動署名する場合、認証されていないネットワークの攻撃者がそのような証明書を取得し得る可能性があります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "foxcornlab/puppet-enterprise-scanner",
@@ -1540,7 +1540,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-043565.html",
       "desc": "UnrealIRCd 6.0.0 から 6.2.7.1 より前のバージョンにおける labeled-response モジュールは、返信に IRCv3 の \"label\" メッセージタグをエスケープせずに反映してしまいます。これにより、2台以上のリンクされたサーバーが存在するネットワーク上の任意のユーザーが、サーバー権限で実行されるサーバー間コマンドを注入できるようになります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "Sable-Research/CVE-2026-114713",
@@ -1861,7 +1861,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-043676.html",
       "desc": "Gaia OSのDynamicCLIデーモンはroot権限で動作しており、認証なしで接続プロセスを受け入れ、全ユーザーが書き込み可能なローカルソケット（/tmp/dynamic_socket）で待機しています。認証されたローカルユーザーはこのソケットにコマンドを送信し、そのコマンドをroot権限で実行させることが可能です。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "googlesky/CVE-2026-123039",
@@ -1956,7 +1956,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042906.html",
       "desc": "Microsoft Office Outlookの製品UIはユーザーに対して安全でない操作の警告を行わず、そのため不正な攻撃者がネットワーク上でなりすましを実行できる状態になっています。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "AmesianX/CVE-2026-124194-poc",
@@ -2059,7 +2059,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042611.html",
       "desc": "オープンウェーブメッセージング株式会社が提供するWebtop Media Transcoderには、次の脆弱性が存在します。<a href='https://cwe.mitre.org/data/definitions/669.html' target='_blank'></a><a href='https://www.cve.org/CVERecord?id=CVE-2026-111793' target='_blank'></a><ul><li>異なる領域間での不適切なリソースの移動（CWE-669） - CVE-2026-111793</li></ul>開発者によると、本脆弱性を悪用した攻撃が既に確認されているとのことです。\r\nこの脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "cveForge/CVE-2026-111793",
@@ -2155,7 +2155,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-043084.html",
       "desc": "Cisco BroadWorksのOpen Client Interface（OCI）XMLパーサに脆弱性が存在し、認証されていないリモートの攻撃者が影響を受けるシステム上の機密設定情報を読み取る可能性があります。この脆弱性は、外部エンティティの解決がデフォルトで許可されていることによりXMLエントリが不適切に解析されることが原因です。攻撃者は、細工されたXMLメッセージをOpen Client Interface - Provisioning（OCI-P）サービスに送信することで、この脆弱性を悪用できます。攻撃が成功すると、Cisco BroadWorksユーザーの権限でファイルシステム上の機密ファイルを閲覧できるようになります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "cveForge/CVE-2026-20320",
@@ -2263,7 +2263,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-043159.html",
       "desc": "特定のBarracudaアプライアンス製品において、共通のBarracudaコードを使用したタイムゾーン設定フィールド内のシェルメタ文字が不適切に無害化されるため、認証された管理者が細工されたタイムゾーン値を後に処理する際に、root権限で実行されるOSコマンドを注入できます。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "cveForge/CVE-2026-111560",
@@ -2362,7 +2362,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-043158.html",
       "desc": "Barracuda Email Security Gatewayのバージョン9.4.0.030より前のバージョンに存在する認証バイパスの脆弱性により、認証されていないリモート攻撃者が設定インポート機能を呼び出し、細工された互換性のあるバックアップアーカイブを復元できるようになっています。その結果、アプライアンスのグローバル設定が不正に変更される可能性があります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "watchtowrlabs/watchTowr-vs-Barracuda-RCE-CVE-2026-116606-CVE-2026-111560",
@@ -2451,7 +2451,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042905.html",
       "desc": "157.0.8103.50以前のGoogle ChromeにおけるXMLのUse after free脆弱性により、リモートの攻撃者が細工されたHTMLページを介してサンドボックス内で任意のコードを実行できる可能性がありました。(Chromiumセキュリティ重要度は高いです)"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "Frostmoon39206/CVE-2026-125350-PoC",
@@ -2576,7 +2576,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042607.html",
       "desc": "GPUStackは、AIモデルのサービングおよびGPUインスタンスのプロビジョニングのためのオープンソースのGPUクラスター管理ツールです。バージョン2.2.0より前のgpustack/api/auth.py内のget_current_user関数では、force_auth_localhostがデフォルトでfalseの場合、ループバック要求の送信元を組み込みの管理者として扱っていました。リモートリクエストについては、client_ip_getterが同一ホストのリバースプロキシピアやクライアントが提供するX-GPUStack-Real-IPのループバック値を受け入れていたため、127.0.0.1から発信されたように見える可能性がありました。この回避策により、ユーザーやモデルの変更、永続的な管理者APIキーの作成、ワーカーおよびクラウドプロバイダーの秘密情報の漏洩、POST /v2/inference-backends/from-yamlを介したコード実行など、認証されていない管理者アクセスが許可されてしまっていました。この脆弱性は、バージョン2.1.1の展開環境で野外での悪用が確認されています。本問題はバージョン2.2.0で修正されています。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "fixedbyreboot/CVE-2026-102895-POC",
@@ -2734,7 +2734,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042608.html",
       "desc": "Linux上のOpenSSH 10.6p2より前のバージョンのsshdは、musl libcがPAMなしで使用される場合に、パスワード認証のバイパスに対する回避策を欠いています（これは、文字列がパスワードハッシュとして意図されているかどうかの誤解釈に関連しています）。特定のアカウント設定では、256文字から1024文字の間の任意のパスワードが認証に成功します。musl libcをPAMなしで使用しているプラットフォームの例としてはAlpine Linuxが挙げられます。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "gabrielunknown/CVE-2026-123158_SSHole",
@@ -2987,7 +2987,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042579.html",
       "desc": "FreeSWITCHは、専用の電話交換機から任意の汎用ハードウェア上で動作するソフトウェア実装へのデジタルトランスフォーメーションを可能にする、ソフトウェア定義型テレコムスタックです。バージョン1.11.3以前では、sofia_presence_handle_sip_i_message()関数が受信したSIP MESSAGEのToユーザー部分をプラス記号で分割し、その左側をチャットプロトコルのセレクターとして扱っていました。apiチャットプロトコルを選択するとswitch_api_execute()に到達し、MESSAGEを受け入れたピアがFreeSWITCHのAPIコマンド（オペレーティングシステムのコマンドシェルを含む）をデーモンの権限で実行できてしまいました。内部および外部の標準プロファイルではインバウンドチャットが有効であり、認証済みプロファイルアカウントがあれば十分です。さらに、パスワード情報を持たない標準のディレクトリユーザーも影響を受ける設定で、この制限を解除することが可能です。この脆弱性により、設定情報や資格情報の漏洩、任意の通話制御、コマンド実行が可能となり、実際に野外での悪用も確認されています。本問題はバージョン1.11.3で修正されています。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "DeathShotXD/SIP2Shell",
@@ -3109,7 +3109,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042936.html",
       "desc": "IBM Aspera Faspex 5.0.0から5.0.19までのバージョンにおいて、認可されたユーザーが特定のメッセージを作成することで、ユーザー認証を回避し、完全な管理者権限を取得する可能性があります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "foxcornlab/faspex-scanner",
@@ -3197,7 +3197,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-042565.html",
       "desc": "SonicOS SSLVPNサービスにおける認証強制の脆弱性により、代替認証方法の有効な資格情報を持つユーザーがSAML認証の制御を回避できる可能性があります。攻撃が成功すると、SAMLによって強制される多要素認証（MFA）も回避される可能性があります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "cveForge/CVE-2026-19868",
@@ -3425,7 +3425,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-014524.html",
       "desc": "アップルの Safari 等複数ベンダの製品には、不特定の脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
     "last_updated": "2026-11-26T16:41:09+09:00"
@@ -3559,7 +3559,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-041898.html",
       "desc": "WordPressのコアはバージョン4.7から7.1.3までの間にリモートコード実行の脆弱性が存在します。これは、フルパッケージのコアアップグレード時に使用される予測可能でウェブアクセス可能なステージングパスが原因となっています。このため、認証されていない攻撃者がアップグレードのウィンドウ中にサーバー上でコードを実行できる可能性があります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "tc4dy/CVE-2026-119977-Toolkit",
@@ -3676,8 +3676,13 @@
     "epss_max": 0.86,
     "epss_up_diff": 0.0,
     "percentile": 56.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-045354",
+      "title": "ジュニパーネットワークスのSession Smart Conductor (SSC)におけるOS コマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045354.html",
+      "desc": "Juniper Networks Session Smart Conductor の AutomatedProvisioner における OS コマンドで使用される特殊な要素が適切に無効化されていない脆弱性により、リモートの攻撃者が特別に細工された salt minion ID を介してルート権限で任意のコマンドを実行できる可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "Frostmoon39206/CVE-2026-103406-PoC",
@@ -3689,7 +3694,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-26T18:37:40+09:00"
   },
   "CVE-2026-133469": {
     "cve_id": "CVE-2026-133469",
@@ -3777,8 +3782,13 @@
     "epss_max": 1.1,
     "epss_up_diff": 0.0,
     "percentile": 65.3,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-045356",
+      "title": "Xen Orchestraの(VATES) Xen Orchestra等の複数製品における複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045356.html",
+      "desc": "XO（Xen Orchestra）は、XCP-ng（またはXenServer）インフラストラクチャを可視化、管理、バックアップ、および委任するためのソリューションです。バージョン6.9.2および6.10.1以前では、RESTクッキーの解析が authenticationToken=j:%7B%7D を {} に変換します。REST認証は、そのオブジェクトを文字列として必要とせずにXOトークンプロバイダーに渡します。トークンコレクションは {} をフィルタリングされていない検索として扱い、その最初のトークンを返します。プロバイダーはそのトークンの所有者として認証し、有効期限切れでなければ認証を完了します。認証済みの /rest/v0/users/me/authentication_tokens ルートは再利用可能なログイントークンIDを返します。この脆弱性は実環境で積極的に悪用されています。この脆弱性はバージョン6.9.2および6.10.1で修正されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "googlesky/CVE-2026-133469",
@@ -3790,7 +3800,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-26T18:37:40+09:00"
   },
   "CVE-2025-41450": {
     "cve_id": "CVE-2025-41450",
@@ -3867,7 +3877,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-005564.html",
       "desc": "Danfoss が提供する AK-SM 8xxA シリーズには、次の複数の脆弱性が存在します。\r\n\r\n　* 不適切な認証（CWE-287） - CVE-2025-41450\r\n　* コマンドインジェクション (CWE-77) - CVE-2025-41451\r\n　* システム構成または設定の外部制御 (CWE-15) - CVE-2025-41452"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "msuiche/fromagegate",
@@ -3978,7 +3988,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2023/JVNDB-2023-022350.html",
       "desc": "Danfoss A/S の AK-SM 800A ファームウェアには、パストラバーサルの脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
     "last_updated": "2026-11-26T16:41:09+09:00"
@@ -4064,7 +4074,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2023/JVNDB-2023-022351.html",
       "desc": "Danfoss A/S の AK-SM 800A ファームウェアには、不特定の脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
     "last_updated": "2026-11-26T16:41:09+09:00"
@@ -4138,11 +4148,16 @@
     "epss_max": 0.41,
     "epss_up_diff": 0.0,
     "percentile": 27.3,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-045249",
+      "title": "Mitel Networks CorporationのMiCollabにおける安全でない失敗処理に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045249.html",
+      "desc": "Mitel MiCollab 10.3（10.3.0.18）までのAudio、Web、およびビデオ会議（AWV）コンポーネントには脆弱性が存在し、不適切な認証処理が原因で認証されていない攻撃者が認証バイパス攻撃を実行できる可能性があります。攻撃が成功すると、攻撃者は認証を回避し、アプリケーションのコンテキスト内で不正な操作を行うことが可能になります。この脆弱性はMTLVULN-1877に該当します。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-26T18:37:40+09:00"
   },
   "CVE-2026-133275": {
     "cve_id": "CVE-2026-133275",
@@ -4215,11 +4230,16 @@
     "epss_max": 0.32,
     "epss_up_diff": 0.0,
     "percentile": 16.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-045253",
+      "title": "Mitel Networks CorporationのMiCollabにおける危険なタイプのファイルの無制限アップロードに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045253.html",
+      "desc": "Mitel MiCollabのAudio、Web、およびVideo Conferencing（AWV）コンポーネントのバージョン10.3（10.3.0.18）までに存在する脆弱性により、認証されていない攻撃者が不十分なファイルタイプ検証を悪用して任意のファイルアップロード攻撃を行う可能性があります。攻撃が成功した場合、攻撃者はターゲットシステムに任意のファイルをアップロードすることができます。これはMTLVULN-1861という脆弱性です。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-26T18:37:40+09:00"
   },
   "CVE-2026-133311": {
     "cve_id": "CVE-2026-133311",
@@ -4290,11 +4310,16 @@
     "epss_max": 0.4,
     "epss_up_diff": 0.0,
     "percentile": 25.4,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-045251",
+      "title": "Mitel Networks CorporationのMiCollabにおける弱い認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045251.html",
+      "desc": "Mitel MiCollab の Audio、Web、および Video Conferencing (AWV) コンポーネント（バージョン10.3（10.3.0.18）まで）には、特定のシステム生成ランダム識別子または事前配置されたコンテンツの知識を持つ未認証の攻撃者が、不適切な認証メカニズムを利用して不正アクセス攻撃を実行できる脆弱性があります。この脆弱性を悪用されると、攻撃者が機密情報を取得する可能性があります。ただし、この脆弱性は影響を受ける機能に限定されており、システム上の任意のファイルへの無制限なアクセスを許可するものではありません。この問題はMTLVULN-1863として識別されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-26T18:37:40+09:00"
   },
   "CVE-2026-133303": {
     "cve_id": "CVE-2026-133303",
@@ -4365,11 +4390,16 @@
     "epss_max": 0.52,
     "epss_up_diff": 0.0,
     "percentile": 37.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-045252",
+      "title": "Mitel Networks CorporationのMiCollabにおけるブラインド XPath インジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045252.html",
+      "desc": "Mitel MiCollabのAudio、Web、およびビデオ会議（AWV）コンポーネントのバージョン10.3（10.3.0.18）までに存在する脆弱性により、認証されていない攻撃者が事前に用意された悪意のあるコンテンツを悪用し、不十分なパラメータ検証が原因でXMLインジェクション攻撃を実行する可能性があります。攻撃が成功した場合、攻撃者はシステムのコンテキスト内で任意のコマンドを実行できる可能性があります。この脆弱性はMTLVULN-1862に該当します。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-26T18:37:40+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
@@ -4440,9 +4470,22 @@
     "epss_max": 2.55,
     "epss_up_diff": 0.0,
     "percentile": 85.7,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-045250",
+      "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045250.html",
+      "desc": "Mitel MiCollab の Audio, Web, and Video Conferencing (AWV) コンポーネント（バージョン 10.3（10.3.0.18）まで）には、パラメータの不十分なサニタイズにより、認証されていない攻撃者がブラインドコマンドインジェクション攻撃を実行できる脆弱性があります。この脆弱性を悪用されると、攻撃者はシステムのコンテキスト内で任意のコマンドを実行する可能性があります。これは MTLVULN-1864 に該当する脆弱性です。"
+    },
+    "jvn_just_added": true,
     "pocs": [
+      {
+        "name": "foxcornlab/mitel-micollab-scanner",
+        "url": "https://github.com/foxcornlab/mitel-micollab-scanner",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-11-26",
+        "desc": "Detection-only triage for Mitel MiCollab CVE-2026-133323 (MISA-2026-0012, CVSS 10.0, CISA KEV) — grades versions against the 10.3.0.18 + KB000129195 fix and hunts the Accenture campaign IOCs. No payloads, no POSTs."
+      },
       {
         "name": "cveForge/CVE-2026-133323",
         "url": "https://github.com/cveForge/CVE-2026-133323",
@@ -4453,6 +4496,6 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-26T18:37:40+09:00"
   }
 }
