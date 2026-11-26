@@ -63,7 +63,7 @@
     "epss": 0.83,
     "epss_max": 0.99,
     "epss_up_diff": 0.0,
-    "percentile": 54.9,
+    "percentile": 55.0,
     "jvn": {
       "id": "JVNDB-2026-041866",
       "title": "Ivantiのconnect secureにおける予測可能な数字や識別子の生成に関する脆弱性",
@@ -82,7 +82,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-27T02:16:10+09:00"
   },
   "CVE-2026-111357": {
     "cve_id": "CVE-2026-111357",
@@ -269,10 +269,10 @@
       ],
       "capec": {}
     },
-    "epss": 11.84,
+    "epss": 74.31,
     "epss_max": 74.31,
-    "epss_up_diff": 0.0,
-    "percentile": 96.8,
+    "epss_up_diff": 62.47,
+    "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2026-037883",
       "title": "GitLab.orgのGitLabにおける整数オーバーフローの脆弱性",
@@ -323,7 +323,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-27T02:16:10+09:00"
   },
   "CVE-2026-76418": {
     "cve_id": "CVE-2026-76418",
@@ -1317,7 +1317,7 @@
     "epss": 7.85,
     "epss_max": 81.62,
     "epss_up_diff": 0.0,
-    "percentile": 95.4,
+    "percentile": 95.5,
     "jvn": {
       "id": "JVNDB-2026-023891",
       "title": "アドビのAdobe Commerce等の複数製品における危険なタイプのファイルの無制限アップロードに関する脆弱性",
@@ -1352,7 +1352,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-27T02:16:10+09:00"
   },
   "CVE-2026-111497": {
     "cve_id": "CVE-2026-111497",
