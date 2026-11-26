@@ -642,7 +642,6 @@ def main():
                     updated = True
                 if new_desc.get("ja") and not cur_desc.get("ja"):
                     cur_desc["ja"] = new_desc["ja"]
-                    existing["jvn_just_added"] = True
                     updated = True
                     important_update = True
                     print(f"[CVE JA ADDED] {cve_id}")
@@ -651,7 +650,7 @@ def main():
                     cur_details["date_updated"] = new_details["date_updated"]
                     updated = True
 
-            if not cur_desc.get("ja") and not existing.get("jvn"):
+            if not existing.get("jvn"):
                 jvn_info = get_jvn_info(cve_id)
                 if jvn_info:
                     existing["jvn"] = jvn_info
