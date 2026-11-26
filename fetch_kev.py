@@ -18,14 +18,14 @@ CWE_DICT_FILE = os.path.join(DATA_DIR, "cwe_dict.json")
 
 # キャッシュ設定（12時間有効）
 CACHE_PATH = os.path.join(CACHE_DIR, "http_cache")
-LOOKBACK_DAYS = 30  # 過去何日分のKEVを追跡・情報更新するか
+LOOKBACK_DAYS = 31  # 過去何日分のKEVを追跡・情報更新するか
 
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 EPSS_API = "https://api.first.org/data/v1/epss"
 CVE_JSON_BASE = "https://raw.githubusercontent.com/CVEProject/cvelistV5/refs/heads/main/cves"
 POC_JSON_BASE = "https://raw.githubusercontent.com/nomi-sec/PoC-in-GitHub/refs/heads/master"
 NVD_JSON_BASE = "https://raw.githubusercontent.com/nomi-sec/NVD-Database/refs/heads/master"
-JVN_API = "https://jvndb.jvn.jp/myjvn"
+JVN_JSON_BASE = "https://raw.githubusercontent.com/junk-labs/jvn-cve-json/refs/heads/master/data"
 
 def create_cached_session():
     """URLパターンごとに有効期限を分けたHTTPキャッシュセッションを作成"""
@@ -418,34 +418,34 @@ def get_epss_score(cve_id):
     return None, None
 
 
-
 def get_jvn_info(cve_id):
-    url = f"{JVN_API}?method=getVulnOverviewList&feed=hnd&cveId={cve_id}"
+    parts = cve_id.split("-")
+    year, num = parts[1], parts[2]
+    folder = f"{num[:-3]}xxx" if len(num) > 3 else "0xxx"
+    url = f"{JVN_JSON_BASE}/{year}/{folder}/{cve_id}.json"
     try:
-        xml_data, _ = fetch_bytes(url, timeout=15)
-        root = ET.fromstring(xml_data)
-        ns = {
-            "rss": "http://purl.org/rss/1.0/",
-            "sec": "http://jvn.jp/rss/mod_sec/3.0/"
-        }
-        item = root.find("rss:item", ns)
-        if item is None:
+        data, _ = fetch_json(url, timeout=15)
+        # JSONのルートが辞書型(dict)であるため list から dict に修正
+        if not isinstance(data, dict):
             return None
 
-        title_el = item.find("rss:title", ns)
-        link_el = item.find("rss:link", ns)
-        desc_el = item.find("rss:description", ns)
-        id_el = item.find("sec:identifier", ns)
+        entries = data.get("jvn_entries")
+        if not isinstance(entries, list) or len(entries) == 0:
+            return None
 
-        title = title_el.text.strip() if title_el is not None and title_el.text else ""
+        first_entry = entries[0]
+        if not isinstance(first_entry, dict):
+            return None
+
+        title = first_entry.get("title")
         if not title:
             return None
 
         return {
-            "id": id_el.text.strip() if id_el is not None and id_el.text else "JVNDB",
+            "id": first_entry.get("jvn_id"),
             "title": title,
-            "link": link_el.text.strip() if link_el is not None and link_el.text else "",
-            "desc": desc_el.text.strip() if desc_el is not None and desc_el.text else "",
+            "link": first_entry.get("link"),
+            "desc": first_entry.get("description"),
         }
     except Exception:
         return None
