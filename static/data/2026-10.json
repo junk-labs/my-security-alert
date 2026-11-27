@@ -157,7 +157,7 @@
     "epss": 0.56,
     "epss_max": 0.8,
     "epss_up_diff": 0.0,
-    "percentile": 40.2,
+    "percentile": 40.3,
     "jvn": {
       "id": "JVNDB-2026-041033",
       "title": "Ivantiのconnect secureにおける信頼できない制御領域からの機能の組み込みに関する脆弱性",
@@ -176,7 +176,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-28T01:57:09+09:00"
   },
   "CVE-2026-97229": {
     "cve_id": "CVE-2026-97229",
@@ -271,7 +271,7 @@
     },
     "epss": 74.31,
     "epss_max": 74.31,
-    "epss_up_diff": 62.47,
+    "epss_up_diff": 0.0,
     "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2026-037883",
@@ -390,7 +390,7 @@
     "epss": 0.99,
     "epss_max": 8.55,
     "epss_up_diff": 0.0,
-    "percentile": 61.4,
+    "percentile": 61.5,
     "jvn": {
       "id": "JVNDB-2026-041069",
       "title": "シスコシステムズのAdaptive Security Appliance (ASA) Software等の複数製品におけるNULL ポインタデリファレンスへの未チェックの戻り値に関する脆弱性",
@@ -400,7 +400,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-28T01:57:09+09:00"
   },
   "CVE-2026-41709": {
     "cve_id": "CVE-2026-41709",
@@ -989,7 +989,7 @@
     "epss": 2.96,
     "epss_max": 17.2,
     "epss_up_diff": 0.0,
-    "percentile": 87.9,
+    "percentile": 88.0,
     "jvn": {
       "id": "JVNDB-2026-017109",
       "title": "LinuxのLinux Kernelにおける境界外書き込みに関する脆弱性",
@@ -1064,7 +1064,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-28T01:57:09+09:00"
   },
   "CVE-2026-48356": {
     "cve_id": "CVE-2026-48356",
