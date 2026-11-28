@@ -262,10 +262,10 @@
         "CAPEC-180": "CAPEC-180 Exploiting Incorrectly Configured Access Control Security Levels"
       }
     },
-    "epss": 8.38,
-    "epss_max": 11.05,
-    "epss_up_diff": 0.0,
-    "percentile": 95.7,
+    "epss": 13.98,
+    "epss_max": 13.98,
+    "epss_up_diff": 5.6,
+    "percentile": 97.2,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -287,7 +287,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-28T01:57:09+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-133968": {
     "cve_id": "CVE-2026-133968",
@@ -364,10 +364,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 27.16,
-    "epss_max": 49.8,
-    "epss_up_diff": 0.0,
-    "percentile": 98.5,
+    "epss": 62.75,
+    "epss_max": 62.75,
+    "epss_up_diff": 35.59,
+    "percentile": 99.4,
     "jvn": {
       "id": "JVNDB-2026-044983",
       "title": "Project MONAIのMONAI Labelにおけるパストラバーサルの脆弱性",
@@ -402,7 +402,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-134624": {
     "cve_id": "CVE-2026-134624",
@@ -463,10 +463,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.79,
-    "epss_max": 1.79,
+    "epss": 1.86,
+    "epss_max": 1.86,
     "epss_up_diff": 0.0,
-    "percentile": 78.9,
+    "percentile": 79.8,
     "jvn": {
       "id": "JVNDB-2026-044980",
       "title": "n-ableのMailAssureにおけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -485,7 +485,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -792,7 +792,7 @@
     "epss": 1.1,
     "epss_max": 1.1,
     "epss_up_diff": 0.0,
-    "percentile": 65.3,
+    "percentile": 65.4,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -806,7 +806,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T05:38:15+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -1222,10 +1222,10 @@
       ],
       "capec": {}
     },
-    "epss": 18.88,
-    "epss_max": 34.34,
-    "epss_up_diff": 0.0,
-    "percentile": 97.9,
+    "epss": 37.58,
+    "epss_max": 37.58,
+    "epss_up_diff": 18.7,
+    "percentile": 98.9,
     "jvn": {
       "id": "JVNDB-2026-044773",
       "title": "Vanderbiltのredcapにおける複数の脆弱性",
@@ -1260,7 +1260,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T16:41:09+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -3788,10 +3788,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 31.77,
-    "epss_max": 31.77,
+    "epss": 33.32,
+    "epss_max": 33.32,
     "epss_up_diff": 0.0,
-    "percentile": 98.7,
+    "percentile": 98.8,
     "jvn": {
       "id": "JVNDB-2026-045356",
       "title": "Xen Orchestraの(VATES) Xen Orchestra等の複数製品における複数の脆弱性",
@@ -3810,7 +3810,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-27T02:16:10+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2025-41450": {
     "cve_id": "CVE-2025-41450",
@@ -3877,10 +3877,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 4.27,
-    "epss_max": 4.27,
+    "epss": 5.09,
+    "epss_max": 5.09,
     "epss_up_diff": 0.0,
-    "percentile": 91.9,
+    "percentile": 93.1,
     "jvn": {
       "id": "JVNDB-2025-005564",
       "title": "Danfoss 製 AK-SM 8xxA シリーズにおける複数の脆弱性",
@@ -3915,7 +3915,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-27T02:16:10+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2023-25914": {
     "cve_id": "CVE-2023-25914",
@@ -3988,10 +3988,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.85,
-    "epss_max": 1.85,
+    "epss": 2.18,
+    "epss_max": 2.18,
     "epss_up_diff": 0.0,
-    "percentile": 79.6,
+    "percentile": 83.1,
     "jvn": {
       "id": "JVNDB-2023-022350",
       "title": "Danfoss A/S の AK-SM 800A ファームウェアにおけるパストラバーサルの脆弱性",
@@ -4001,7 +4001,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-27T02:16:10+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2023-25915": {
     "cve_id": "CVE-2023-25915",
@@ -4074,10 +4074,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.48,
-    "epss_max": 2.48,
+    "epss": 2.94,
+    "epss_max": 2.94,
     "epss_up_diff": 0.0,
-    "percentile": 85.3,
+    "percentile": 87.9,
     "jvn": {
       "id": "JVNDB-2023-022351",
       "title": "Danfoss A/S の AK-SM 800A ファームウェアにおける脆弱性",
@@ -4087,7 +4087,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-27T02:16:10+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-133324": {
     "cve_id": "CVE-2026-133324",
@@ -4154,10 +4154,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.83,
-    "epss_max": 0.83,
+    "epss": 0.97,
+    "epss_max": 0.97,
     "epss_up_diff": 0.0,
-    "percentile": 54.8,
+    "percentile": 60.8,
     "jvn": {
       "id": "JVNDB-2026-045249",
       "title": "Mitel Networks CorporationのMiCollabにおける安全でない失敗処理に関する脆弱性",
@@ -4167,7 +4167,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-27T02:16:10+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-133275": {
     "cve_id": "CVE-2026-133275",
@@ -4236,10 +4236,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.77,
-    "epss_max": 0.77,
+    "epss": 0.9,
+    "epss_max": 0.9,
     "epss_up_diff": 0.0,
-    "percentile": 52.1,
+    "percentile": 57.8,
     "jvn": {
       "id": "JVNDB-2026-045253",
       "title": "Mitel Networks CorporationのMiCollabにおける危険なタイプのファイルの無制限アップロードに関する脆弱性",
@@ -4249,7 +4249,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-27T02:16:10+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-133311": {
     "cve_id": "CVE-2026-133311",
@@ -4316,10 +4316,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.98,
-    "epss_max": 0.98,
+    "epss": 1.13,
+    "epss_max": 1.13,
     "epss_up_diff": 0.0,
-    "percentile": 61.2,
+    "percentile": 66.1,
     "jvn": {
       "id": "JVNDB-2026-045251",
       "title": "Mitel Networks CorporationのMiCollabにおける弱い認証に関する脆弱性",
@@ -4329,7 +4329,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-27T02:16:10+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-133303": {
     "cve_id": "CVE-2026-133303",
@@ -4396,10 +4396,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.33,
-    "epss_max": 1.33,
+    "epss": 1.55,
+    "epss_max": 1.55,
     "epss_up_diff": 0.0,
-    "percentile": 71.1,
+    "percentile": 75.5,
     "jvn": {
       "id": "JVNDB-2026-045252",
       "title": "Mitel Networks CorporationのMiCollabにおけるブラインド XPath インジェクションの脆弱性",
@@ -4409,7 +4409,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-27T02:16:10+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
@@ -4476,10 +4476,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 5.63,
-    "epss_max": 5.63,
+    "epss": 7.31,
+    "epss_max": 7.31,
     "epss_up_diff": 0.0,
-    "percentile": 93.7,
+    "percentile": 95.1,
     "jvn": {
       "id": "JVNDB-2026-045250",
       "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
@@ -4506,7 +4506,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-27T02:16:10+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   },
   "CVE-2026-120705": {
     "cve_id": "CVE-2026-120705",
@@ -4613,7 +4613,7 @@
     "cve_details": {
       "assigner": "drupal",
       "date_published": "2026-11-26T00:44:43.920Z",
-      "date_updated": "2026-11-27T21:01:14.977Z",
+      "date_updated": "2026-11-28T04:55:26.492Z",
       "vectors": [
         {
           "source": "adp",
@@ -4655,10 +4655,10 @@
         "CAPEC-87": "CAPEC-87 Forceful Browsing"
       }
     },
-    "epss": 1.21,
-    "epss_max": 1.21,
+    "epss": 5.46,
+    "epss_max": 5.46,
     "epss_up_diff": 0.0,
-    "percentile": 68.4,
+    "percentile": 93.5,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -4672,6 +4672,6 @@
       }
     ],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-11-28T11:56:26+09:00"
+    "last_updated": "2026-11-29T00:48:03+09:00"
   }
 }
