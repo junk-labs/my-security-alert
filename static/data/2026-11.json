@@ -264,7 +264,7 @@
     },
     "epss": 13.98,
     "epss_max": 13.98,
-    "epss_up_diff": 5.6,
+    "epss_up_diff": 0.0,
     "percentile": 97.2,
     "jvn": null,
     "jvn_just_added": false,
@@ -366,7 +366,7 @@
     },
     "epss": 62.75,
     "epss_max": 62.75,
-    "epss_up_diff": 35.59,
+    "epss_up_diff": 0.0,
     "percentile": 99.4,
     "jvn": {
       "id": "JVNDB-2026-044983",
@@ -792,7 +792,7 @@
     "epss": 1.1,
     "epss_max": 1.1,
     "epss_up_diff": 0.0,
-    "percentile": 65.4,
+    "percentile": 65.3,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -806,7 +806,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-29T00:48:03+09:00"
+    "last_updated": "2026-11-30T04:31:41+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -877,10 +877,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.12,
-    "epss_max": 2.19,
+    "epss": 2.7,
+    "epss_max": 2.7,
     "epss_up_diff": 0.0,
-    "percentile": 65.7,
+    "percentile": 86.7,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -902,7 +902,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-26T12:04:12+09:00"
+    "last_updated": "2026-11-30T04:31:41+09:00"
   },
   "CVE-2024-10441": {
     "cve_id": "CVE-2024-10441",
@@ -1224,7 +1224,7 @@
     },
     "epss": 37.58,
     "epss_max": 37.58,
-    "epss_up_diff": 18.7,
+    "epss_up_diff": 0.0,
     "percentile": 98.9,
     "jvn": {
       "id": "JVNDB-2026-044773",
@@ -4476,10 +4476,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 7.31,
-    "epss_max": 7.31,
-    "epss_up_diff": 0.0,
-    "percentile": 95.1,
+    "epss": 12.42,
+    "epss_max": 12.42,
+    "epss_up_diff": 5.11,
+    "percentile": 96.9,
     "jvn": {
       "id": "JVNDB-2026-045250",
       "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
@@ -4506,7 +4506,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-11-29T00:48:03+09:00"
+    "last_updated": "2026-11-30T04:31:41+09:00"
   },
   "CVE-2026-120705": {
     "cve_id": "CVE-2026-120705",
