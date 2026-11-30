@@ -266,8 +266,13 @@
     "epss_max": 13.98,
     "epss_up_diff": 0.0,
     "percentile": 97.2,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-045383",
+      "title": "Drupalにおける重要な機能に対する認証の欠如に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045383.html",
+      "desc": "Drupalコアの重要な機能における認証欠如の脆弱性により、不適切に構成されたアクセス制御のセキュリティレベルが悪用される可能性があります。この問題は、Drupalコアのバージョン0.0.0から10.6.22、11.0.0から11.3.22、11.4.0から11.4.13までのバージョンに影響を及ぼします。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "abraxas/drupal-install-takeover",
@@ -287,7 +292,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-29T00:48:03+09:00"
+    "last_updated": "2026-12-01T04:41:52+09:00"
   },
   "CVE-2026-133968": {
     "cve_id": "CVE-2026-133968",
@@ -792,7 +797,7 @@
     "epss": 1.1,
     "epss_max": 1.1,
     "epss_up_diff": 0.0,
-    "percentile": 65.3,
+    "percentile": 65.4,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -806,7 +811,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-30T04:31:41+09:00"
+    "last_updated": "2026-12-01T04:41:52+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -1336,10 +1341,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.7,
-    "epss_max": 5.87,
+    "epss": 6.55,
+    "epss_max": 6.55,
     "epss_up_diff": 0.0,
-    "percentile": 86.7,
+    "percentile": 94.6,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1361,7 +1366,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-28T01:57:09+09:00"
+    "last_updated": "2026-12-01T04:41:52+09:00"
   },
   "CVE-2026-115731": {
     "cve_id": "CVE-2026-115731",
@@ -2763,28 +2768,20 @@
         "desc": "Exploit para explotar la vulnerabilidad CVE-2026-123158 (conocida como sshole)."
       },
       {
+        "name": "gotr00t0day/CVE-2026-123158",
+        "url": "https://github.com/gotr00t0day/CVE-2026-123158",
+        "stars": 4,
+        "forks": 0,
+        "created_at": "2026-11-18",
+        "desc": "SSHole - OpenSSH Auth Bypass"
+      },
+      {
         "name": "ersinkoc/sshole-check",
         "url": "https://github.com/ersinkoc/sshole-check",
         "stars": 3,
         "forks": 1,
         "created_at": "2026-11-05",
         "desc": "Audit & interim mitigation for CVE-2026-123158 (*SSHole) — OpenSSH password bypass on musl/Alpine — across Docker containers, images and host"
-      },
-      {
-        "name": "gotr00t0day/CVE-2026-123158",
-        "url": "https://github.com/gotr00t0day/CVE-2026-123158",
-        "stars": 3,
-        "forks": 0,
-        "created_at": "2026-11-18",
-        "desc": "SSHole - OpenSSH Auth Bypass"
-      },
-      {
-        "name": "zanarelkov/CVE-2026-123158_SSHole_PoC",
-        "url": "https://github.com/zanarelkov/CVE-2026-123158_SSHole_PoC",
-        "stars": 3,
-        "forks": 0,
-        "created_at": "2026-11-12",
-        "desc": "CVE-2026-123158 SSHole PoC"
       },
       {
         "name": "ghackdeveloper-dotcom/CVE-2026-123158-sshhole",
@@ -2827,6 +2824,14 @@
         "desc": "CVE-2026-123158"
       },
       {
+        "name": "ch3m1cl/CVE-2026-123158",
+        "url": "https://github.com/ch3m1cl/CVE-2026-123158",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-30",
+        "desc": "Educational PoC for CVE-2026-123158 (SSHole): a musl libc/OpenSSH auth bypass affecting Alpine Linux without PAM. Demonstrates the two-stage salt-cache mechanism. For authorized security research only. Use only on systems you own or have written permission to test."
+      },
+      {
         "name": "LaMambaKukun/Hack-The-Box-Sherlock-SSHole-",
         "url": "https://github.com/LaMambaKukun/Hack-The-Box-Sherlock-SSHole-",
         "stars": 1,
@@ -2841,6 +2846,14 @@
         "forks": 0,
         "created_at": "2026-11-13",
         "desc": "A scanner which detects CVE-2026-123158"
+      },
+      {
+        "name": "D1se0/CVE-2026-123158",
+        "url": "https://github.com/D1se0/CVE-2026-123158",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-09",
+        "desc": "Entorno A/B en Docker y PoC del bypass de autenticación por contraseña de OpenSSH 10.6p1 sobre musl sin PAM (CVE-2026-123158), con documentación de reproducción y parcheo."
       },
       {
         "name": "Galaxy-sc/CVE-2026-123158",
@@ -2900,7 +2913,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-28T01:57:09+09:00"
+    "last_updated": "2026-12-01T04:41:52+09:00"
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -4478,7 +4491,7 @@
     },
     "epss": 12.42,
     "epss_max": 12.42,
-    "epss_up_diff": 5.11,
+    "epss_up_diff": 0.0,
     "percentile": 96.9,
     "jvn": {
       "id": "JVNDB-2026-045250",
@@ -4518,8 +4531,8 @@
     "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
     "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
     "notes": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html ; https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-    "cvss_score": "N/A",
-    "cvss_vector": "N/A",
+    "cvss_score": 8.6,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
     "ransomware": "Unknown",
     "cwes": [
       "CWE-91",
@@ -4527,16 +4540,81 @@
       "CWE-918"
     ],
     "cve_details": {
-      "assigner": "",
-      "date_published": "",
-      "date_updated": "",
-      "vectors": [],
-      "affected": [],
+      "assigner": "GitHub_M",
+      "date_published": "2026-11-30T17:39:13.427Z",
+      "date_updated": "2026-11-30T17:49:49.345Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+          "score": 8.6
+        }
+      ],
+      "affected": [
+        "geoserver geoserver (`< 33.7, >= 34.0, < 34.6, >= 35.0, < 35.2, < 2.27.7, >= 2.28.0, < 2.28.6, >= 3.0.0, < 3.0.2`)"
+      ],
       "cpes": [],
-      "ssvc": null,
-      "cwes_map": {},
-      "references": [],
-      "cve_desc": {},
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-91": "XML Injection"
+      },
+      "references": [
+        {
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://github.com/geoserver/geoserver/pull/9928",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://osgeo-org.atlassian.net/jira/browse/GEOS-12199",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://osgeo-org.atlassian.net/jira/browse/GEOT-7938",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120705",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2."
+      },
       "exploits": [],
       "workarounds": [],
       "solutions": [],
@@ -4550,7 +4628,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-11-28T11:56:26+09:00"
+    "last_updated": "2026-12-01T04:41:52+09:00"
   },
   "CVE-2026-129243": {
     "cve_id": "CVE-2026-129243",
@@ -4562,23 +4640,76 @@
     "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
     "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
     "notes": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html ; https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-    "cvss_score": "N/A",
-    "cvss_vector": "N/A",
+    "cvss_score": 8.8,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
     "ransomware": "Unknown",
     "cwes": [
       "CWE-863"
     ],
     "cve_details": {
-      "assigner": "",
-      "date_published": "",
-      "date_updated": "",
-      "vectors": [],
-      "affected": [],
+      "assigner": "GitHub_M",
+      "date_published": "2026-11-30T17:39:27.112Z",
+      "date_updated": "2026-11-30T17:51:46.232Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+          "score": 8.8
+        }
+      ],
+      "affected": [
+        "geoserver geoserver (`< 2.27.7, >= 2.28.0, < 2.28.6, >= 3.0.0, < 3.0.2`)"
+      ],
       "cpes": [],
-      "ssvc": null,
-      "cwes_map": {},
-      "references": [],
-      "cve_desc": {},
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-863": "Incorrect Authorization"
+      },
+      "references": [
+        {
+          "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://osgeo-org.atlassian.net/jira/browse/GEOS-12195",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-129243",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in versions 2.27.7, 2.28.6, and 3.0.2."
+      },
       "exploits": [],
       "workarounds": [],
       "solutions": [],
@@ -4592,7 +4723,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-11-28T11:56:26+09:00"
+    "last_updated": "2026-12-01T04:41:52+09:00"
   },
   "CVE-2026-136716": {
     "cve_id": "CVE-2026-136716",
@@ -4655,12 +4786,17 @@
         "CAPEC-87": "CAPEC-87 Forceful Browsing"
       }
     },
-    "epss": 5.46,
-    "epss_max": 5.46,
+    "epss": 5.48,
+    "epss_max": 5.48,
     "epss_up_diff": 0.0,
-    "percentile": 93.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 93.6,
+    "jvn": {
+      "id": "JVNDB-2026-045377",
+      "title": "Drupalにおける例外的な状態のチェックに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045377.html",
+      "desc": "Drupalコアにおける異常または例外的な条件の不適切なチェックの脆弱性により、強制ブラウジングが可能になる問題があります。この問題は、以下のDrupalコアのバージョンに影響します：0.0.0から10.6.23まで、11.0.0から11.3.23まで、11.4.0から11.4.14までです。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "googlesky/CVE-2026-136716",
@@ -4672,6 +4808,6 @@
       }
     ],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-11-29T00:48:03+09:00"
+    "last_updated": "2026-12-01T04:41:52+09:00"
   }
 }
