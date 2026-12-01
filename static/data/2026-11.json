@@ -272,7 +272,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045383.html",
       "desc": "Drupalコアの重要な機能における認証欠如の脆弱性により、不適切に構成されたアクセス制御のセキュリティレベルが悪用される可能性があります。この問題は、Drupalコアのバージョン0.0.0から10.6.22、11.0.0から11.3.22、11.4.0から11.4.13までのバージョンに影響を及ぼします。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "abraxas/drupal-install-takeover",
@@ -2771,7 +2771,7 @@
         "name": "gotr00t0day/CVE-2026-123158",
         "url": "https://github.com/gotr00t0day/CVE-2026-123158",
         "stars": 4,
-        "forks": 0,
+        "forks": 1,
         "created_at": "2026-11-18",
         "desc": "SSHole - OpenSSH Auth Bypass"
       },
@@ -2782,6 +2782,22 @@
         "forks": 1,
         "created_at": "2026-11-05",
         "desc": "Audit & interim mitigation for CVE-2026-123158 (*SSHole) — OpenSSH password bypass on musl/Alpine — across Docker containers, images and host"
+      },
+      {
+        "name": "zanarelkov/CVE-2026-123158_SSHole_PoC",
+        "url": "https://github.com/zanarelkov/CVE-2026-123158_SSHole_PoC",
+        "stars": 3,
+        "forks": 0,
+        "created_at": "2026-11-12",
+        "desc": "CVE-2026-123158 SSHole PoC"
+      },
+      {
+        "name": "alpha-bet-404/SSHole-CVE-2026-123158-Exploit",
+        "url": "https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-01",
+        "desc": "Exploit for SSHole (CVE-2026-123158), an authentication bypass flaw where sending an overly long password string during login allows command execution on vulnerable targets."
       },
       {
         "name": "ghackdeveloper-dotcom/CVE-2026-123158-sshhole",
@@ -2913,7 +2929,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-01T04:41:52+09:00"
+    "last_updated": "2026-12-01T18:34:27+09:00"
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -4624,11 +4640,16 @@
     "epss_max": null,
     "epss_up_diff": 0.0,
     "percentile": null,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-045619",
+      "title": "Open Source Geospatial Foundationのgeoserver等の複数製品におけるブラインド XPath インジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045619.html",
+      "desc": "GeoServerは、ユーザーが地理空間データを共有および編集できるオープンソースのサーバーです。\"org.geoserver:gs-wfs-core\"のバージョン2.27.7、2.28.6、および3.0.2以前、並びに\"org.geotools:gt-metadata\"のバージョン33.7、34.6、および35.2以前において、GeoServerは組み込みのWFS 2.0格納クエリ urn:ogc:def:query:OGC-WFS::GetFeatureById をパブリックなGetFeature操作を通じて公開していました。この格納クエリは呼び出し元のIDパラメータをXMLテンプレートにエスケープせずに置換し、その後GeoServerのエンティティリゾルバーを使用せずに結果を解析していました。そのため、認証されていない呼び出し元がXML（xi:includeを含む）をクエリに注入できる可能性がありました。この問題は\"org.geoserver:gs-wfs-core\"のバージョン2.27.7、2.28.6、および3.0.2、及び\"org.geotools:gt-metadata\"のバージョン33.7、34.6、および35.2で修正されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-01T04:41:52+09:00"
+    "last_updated": "2026-12-01T18:34:27+09:00"
   },
   "CVE-2026-129243": {
     "cve_id": "CVE-2026-129243",
@@ -4719,11 +4740,16 @@
     "epss_max": null,
     "epss_up_diff": 0.0,
     "percentile": null,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-045618",
+      "title": "Open Source Geospatial Foundationのgeoserverにおける不正な認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045618.html",
+      "desc": "GeoServerは、ユーザーが地理空間データを共有および編集できるオープンソースのサーバーです。バージョン2.27.7、2.28.6、および3.0.2より前の「org.geoserver:gs-ows」では、service=x/WFSのようなプレフィックス付きのサービスパラメーターがディスパッチャによってWFSサービスに解決されていましたが、service securityは未解決の名前x/WFSをチェックしていました。マッチするルールがなかったため、service securityで制限された操作がロールチェックなしで実行されてしまいました。デフォルト設定では、CreateStoredQueryおよびDropStoredQueryは管理者に制限されているため、匿名ユーザーがWFSストアドクエリの作成および削除を行うことができました。この問題はバージョン2.27.7、2.28.6、および3.0.2で修正されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-01T04:41:52+09:00"
+    "last_updated": "2026-12-01T18:34:27+09:00"
   },
   "CVE-2026-136716": {
     "cve_id": "CVE-2026-136716",
@@ -4796,7 +4822,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045377.html",
       "desc": "Drupalコアにおける異常または例外的な条件の不適切なチェックの脆弱性により、強制ブラウジングが可能になる問題があります。この問題は、以下のDrupalコアのバージョンに影響します：0.0.0から10.6.23まで、11.0.0から11.3.23まで、11.4.0から11.4.14までです。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "googlesky/CVE-2026-136716",
@@ -4809,5 +4835,192 @@
     ],
     "first_seen": "2026-11-28T11:56:26+09:00",
     "last_updated": "2026-12-01T04:41:52+09:00"
+  },
+  "CVE-2026-125160": {
+    "cve_id": "CVE-2026-125160",
+    "vendor": "TYPO3",
+    "product": "TYPO3 CMS",
+    "vulnerability_name": "TYPO3 CMS Information Disclosure Vulnerability",
+    "date_added": "2026-11-30",
+    "due_date": "2026-12-14",
+    "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+    "cvss_score": 6.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-209"
+    ],
+    "cve_details": {
+      "assigner": "TYPO3",
+      "date_published": "2026-11-17T11:11:10.151Z",
+      "date_updated": "2026-12-01T04:55:55.872Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
+          "score": 6.3
+        }
+      ],
+      "affected": [
+        "TYPO3 TYPO3 CMS (`14.0.0 〜 < 14.3.12, 13.0.0 〜 < 13.4.40, 12.0.0 〜 < 12.4.52, 11.0.0 〜 < 11.5.57, 10.0.0 〜 < 10.4.63`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-209": "Generation of Error Message Containing Sensitive Information"
+      },
+      "references": [
+        {
+          "url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://github.com/TYPO3/typo3/commit/9a6ee621672ab2b5cdf49dd9f32ff83dc69b941e",
+          "tags": [
+            "patch"
+          ]
+        },
+        {
+          "url": "https://github.com/TYPO3/typo3/commit/a85657b507e3f4c6fb62a94c1a41ad13441af655",
+          "tags": [
+            "patch"
+          ]
+        },
+        {
+          "url": "https://github.com/TYPO3/typo3/commit/aecfd9afaffdb9c924df7b62ef39aacd26a34c3c",
+          "tags": [
+            "patch"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125160",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's temporary upload directory. With this information, attackers could determine the public URL of files they upload through the form.\n\nIf a form allows uploading files that browsers can execute, such as HTML documents, this could lead to Cross-Site Scripting on web servers that do not apply the Content-Security-Policy recommended by TYPO3 to the form upload target folder. This vulnerability is known to be actively exploited."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.52,
+    "epss_max": 0.52,
+    "epss_up_diff": 0.0,
+    "percentile": 37.8,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-01T18:34:27+09:00",
+    "last_updated": "2026-12-01T18:34:27+09:00"
+  },
+  "CVE-2026-61500": {
+    "cve_id": "CVE-2026-61500",
+    "vendor": "Rejetto",
+    "product": "HTTP File Server (HFS)",
+    "vulnerability_name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+    "date_added": "2026-11-30",
+    "due_date": "2026-12-03",
+    "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://github.com/rejetto/hfs/releases/tag/v3.2.1 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-338"
+    ],
+    "cve_details": {
+      "assigner": "VulnCheck",
+      "date_published": "2026-07-13T17:21:55.747Z",
+      "date_updated": "2026-12-01T04:55:49.523Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "score": 9.3
+        },
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 9.8
+        }
+      ],
+      "affected": [
+        "rejetto hfs (`3.0.0 〜 < 3.2.1`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-338": "Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)"
+      },
+      "references": [
+        {
+          "url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1",
+          "tags": [
+            "release-notes",
+            "patch"
+          ]
+        },
+        {
+          "url": "https://www.vulncheck.com/advisories/rejetto-hfs-session-forgery-via-predictable-signing-key",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 2.27,
+    "epss_max": 2.27,
+    "epss_up_diff": 0.0,
+    "percentile": 83.8,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "aramosf/CVE-2026-61500",
+        "url": "https://github.com/aramosf/CVE-2026-61500",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-09-26",
+        "desc": "CVE-2026-61500 Rejetto HFS predictable PRNG session forgery to RCE PoC and Docker lab"
+      }
+    ],
+    "first_seen": "2026-12-01T18:34:27+09:00",
+    "last_updated": "2026-12-01T18:34:27+09:00"
   }
 }
