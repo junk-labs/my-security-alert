@@ -471,7 +471,7 @@
     "epss": 1.86,
     "epss_max": 1.86,
     "epss_up_diff": 0.0,
-    "percentile": 79.8,
+    "percentile": 79.9,
     "jvn": {
       "id": "JVNDB-2026-044980",
       "title": "n-ableのMailAssureにおけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -490,7 +490,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-11-29T00:48:03+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -575,7 +575,7 @@
     },
     "epss": 51.77,
     "epss_max": 51.77,
-    "epss_up_diff": 27.61,
+    "epss_up_diff": 0.0,
     "percentile": 99.0,
     "jvn": null,
     "jvn_just_added": false,
@@ -797,7 +797,7 @@
     "epss": 1.1,
     "epss_max": 1.1,
     "epss_up_diff": 0.0,
-    "percentile": 66.6,
+    "percentile": 66.7,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -811,7 +811,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -1138,7 +1138,7 @@
     },
     "epss": 83.12,
     "epss_max": 83.12,
-    "epss_up_diff": 62.49,
+    "epss_up_diff": 0.0,
     "percentile": 99.7,
     "jvn": {
       "id": "JVNDB-2026-013391",
@@ -1343,7 +1343,7 @@
     },
     "epss": 60.22,
     "epss_max": 60.22,
-    "epss_up_diff": 53.67,
+    "epss_up_diff": 0.0,
     "percentile": 99.2,
     "jvn": null,
     "jvn_just_added": false,
@@ -1963,7 +1963,7 @@
     },
     "epss": 24.89,
     "epss_max": 24.89,
-    "epss_up_diff": 23.85,
+    "epss_up_diff": 0.0,
     "percentile": 98.0,
     "jvn": {
       "id": "JVNDB-2026-042906",
@@ -2067,7 +2067,7 @@
     "epss": 1.32,
     "epss_max": 1.32,
     "epss_up_diff": 0.0,
-    "percentile": 71.6,
+    "percentile": 71.7,
     "jvn": {
       "id": "JVNDB-2026-042611",
       "title": "Webtop Media Transcoderにおける異なる領域間での不適切なリソースの移動の脆弱性",
@@ -2086,7 +2086,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-20320": {
     "cve_id": "CVE-2026-20320",
@@ -2270,7 +2270,7 @@
     },
     "epss": 66.47,
     "epss_max": 66.47,
-    "epss_up_diff": 55.68,
+    "epss_up_diff": 0.0,
     "percentile": 99.3,
     "jvn": {
       "id": "JVNDB-2026-043159",
@@ -2369,7 +2369,7 @@
     },
     "epss": 77.09,
     "epss_max": 77.09,
-    "epss_up_diff": 63.29,
+    "epss_up_diff": 0.0,
     "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2026-043158",
@@ -2583,7 +2583,7 @@
     },
     "epss": 20.14,
     "epss_max": 20.14,
-    "epss_up_diff": 11.59,
+    "epss_up_diff": 0.0,
     "percentile": 97.5,
     "jvn": {
       "id": "JVNDB-2026-042607",
@@ -2594,6 +2594,14 @@
     "jvn_just_added": false,
     "pocs": [
       {
+        "name": "i2319900-netizen/dz10python",
+        "url": "https://github.com/i2319900-netizen/dz10python",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-02",
+        "desc": "ДЗ 10 по Python: PoC для CVE-2026-102895 (GPUStack, обход аутентификации)"
+      },
+      {
         "name": "fixedbyreboot/CVE-2026-102895-POC",
         "url": "https://github.com/fixedbyreboot/CVE-2026-102895-POC",
         "stars": 0,
@@ -2603,7 +2611,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
@@ -3141,7 +3149,7 @@
     "epss": 1.01,
     "epss_max": 1.01,
     "epss_up_diff": 0.0,
-    "percentile": 64.2,
+    "percentile": 64.3,
     "jvn": {
       "id": "JVNDB-2026-042936",
       "title": "IBMのIBM Aspera Faspexにおける不正な認証に関する脆弱性",
@@ -3160,7 +3168,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-19868": {
     "cve_id": "CVE-2026-19868",
@@ -3228,7 +3236,7 @@
     },
     "epss": 8.04,
     "epss_max": 8.04,
-    "epss_up_diff": 7.5,
+    "epss_up_diff": 0.0,
     "percentile": 94.9,
     "jvn": {
       "id": "JVNDB-2026-042565",
@@ -3588,10 +3596,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 8.05,
-    "epss_max": 8.05,
-    "epss_up_diff": 5.9,
-    "percentile": 94.9,
+    "epss": 57.07,
+    "epss_max": 57.07,
+    "epss_up_diff": 49.02,
+    "percentile": 99.1,
     "jvn": {
       "id": "JVNDB-2026-041898",
       "title": "WordPress.orgのWordPress用WordPressにおけるTime-of-check Time-of-use (TOCTOU) 競合状態の脆弱性",
@@ -3642,7 +3650,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-103406": {
     "cve_id": "CVE-2026-103406",
@@ -3711,10 +3719,10 @@
       ],
       "capec": {}
     },
-    "epss": 1.75,
-    "epss_max": 1.75,
+    "epss": 1.82,
+    "epss_max": 1.82,
     "epss_up_diff": 0.0,
-    "percentile": 78.5,
+    "percentile": 79.4,
     "jvn": {
       "id": "JVNDB-2026-045354",
       "title": "ジュニパーネットワークスのSession Smart Conductor (SSC)におけるOS コマンドインジェクションの脆弱性",
@@ -3733,7 +3741,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-133469": {
     "cve_id": "CVE-2026-133469",
@@ -3909,7 +3917,7 @@
     "epss": 5.09,
     "epss_max": 5.09,
     "epss_up_diff": 0.0,
-    "percentile": 92.5,
+    "percentile": 92.6,
     "jvn": {
       "id": "JVNDB-2025-005564",
       "title": "Danfoss 製 AK-SM 8xxA シリーズにおける複数の脆弱性",
@@ -3944,7 +3952,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2023-25914": {
     "cve_id": "CVE-2023-25914",
@@ -4268,7 +4276,7 @@
     "epss": 0.9,
     "epss_max": 0.9,
     "epss_up_diff": 0.0,
-    "percentile": 60.8,
+    "percentile": 60.9,
     "jvn": {
       "id": "JVNDB-2026-045253",
       "title": "Mitel Networks CorporationのMiCollabにおける危険なタイプのファイルの無制限アップロードに関する脆弱性",
@@ -4278,7 +4286,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-133311": {
     "cve_id": "CVE-2026-133311",
@@ -4428,7 +4436,7 @@
     "epss": 1.55,
     "epss_max": 1.55,
     "epss_up_diff": 0.0,
-    "percentile": 75.8,
+    "percentile": 75.9,
     "jvn": {
       "id": "JVNDB-2026-045252",
       "title": "Mitel Networks CorporationのMiCollabにおけるブラインド XPath インジェクションの脆弱性",
@@ -4438,7 +4446,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
@@ -4636,10 +4644,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 21.24,
-    "epss_max": 21.24,
+    "epss": 22.74,
+    "epss_max": 22.74,
     "epss_up_diff": 0.0,
-    "percentile": 97.6,
+    "percentile": 97.8,
     "jvn": {
       "id": "JVNDB-2026-045619",
       "title": "Open Source Geospatial Foundationのgeoserver等の複数製品におけるブラインド XPath インジェクションの脆弱性",
@@ -4658,7 +4666,7 @@
       }
     ],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-129243": {
     "cve_id": "CVE-2026-129243",
@@ -4924,15 +4932,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.12,
+    "epss": 0.86,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 67.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 59.6,
+    "jvn": {
+      "id": "JVNDB-2026-045669",
+      "title": "TYPO3 AssociationのTYPO3におけるエラーメッセージによる情報漏えいに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045669.html",
+      "desc": "FileUploadまたはImageUpload要素を通じてアップロードされたファイルは、フォームセッション全体で同じままである推測困難なサブフォルダに保存されます。アップロードされたファイルの保存に失敗した場合、例えばファイル名がファイルシステムの長さ制限を超えた場合など、未加工のエラーメッセージがフロントエンドのユーザーに表示され、推測困難なフォルダ名やサーバーの一時アップロードディレクトリを含む保存パスが漏洩してしまいます。この情報により、攻撃者はフォームを通じてアップロードしたファイルの公開URLを特定できる可能性があります。ブラウザが実行可能なHTML文書などのファイルをアップロード可能なフォームの場合、TYPO3がフォームアップロード先フォルダに推奨するContent-Security-Policyを適用していないウェブサーバーではクロスサイトスクリプティングのリスクが生じる可能性があります。この脆弱性は、現在積極的に悪用されていることが確認されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   },
   "CVE-2026-61500": {
     "cve_id": "CVE-2026-61500",
@@ -5013,12 +5026,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 5.98,
-    "epss_max": 5.98,
+    "epss": 6.45,
+    "epss_max": 6.45,
     "epss_up_diff": 0.0,
-    "percentile": 93.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 93.9,
+    "jvn": {
+      "id": "JVNDB-2026-045770",
+      "title": "RejettoのHttp File Serverにおける暗号の脆弱な PRNG の使用に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045770.html",
+      "desc": "Rejetto HFSのバージョン3.0.0から3.2.0までは、セッションCookieの署名キーが暗号学的に安全でないMath.random()ジェネレーターから派生しており、ログイン時に認証されていないクライアントに同じジェネレーターの出力が開示されます。リモート攻撃者は、少数のログイン応答を収集してジェネレーターの状態を再構築し、署名キーを回復できます。その結果、有効な管理者セッションCookieを偽造し、完全な管理者権限を取得したうえで、server_code設定機能を介してリモートコード実行を行うことが可能となります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "aramosf/CVE-2026-61500",
@@ -5030,6 +5048,6 @@
       }
     ],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-03T22:49:01+09:00"
   }
 }
