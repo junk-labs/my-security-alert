@@ -1,0 +1,75 @@
+{
+  "CVE-2026-87887": {
+    "cve_id": "CVE-2026-87887",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "vulnerability_name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+    "date_added": "2026-12-03",
+    "due_date": "2026-12-17",
+    "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://security-advisory.acronis.com/advisories/SEC-12645 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+    "cvss_score": 7.5,
+    "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-863"
+    ],
+    "cve_details": {
+      "assigner": "Acronis",
+      "date_published": "2026-12-03T14:18:45.408Z",
+      "date_updated": "2026-12-04T04:55:22.428Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "score": 7.5
+        }
+      ],
+      "affected": [
+        "Acronis Acronis Backup plugin for cPanel & WHM (`unspecified 〜 < 1.9.3.1031`)",
+        "Acronis Acronis Backup plugin for cPanel & WHM (`1.9.4 〜 <= 1.9.4.1022`)",
+        "Acronis Acronis Backup extension for Plesk (`unspecified 〜 < 1.8.12.659`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-863": ""
+      },
+      "references": [
+        {
+          "url": "https://security-advisory.acronis.com/advisories/SEC-12645",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": null,
+    "epss_max": null,
+    "epss_up_diff": 0.0,
+    "percentile": null,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-04T17:46:54+09:00",
+    "last_updated": "2026-12-04T17:46:54+09:00"
+  }
+}
