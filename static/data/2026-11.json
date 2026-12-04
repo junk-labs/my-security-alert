@@ -98,10 +98,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.05,
-    "epss_max": 1.05,
+    "epss": 1.12,
+    "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 65.5,
+    "percentile": 67.3,
     "jvn": {
       "id": "JVNDB-2026-044941",
       "title": "optimizelyのWeb Experimentationにおける重要な状態データの外部制御に関する脆弱性",
@@ -111,7 +111,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-05T04:53:21+09:00"
   },
   "CVE-2026-131914": {
     "cve_id": "CVE-2026-131914",
@@ -262,10 +262,10 @@
         "CAPEC-180": "CAPEC-180 Exploiting Incorrectly Configured Access Control Security Levels"
       }
     },
-    "epss": 14.54,
-    "epss_max": 14.54,
+    "epss": 14.95,
+    "epss_max": 14.95,
     "epss_up_diff": 0.0,
-    "percentile": 96.7,
+    "percentile": 96.8,
     "jvn": {
       "id": "JVNDB-2026-045383",
       "title": "Drupalにおける重要な機能に対する認証の欠如に関する脆弱性",
@@ -292,7 +292,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-05T04:53:21+09:00"
   },
   "CVE-2026-133968": {
     "cve_id": "CVE-2026-133968",
@@ -471,7 +471,7 @@
     "epss": 1.86,
     "epss_max": 1.86,
     "epss_up_diff": 0.0,
-    "percentile": 79.9,
+    "percentile": 80.0,
     "jvn": {
       "id": "JVNDB-2026-044980",
       "title": "n-ableのMailAssureにおけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -490,7 +490,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-03T22:49:01+09:00"
+    "last_updated": "2026-12-05T04:53:21+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -1343,7 +1343,7 @@
     },
     "epss": 66.63,
     "epss_max": 66.63,
-    "epss_up_diff": 6.41,
+    "epss_up_diff": 0.0,
     "percentile": 99.3,
     "jvn": null,
     "jvn_just_added": false,
@@ -1443,7 +1443,7 @@
     "epss": 12.58,
     "epss_max": 12.84,
     "epss_up_diff": 0.0,
-    "percentile": 96.3,
+    "percentile": 96.4,
     "jvn": {
       "id": "JVNDB-2026-044025",
       "title": "PuppetのPuppet等の複数製品における複数の脆弱性",
@@ -1462,7 +1462,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-05T04:53:21+09:00"
   },
   "CVE-2026-114713": {
     "cve_id": "CVE-2026-114713",
@@ -2067,7 +2067,7 @@
     "epss": 1.32,
     "epss_max": 1.32,
     "epss_up_diff": 0.0,
-    "percentile": 71.7,
+    "percentile": 71.8,
     "jvn": {
       "id": "JVNDB-2026-042611",
       "title": "Webtop Media Transcoderにおける異なる領域間での不適切なリソースの移動の脆弱性",
@@ -2086,7 +2086,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-03T22:49:01+09:00"
+    "last_updated": "2026-12-05T04:53:21+09:00"
   },
   "CVE-2026-20320": {
     "cve_id": "CVE-2026-20320",
@@ -3465,7 +3465,7 @@
     "epss": 1.03,
     "epss_max": 1.56,
     "epss_up_diff": 0.0,
-    "percentile": 64.8,
+    "percentile": 64.9,
     "jvn": {
       "id": "JVNDB-2024-014524",
       "title": "アップルの Safari 等複数ベンダの製品における脆弱性",
@@ -3475,7 +3475,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-05T04:53:21+09:00"
   },
   "CVE-2026-119977": {
     "cve_id": "CVE-2026-119977",
@@ -4114,7 +4114,7 @@
     "epss": 2.94,
     "epss_max": 2.94,
     "epss_up_diff": 0.0,
-    "percentile": 87.5,
+    "percentile": 87.6,
     "jvn": {
       "id": "JVNDB-2023-022351",
       "title": "Danfoss A/S の AK-SM 800A ファームウェアにおける脆弱性",
@@ -4124,7 +4124,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-05T04:53:21+09:00"
   },
   "CVE-2026-133324": {
     "cve_id": "CVE-2026-133324",
@@ -4436,7 +4436,7 @@
     "epss": 1.55,
     "epss_max": 1.55,
     "epss_up_diff": 0.0,
-    "percentile": 75.9,
+    "percentile": 76.0,
     "jvn": {
       "id": "JVNDB-2026-045252",
       "title": "Mitel Networks CorporationのMiCollabにおけるブラインド XPath インジェクションの脆弱性",
@@ -4446,7 +4446,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-05T04:53:21+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
@@ -5028,7 +5028,7 @@
     },
     "epss": 55.32,
     "epss_max": 55.32,
-    "epss_up_diff": 48.87,
+    "epss_up_diff": 0.0,
     "percentile": 99.1,
     "jvn": {
       "id": "JVNDB-2026-045770",
