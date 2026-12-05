@@ -66,11 +66,16 @@
     "epss_max": 1.84,
     "epss_up_diff": 0.0,
     "percentile": 79.7,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-046253",
+      "title": "Acronis International GmbHのAcronis Backupにおける不正な認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046253.html",
+      "desc": "不適切な認可により機密情報が漏洩する可能性があります。影響を受ける製品は以下の通りです：Acronis Backupプラグイン for cPanel & WHM (Linux) ビルド1.9.3.1031以前のバージョン、Acronis Backupプラグイン for cPanel & WHM (Linux) バージョン1.9.4（影響を受けるユーザーは1.9.3にダウングレード可能です）、およびAcronis Backup拡張機能 for Plesk (Linux) ビルド1.8.12.659以前のバージョンです。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-04T17:46:54+09:00",
-    "last_updated": "2026-12-05T04:53:21+09:00"
+    "last_updated": "2026-12-05T11:39:10+09:00"
   },
   "CVE-2026-139934": {
     "cve_id": "CVE-2026-139934",
