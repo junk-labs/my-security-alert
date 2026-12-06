@@ -2594,6 +2594,14 @@
     "jvn_just_added": false,
     "pocs": [
       {
+        "name": "Jonathan1010/CVE-2026-102895",
+        "url": "https://github.com/Jonathan1010/CVE-2026-102895",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-06",
+        "desc": "RCE POC: scanner + exploit for CVE-2026-102895"
+      },
+      {
         "name": "i2319900-netizen/dz10python",
         "url": "https://github.com/i2319900-netizen/dz10python",
         "stars": 0,
@@ -2611,7 +2619,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-03T22:49:01+09:00"
+    "last_updated": "2026-12-07T00:56:14+09:00"
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
