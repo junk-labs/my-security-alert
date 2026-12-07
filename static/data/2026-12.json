@@ -65,7 +65,7 @@
     "epss": 1.84,
     "epss_max": 1.84,
     "epss_up_diff": 0.0,
-    "percentile": 79.7,
+    "percentile": 79.8,
     "jvn": {
       "id": "JVNDB-2026-046253",
       "title": "Acronis International GmbHのAcronis Backupにおける不正な認証に関する脆弱性",
@@ -75,7 +75,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-04T17:46:54+09:00",
-    "last_updated": "2026-12-05T11:39:10+09:00"
+    "last_updated": "2026-12-07T11:02:33+09:00"
   },
   "CVE-2026-139934": {
     "cve_id": "CVE-2026-139934",
@@ -139,15 +139,15 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.5,
-    "epss_max": 1.5,
+    "epss": 2.83,
+    "epss_max": 2.83,
     "epss_up_diff": 0.0,
-    "percentile": 75.2,
+    "percentile": 87.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-06T00:54:38+09:00"
+    "last_updated": "2026-12-07T11:02:33+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -218,15 +218,15 @@
         "CAPEC-180": "CAPEC-180 Exploiting Incorrectly Configured Access Control Security Levels"
       }
     },
-    "epss": 0.7,
-    "epss_max": 0.7,
+    "epss": 3.06,
+    "epss_max": 3.06,
     "epss_up_diff": 0.0,
-    "percentile": 54.4,
+    "percentile": 88.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-06T00:54:38+09:00"
+    "last_updated": "2026-12-07T11:02:33+09:00"
   },
   "CVE-2026-80326": {
     "cve_id": "CVE-2026-80326",
@@ -297,14 +297,14 @@
         "CAPEC-1": "CAPEC-1 Accessing Functionality Not Properly Constrained by ACLs"
       }
     },
-    "epss": 0.6,
-    "epss_max": 0.6,
+    "epss": 2.53,
+    "epss_max": 2.53,
     "epss_up_diff": 0.0,
-    "percentile": 50.4,
+    "percentile": 85.4,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-06T00:54:38+09:00"
+    "last_updated": "2026-12-07T11:02:33+09:00"
   }
 }
