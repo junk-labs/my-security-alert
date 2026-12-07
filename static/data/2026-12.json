@@ -143,11 +143,16 @@
     "epss_max": 2.83,
     "epss_up_diff": 0.0,
     "percentile": 87.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-046609",
+      "title": "マイクロソフトのAzure API Management (APIM)における不正な認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046609.html",
+      "desc": "Azure API Managementの不適切な認可により、不正な攻撃者がネットワーク上で権限を昇格させることが可能になります。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-08T05:09:24+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -222,11 +227,16 @@
     "epss_max": 3.06,
     "epss_up_diff": 0.0,
     "percentile": 88.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-046624",
+      "title": "Ping IdentityのPingIDMにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046624.html",
+      "desc": "PingIDMの重要なリソースに対する不適切な権限割り当ての脆弱性により、認証済みユーザーがポリシーオブジェクトの検証を利用してIDMサーバー上で任意のスクリプトを実行できるようになります。これにより、ユーザーがアプリケーションに対して不正な操作権限を取得する可能性があります。バージョン8.1.2、8.0.3、および7.5.4の新規インストールはデフォルトで影響を受けませんが、これらのバージョンにアップグレードする場合は設定の更新が必要です。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-08T05:09:24+09:00"
   },
   "CVE-2026-80326": {
     "cve_id": "CVE-2026-80326",
@@ -300,11 +310,97 @@
     "epss": 2.53,
     "epss_max": 2.53,
     "epss_up_diff": 0.0,
-    "percentile": 85.4,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 85.5,
+    "jvn": {
+      "id": "JVNDB-2026-046623",
+      "title": "Ping IdentityのPingIDMにおけるパーミッションの不適切な保持に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046623.html",
+      "desc": "PingIDMにおける権限の不適切な保持の脆弱性により、権限の低いユーザーが管理対象オブジェクトのコピーを通じてフィールドレベルのアクセス制御を回避できる可能性があります。これにより、ユーザーは権限を昇格させたり、アプリケーションを不正に制御したりすることができる恐れがあります。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-08T05:09:24+09:00"
+  },
+  "CVE-2026-145693": {
+    "cve_id": "CVE-2026-145693",
+    "vendor": "Microsoft",
+    "product": "Exchange Server",
+    "vulnerability_name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+    "date_added": "2026-12-07",
+    "due_date": "2026-12-10",
+    "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "Immediately apply and verify Microsoft’s recommended mitigations. Apply the permanent security update as soon as it becomes available. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693 ; https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588?utm_source=chatgpt.com ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+    "cvss_score": 9.3,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-79"
+    ],
+    "cve_details": {
+      "assigner": "microsoft",
+      "date_published": "2026-12-07T18:51:33.669Z",
+      "date_updated": "2026-12-07T19:29:32.318Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C",
+          "score": 9.3
+        }
+      ],
+      "affected": [
+        "Microsoft Microsoft Exchange Server Subscription Edition RTM (`-`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-79": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      },
+      "references": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+          "tags": [
+            "vendor-advisory",
+            "patch"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": null,
+    "epss_max": null,
+    "epss_up_diff": 0.0,
+    "percentile": null,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "AmesianX/CVE-2026-145693-poc",
+        "url": "https://github.com/AmesianX/CVE-2026-145693-poc",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-07",
+        "desc": "Reconstructed PoC for CVE-2026-145693 — Microsoft Exchange Server SE OWA mail-body XSS zero-day (CVSS 9.3, exploited in the wild, no patch). Rebuilt from the CVE-2026-42897/OWAReaper lineage; authorized testing only."
+      }
+    ],
+    "first_seen": "2026-12-08T05:09:24+09:00",
+    "last_updated": "2026-12-08T05:09:24+09:00"
   }
 }

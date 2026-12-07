@@ -885,7 +885,7 @@
     "epss": 2.7,
     "epss_max": 2.7,
     "epss_up_diff": 0.0,
-    "percentile": 86.4,
+    "percentile": 86.5,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -907,7 +907,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-08T05:09:24+09:00"
   },
   "CVE-2024-10441": {
     "cve_id": "CVE-2024-10441",
@@ -1341,10 +1341,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 66.63,
-    "epss_max": 66.63,
+    "epss": 70.71,
+    "epss_max": 70.71,
     "epss_up_diff": 0.0,
-    "percentile": 99.3,
+    "percentile": 99.4,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1366,7 +1366,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-08T05:09:24+09:00"
   },
   "CVE-2026-115731": {
     "cve_id": "CVE-2026-115731",
@@ -2163,7 +2163,7 @@
     "epss": 2.68,
     "epss_max": 2.68,
     "epss_up_diff": 0.0,
-    "percentile": 86.3,
+    "percentile": 86.4,
     "jvn": {
       "id": "JVNDB-2026-043084",
       "title": "シスコシステムズのCisco BroadWorks Application Delivery Platform等の複数製品におけるXML 外部エンティティの脆弱性",
@@ -2182,7 +2182,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-08T05:09:24+09:00"
   },
   "CVE-2026-111560": {
     "cve_id": "CVE-2026-111560",
@@ -3157,7 +3157,7 @@
     "epss": 1.01,
     "epss_max": 1.01,
     "epss_up_diff": 0.0,
-    "percentile": 64.4,
+    "percentile": 64.5,
     "jvn": {
       "id": "JVNDB-2026-042936",
       "title": "IBMのIBM Aspera Faspexにおける不正な認証に関する脆弱性",
@@ -3176,7 +3176,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-08T05:09:24+09:00"
   },
   "CVE-2026-19868": {
     "cve_id": "CVE-2026-19868",
@@ -4033,10 +4033,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.18,
-    "epss_max": 2.18,
+    "epss": 2.2,
+    "epss_max": 2.2,
     "epss_up_diff": 0.0,
-    "percentile": 83.0,
+    "percentile": 83.2,
     "jvn": {
       "id": "JVNDB-2023-022350",
       "title": "Danfoss A/S の AK-SM 800A ファームウェアにおけるパストラバーサルの脆弱性",
@@ -4046,7 +4046,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-08T05:09:24+09:00"
   },
   "CVE-2023-25915": {
     "cve_id": "CVE-2023-25915",
@@ -4284,7 +4284,7 @@
     "epss": 0.9,
     "epss_max": 0.9,
     "epss_up_diff": 0.0,
-    "percentile": 61.0,
+    "percentile": 61.1,
     "jvn": {
       "id": "JVNDB-2026-045253",
       "title": "Mitel Networks CorporationのMiCollabにおける危険なタイプのファイルの無制限アップロードに関する脆弱性",
@@ -4294,7 +4294,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-08T05:09:24+09:00"
   },
   "CVE-2026-133311": {
     "cve_id": "CVE-2026-133311",
@@ -4654,7 +4654,7 @@
     },
     "epss": 40.19,
     "epss_max": 40.19,
-    "epss_up_diff": 17.45,
+    "epss_up_diff": 0.0,
     "percentile": 98.7,
     "jvn": {
       "id": "JVNDB-2026-045619",
