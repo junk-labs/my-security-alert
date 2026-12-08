@@ -96,7 +96,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-03T23:20:54.796Z",
-      "date_updated": "2026-12-05T04:55:25.539Z",
+      "date_updated": "2026-12-08T20:42:49.949Z",
       "vectors": [
         {
           "source": "cna",
@@ -139,20 +139,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.83,
-    "epss_max": 2.83,
+    "epss": 4.04,
+    "epss_max": 4.04,
     "epss_up_diff": 0.0,
-    "percentile": 87.1,
+    "percentile": 90.9,
     "jvn": {
       "id": "JVNDB-2026-046609",
       "title": "マイクロソフトのAzure API Management (APIM)における不正な認証に関する脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046609.html",
       "desc": "Azure API Managementの不適切な認可により、不正な攻撃者がネットワーク上で権限を昇格させることが可能になります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-08T05:09:24+09:00"
+    "last_updated": "2026-12-09T07:37:15+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -223,20 +223,29 @@
         "CAPEC-180": "CAPEC-180 Exploiting Incorrectly Configured Access Control Security Levels"
       }
     },
-    "epss": 3.06,
-    "epss_max": 3.06,
-    "epss_up_diff": 0.0,
-    "percentile": 88.1,
+    "epss": 32.44,
+    "epss_max": 32.44,
+    "epss_up_diff": 29.38,
+    "percentile": 98.4,
     "jvn": {
       "id": "JVNDB-2026-046624",
       "title": "Ping IdentityのPingIDMにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046624.html",
       "desc": "PingIDMの重要なリソースに対する不適切な権限割り当ての脆弱性により、認証済みユーザーがポリシーオブジェクトの検証を利用してIDMサーバー上で任意のスクリプトを実行できるようになります。これにより、ユーザーがアプリケーションに対して不正な操作権限を取得する可能性があります。バージョン8.1.2、8.0.3、および7.5.4の新規インストールはデフォルトで影響を受けませんが、これらのバージョンにアップグレードする場合は設定の更新が必要です。"
     },
-    "jvn_just_added": true,
-    "pocs": [],
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "Jonathan1010/CVE-2026-80325",
+        "url": "https://github.com/Jonathan1010/CVE-2026-80325",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-08",
+        "desc": "RCE POC: scanner + exploit for CVE-2026-80325"
+      }
+    ],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-08T05:09:24+09:00"
+    "last_updated": "2026-12-09T07:37:15+09:00"
   },
   "CVE-2026-80326": {
     "cve_id": "CVE-2026-80326",
@@ -317,7 +326,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046623.html",
       "desc": "PingIDMにおける権限の不適切な保持の脆弱性により、権限の低いユーザーが管理対象オブジェクトのコピーを通じてフィールドレベルのアクセス制御を回避できる可能性があります。これにより、ユーザーは権限を昇格させたり、アプリケーションを不正に制御したりすることができる恐れがあります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
     "last_updated": "2026-12-08T05:09:24+09:00"
@@ -341,7 +350,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-07T18:51:33.669Z",
-      "date_updated": "2026-12-07T19:29:32.318Z",
+      "date_updated": "2026-12-08T20:42:59.358Z",
       "vectors": [
         {
           "source": "cna",
@@ -384,12 +393,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": null,
-    "epss_max": null,
+    "epss": 3.06,
+    "epss_max": 3.06,
     "epss_up_diff": 0.0,
-    "percentile": null,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 88.1,
+    "jvn": {
+      "id": "JVNDB-2026-046786",
+      "title": "マイクロソフトのMicrosoft Exchange Server等の複数製品におけるクロスサイトスクリプティングの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046786.html",
+      "desc": "Microsoft Exchange Server におけるウェブページ生成時の入力が不適切に無害化される（「クロスサイトスクリプティング」）ため、認可されていない攻撃者がネットワーク上でなりすましを行うことが可能になる脆弱性です。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "AmesianX/CVE-2026-145693-poc",
@@ -401,6 +415,6 @@
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-08T05:09:24+09:00"
+    "last_updated": "2026-12-09T07:37:15+09:00"
   }
 }

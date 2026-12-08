@@ -1341,7 +1341,7 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 70.71,
+    "epss": 69.49,
     "epss_max": 70.71,
     "epss_up_diff": 0.0,
     "percentile": 99.4,
@@ -1366,7 +1366,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-08T05:09:24+09:00"
+    "last_updated": "2026-12-09T07:37:15+09:00"
   },
   "CVE-2026-115731": {
     "cve_id": "CVE-2026-115731",
@@ -2067,7 +2067,7 @@
     "epss": 1.32,
     "epss_max": 1.32,
     "epss_up_diff": 0.0,
-    "percentile": 71.8,
+    "percentile": 71.9,
     "jvn": {
       "id": "JVNDB-2026-042611",
       "title": "Webtop Media Transcoderにおける異なる領域間での不適切なリソースの移動の脆弱性",
@@ -2086,7 +2086,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-05T04:53:21+09:00"
+    "last_updated": "2026-12-09T07:37:15+09:00"
   },
   "CVE-2026-20320": {
     "cve_id": "CVE-2026-20320",
@@ -4364,7 +4364,7 @@
     "epss": 1.13,
     "epss_max": 1.13,
     "epss_up_diff": 0.0,
-    "percentile": 67.5,
+    "percentile": 67.6,
     "jvn": {
       "id": "JVNDB-2026-045251",
       "title": "Mitel Networks CorporationのMiCollabにおける弱い認証に関する脆弱性",
@@ -4374,7 +4374,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-09T07:37:15+09:00"
   },
   "CVE-2026-133303": {
     "cve_id": "CVE-2026-133303",
@@ -4444,7 +4444,7 @@
     "epss": 1.55,
     "epss_max": 1.55,
     "epss_up_diff": 0.0,
-    "percentile": 76.0,
+    "percentile": 76.1,
     "jvn": {
       "id": "JVNDB-2026-045252",
       "title": "Mitel Networks CorporationのMiCollabにおけるブラインド XPath インジェクションの脆弱性",
@@ -4454,7 +4454,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-05T04:53:21+09:00"
+    "last_updated": "2026-12-09T07:37:15+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
@@ -4837,10 +4837,10 @@
         "CAPEC-87": "CAPEC-87 Forceful Browsing"
       }
     },
-    "epss": 5.56,
-    "epss_max": 5.56,
-    "epss_up_diff": 0.0,
-    "percentile": 93.1,
+    "epss": 54.73,
+    "epss_max": 54.73,
+    "epss_up_diff": 49.17,
+    "percentile": 99.0,
     "jvn": {
       "id": "JVNDB-2026-045377",
       "title": "Drupalにおける例外的な状態のチェックに関する脆弱性",
@@ -4859,7 +4859,7 @@
       }
     ],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-09T07:37:15+09:00"
   },
   "CVE-2026-125160": {
     "cve_id": "CVE-2026-125160",
