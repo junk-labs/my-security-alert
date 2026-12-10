@@ -62,10 +62,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.84,
-    "epss_max": 1.84,
+    "epss": 4.83,
+    "epss_max": 4.83,
     "epss_up_diff": 0.0,
-    "percentile": 79.8,
+    "percentile": 92.3,
     "jvn": {
       "id": "JVNDB-2026-046253",
       "title": "Acronis International GmbHのAcronis Backupにおける不正な認証に関する脆弱性",
@@ -75,7 +75,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-04T17:46:54+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-139934": {
     "cve_id": "CVE-2026-139934",
@@ -139,10 +139,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 4.04,
-    "epss_max": 4.04,
-    "epss_up_diff": 0.0,
-    "percentile": 90.9,
+    "epss": 9.73,
+    "epss_max": 9.73,
+    "epss_up_diff": 5.69,
+    "percentile": 95.7,
     "jvn": {
       "id": "JVNDB-2026-046609",
       "title": "マイクロソフトのAzure API Management (APIM)における不正な認証に関する脆弱性",
@@ -152,7 +152,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-09T07:37:15+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -225,7 +225,7 @@
     },
     "epss": 32.44,
     "epss_max": 32.44,
-    "epss_up_diff": 29.38,
+    "epss_up_diff": 0.0,
     "percentile": 98.4,
     "jvn": {
       "id": "JVNDB-2026-046624",
@@ -319,7 +319,7 @@
     "epss": 2.53,
     "epss_max": 2.53,
     "epss_up_diff": 0.0,
-    "percentile": 85.5,
+    "percentile": 85.6,
     "jvn": {
       "id": "JVNDB-2026-046623",
       "title": "Ping IdentityのPingIDMにおけるパーミッションの不適切な保持に関する脆弱性",
@@ -329,7 +329,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-08T05:09:24+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-145693": {
     "cve_id": "CVE-2026-145693",
@@ -403,18 +403,816 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046786.html",
       "desc": "Microsoft Exchange Server におけるウェブページ生成時の入力が不適切に無害化される（「クロスサイトスクリプティング」）ため、認可されていない攻撃者がネットワーク上でなりすましを行うことが可能になる脆弱性です。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
+      {
+        "name": "slabbdev/exchange-owa-cve-2026-145693",
+        "url": "https://github.com/slabbdev/exchange-owa-cve-2026-145693",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": ""
+      },
       {
         "name": "AmesianX/CVE-2026-145693-poc",
         "url": "https://github.com/AmesianX/CVE-2026-145693-poc",
         "stars": 0,
-        "forks": 0,
+        "forks": 1,
         "created_at": "2026-12-07",
         "desc": "Reconstructed PoC for CVE-2026-145693 — Microsoft Exchange Server SE OWA mail-body XSS zero-day (CVSS 9.3, exploited in the wild, no patch). Rebuilt from the CVE-2026-42897/OWAReaper lineage; authorized testing only."
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-09T07:37:15+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
+  },
+  "CVE-2026-23871": {
+    "cve_id": "CVE-2026-23871",
+    "vendor": "Meta Platforms",
+    "product": "WhatsApp",
+    "vulnerability_name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-23",
+    "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.whatsapp.com/security/advisories/2026 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+    "cvss_score": 3.5,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-20",
+      "CWE-918"
+    ],
+    "cve_details": {
+      "assigner": "Meta",
+      "date_published": "2026-11-20T16:03:41.055Z",
+      "date_updated": "2026-12-10T04:55:41.865Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+          "score": 3.5
+        }
+      ],
+      "affected": [
+        "Facebook WhatsApp Business for Android (`2.20.198.3 〜 < 2.26.17.4`)",
+        "Facebook WhatsApp for Android (`2.20.198.3 〜 < 2.26.17.4`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-918": "Server-Side Request Forgery (CWE-918)"
+      },
+      "references": [
+        {
+          "url": "https://www.facebook.com/security/advisories/cve-2026-23871",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://www.whatsapp.com/security/advisories/2026",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.48,
+    "epss_max": 0.48,
+    "epss_up_diff": 0.0,
+    "percentile": 43.1,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-10T14:55:38+09:00",
+    "last_updated": "2026-12-10T14:55:38+09:00"
+  },
+  "CVE-2026-52910": {
+    "cve_id": "CVE-2026-52910",
+    "vendor": "Linux",
+    "product": "Kernel",
+    "vulnerability_name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-12",
+    "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+    "cvss_score": 7.8,
+    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-362",
+      "CWE-364",
+      "CWE-416"
+    ],
+    "cve_details": {
+      "assigner": "Linux",
+      "date_published": "2026-06-19T14:43:33.952Z",
+      "date_updated": "2026-12-10T04:55:43.166Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "score": 7.8
+        },
+        {
+          "source": "adp",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "score": 6.4
+        }
+      ],
+      "affected": [
+        "Linux Linux (`538950a1b7527a0a52ccd9337e3fcd304f027f13 〜 < 08264d5bba0bdd3a79bc2984fee09286aba0c4eb, 538950a1b7527a0a52ccd9337e3fcd304f027f13 〜 < fec41484e7c2aa7ded44c541bba98872be937754, 538950a1b7527a0a52ccd9337e3fcd304f027f13 〜 < c3e3fddda6b5d9ba505d218b4055e7d8a282ac57, 538950a1b7527a0a52ccd9337e3fcd304f027f13 〜 < f8b8f1d4bb76098e87b8269a0631019648330e6d, 538950a1b7527a0a52ccd9337e3fcd304f027f13 〜 < 298db6167f81e9c470a57cf652e4e47757b4293e, 538950a1b7527a0a52ccd9337e3fcd304f027f13 〜 < 87dfb977bdb6eaa47e9993a34e18f44970f88b1f, 538950a1b7527a0a52ccd9337e3fcd304f027f13 〜 < 90e47dc5c572d1c73971ac51c7428803f42b78eb, 538950a1b7527a0a52ccd9337e3fcd304f027f13 〜 < 18fc650ccd7fe3376eca89203668cfb8268f60df`)",
+        "Linux Linux (`4.5`)",
+        "Red Hat Red Hat Enterprise Linux 10",
+        "Red Hat Red Hat Enterprise Linux 6",
+        "Red Hat Red Hat Enterprise Linux 7",
+        "Red Hat Red Hat Enterprise Linux 8",
+        "Red Hat Red Hat Enterprise Linux 9",
+        "Siemens SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0) (`V3.1.6 〜 < *`)",
+        "Siemens SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0) (`V3.1.7 〜 < *`)",
+        "Siemens SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0) (`V3.1.6 〜 < *`)",
+        "Siemens SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0) (`V3.1.7 〜 < *`)",
+        "Siemens SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0) (`V3.1.6 〜 < *`)",
+        "Siemens SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0) (`V3.1.7 〜 < *`)",
+        "Siemens SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AC0) (`V3.1.6 〜 < *`)",
+        "Siemens SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AC0) (`V3.1.7 〜 < *`)",
+        "Siemens SIMATIC S7-1500 TM MFP - GNU/Linux subsystem (`0 〜 < *`)",
+        "Siemens SIPLUS S7-1500 CPU 1518-4 PN/DP MFP (6AG1518-4AX00-4AC0) (`V3.1.6 〜 < *`)",
+        "Siemens SIPLUS S7-1500 CPU 1518-4 PN/DP MFP (6AG1518-4AX00-4AC0) (`V3.1.7 〜 < *`)"
+      ],
+      "cpes": [
+        "`cpe:/o:redhat:enterprise_linux:10`",
+        "`cpe:/o:redhat:enterprise_linux:6`",
+        "`cpe:/o:redhat:enterprise_linux:7`",
+        "`cpe:/o:redhat:enterprise_linux:8`",
+        "`cpe:/o:redhat:enterprise_linux:9`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-364": "Signal Handler Race Condition",
+        "CWE-416": "Use After Free",
+        "CWE-362": "Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')"
+      },
+      "references": [
+        {
+          "url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
+          "tags": []
+        },
+        {
+          "url": "https://git.kernel.org/stable/c/fec41484e7c2aa7ded44c541bba98872be937754",
+          "tags": []
+        },
+        {
+          "url": "https://git.kernel.org/stable/c/c3e3fddda6b5d9ba505d218b4055e7d8a282ac57",
+          "tags": []
+        },
+        {
+          "url": "https://git.kernel.org/stable/c/f8b8f1d4bb76098e87b8269a0631019648330e6d",
+          "tags": []
+        },
+        {
+          "url": "https://git.kernel.org/stable/c/298db6167f81e9c470a57cf652e4e47757b4293e",
+          "tags": []
+        },
+        {
+          "url": "https://git.kernel.org/stable/c/87dfb977bdb6eaa47e9993a34e18f44970f88b1f",
+          "tags": []
+        },
+        {
+          "url": "https://git.kernel.org/stable/c/90e47dc5c572d1c73971ac51c7428803f42b78eb",
+          "tags": []
+        },
+        {
+          "url": "https://git.kernel.org/stable/c/18fc650ccd7fe3376eca89203668cfb8268f60df",
+          "tags": []
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-52910",
+          "tags": [
+            "vdb-entry",
+            "x_refsource_REDHAT"
+          ]
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2490779",
+          "tags": [
+            "issue-tracking",
+            "x_refsource_REDHAT"
+          ]
+        },
+        {
+          "url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-52910.json",
+          "tags": [
+            "x_sadp-csaf-vex"
+          ]
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-019113.html",
+          "tags": []
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+          "tags": []
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-784472.html",
+          "tags": []
+        },
+        {
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Free reuseport cBPF prog after RCU grace period.\n\nEulgyu Kim reported the splat below with a repro. [0]\n\nThe repro sets up a UDP reuseport group with a cBPF prog and\nreplaces it with a new one while another thread is sending\na UDP packet to the group.\n\nThe reuseport prog is freed by sk_reuseport_prog_free().\nbpf_prog_put() is called for \"e\"BPF prog to destruct through\nmultiple stages while cBPF prog is freed immediately by\nbpf_release_orig_filter() and bpf_prog_free().\n\nIf a reuseport prog is detached from the setsockopt() path\n(reuseport_attach_prog() or reuseport_detach_prog()),\nsk_reuseport_prog_free() is called without waiting for RCU\nreaders to complete, resulting in various bugs.\n\nLet's defer freeing the reuseport cBPF prog after one RCU\ngrace period.\n\nNote \"e\"BPF prog is safe as is unless the fast path starts\nto touch fields destroyed in bpf_prog_put_deferred() and\n__bpf_prog_put_noref().\n\n[0]:\nBUG: KASAN: vmalloc-out-of-bounds in reuseport_select_sock+0xedc/0x1220 net/core/sock_reuseport.c:596\nRead of size 4 at addr ffffc9000051e004 by task slowme/10208\nCPU: 6 UID: 1000 PID: 10208 Comm: slowme Not tainted 7.0.0-geb7ac95ff75e #32 PREEMPT(full)\nHardware name: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps fix, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014\nCall Trace:\n <IRQ>\n dump_stack_lvl+0xe8/0x150 lib/dump_stack.c:120\n print_address_description mm/kasan/report.c:378 [inline]\n print_report+0xca/0x240 mm/kasan/report.c:482\n kasan_report+0x118/0x150 mm/kasan/report.c:595\n reuseport_select_sock+0xedc/0x1220 net/core/sock_reuseport.c:596\n udp4_lib_lookup2+0x3bc/0x950 net/ipv4/udp.c:495\n __udp4_lib_lookup+0x768/0xe20 net/ipv4/udp.c:723\n __udp4_lib_lookup_skb+0x297/0x390 net/ipv4/udp.c:752\n __udp4_lib_rcv+0x1312/0x2620 net/ipv4/udp.c:2752\n ip_protocol_deliver_rcu+0x282/0x440 net/ipv4/ip_input.c:207\n ip_local_deliver_finish+0x3bb/0x6f0 net/ipv4/ip_input.c:241\n NF_HOOK+0x30c/0x3a0 include/linux/netfilter.h:318\n NF_HOOK+0x30c/0x3a0 include/linux/netfilter.h:318\n __netif_receive_skb_one_core net/core/dev.c:6181 [inline]\n __netif_receive_skb net/core/dev.c:6294 [inline]\n process_backlog+0xaa4/0x1960 net/core/dev.c:6645\n __napi_poll+0xae/0x340 net/core/dev.c:7709\n napi_poll net/core/dev.c:7772 [inline]\n net_rx_action+0x5d7/0xf50 net/core/dev.c:7929\n handle_softirqs+0x22b/0x870 kernel/softirq.c:622\n do_softirq+0x76/0xd0 kernel/softirq.c:523\n </IRQ>\n <TASK>\n __local_bh_enable_ip+0xf8/0x130 kernel/softirq.c:450\n local_bh_enable include/linux/bottom_half.h:33 [inline]\n rcu_read_unlock_bh include/linux/rcupdate.h:924 [inline]\n __dev_queue_xmit+0x1dd7/0x3710 net/core/dev.c:4890\n neigh_output include/net/neighbour.h:556 [inline]\n ip_finish_output2+0xca9/0x1070 net/ipv4/ip_output.c:237\n NF_HOOK_COND include/linux/netfilter.h:307 [inline]\n ip_output+0x29f/0x450 net/ipv4/ip_output.c:438\n ip_send_skb+0x45/0xc0 net/ipv4/ip_output.c:1508\n udp_send_skb+0xb04/0x1510 net/ipv4/udp.c:1195\n udp_sendmsg+0x1a71/0x2350 net/ipv4/udp.c:1485\n sock_sendmsg_nosec net/socket.c:727 [inline]\n __sock_sendmsg net/socket.c:742 [inline]\n __sys_sendto+0x554/0x680 net/socket.c:2206\n __do_sys_sendto net/socket.c:2213 [inline]\n __se_sys_sendto net/socket.c:2209 [inline]\n __x64_sys_sendto+0xde/0x100 net/socket.c:2209\n do_syscall_x64 arch/x86/entry/syscall_64.c:63 [inline]\n do_syscall_64+0x160/0xf80 arch/x86/entry/syscall_64.c:94\n entry_SYSCALL_64_after_hwframe+0x77/0x7f\nRIP: 0033:0x415a2d\nCode: b3 66 2e 0f 1f 84 00 00 00 00 00 66 90 f3 0f 1e fa 48 89 f8 48 89 f7 48 89 d6 48 89 ca 4d 89 c2 4d 89 c8 4c 8b 4c 24 08 0f 05 <48> 3d 01 f0 ff ff 73 01 c3 48 c7 c1 b8 ff ff ff f7 d8 64 89 01 48\nRSP: 002b:00007f6bc31e41e8 EFLAGS: 00000212 ORIG_RAX: 000000000000002c\nRAX: ffffffffffffffda RBX: 00007f6bc31e4cdc RCX: 0000000000415a2d\nRDX: 0000000000000001 RSI: 00007f6bc31e421f RDI: 0000000000000003\nRBP: 00007f6bc31e4240 R08: 00007f6bc31e4220 R09: 0000000000000010\nR10: 0000000000000000 R11: \n---truncated---\nA flaw was found in the Linux kernel's Berkeley Packet Filter (BPF) reuseport mechanism. When a cBPF program is detached from a reuseport group, it is freed immediately without waiting for Read-Copy-Update (RCU) readers to complete. This can lead to a use-after-free condition, resulting in memory corruption (specifically, an out-of-bounds read) if another thread is simultaneously sending UDP packets to the reuseport group. This vulnerability can cause system instability and various other bugs."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.16,
+    "epss_max": 0.16,
+    "epss_up_diff": 0.0,
+    "percentile": 5.0,
+    "jvn": {
+      "id": "JVNDB-2026-023098",
+      "title": "LinuxのLinux Kernelにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-023098.html",
+      "desc": "Linuxカーネルにおいて、以下の脆弱性が解決されました：bpfに関する、RCUグレース期間後にreuseportのcBPFプログラムを解放する不具合です。Eulgyu Kim氏がクラッシュを再現手順付きで報告しました[0]。再現手順では、UDP reuseportグループをcBPFプログラムで設定し、別のスレッドがグループへUDPパケットを送信中に新しいプログラムへ差し替えます。reuseportプログラムはsk_reuseport_prog_free()によって解放されます。eBPFプログラムは複数段階を経てbpf_prog_put()で破棄される一方、cBPFプログラムはbpf_release_orig_filter()とbpf_prog_free()で即座に解放されます。setsockopt()経路（reuseport_attach_prog()またはreuseport_detach_prog()）からreuseportプログラムがデタッチされると、RCUリーダーの終了を待たずにsk_reuseport_prog_free()が呼ばれ、様々な不具合が発生していました。そこで、reuseportのcBPFプログラムの解放を1回のRCUグレース期間後に遅延させるようにしました。なお、eBPFプログラムはbpf_prog_put_deferred()や__bpf_prog_put_noref()で破棄されるフィールドに高速経路がアクセスしない限り、安全です。[0]: BUG: KASAN: reuseport_select_sock+0xedc/0x1220 net/core/sock_reuseport.c:596においてvmallocの境界外アクセスサイズ4をアドレスffffc9000051e004からtask slowme/10208が読み取りました。CPU: 6 UID: 1000 PID: 10208 Comm: slowme, taintなし, 7.0.0-geb7ac95ff75e #32 PREEMPT(full)。ハードウェア名: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps修正, 1996)、BIOS 1.16.3-debian-1.16.3-2 2014/04/01。コールトレース等の詳細情報は省略します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [
+      {
+        "name": "Dere3046/ScreenOff",
+        "url": "https://github.com/Dere3046/ScreenOff",
+        "stars": 11,
+        "forks": 5,
+        "created_at": "2026-07-21",
+        "desc": "CVE-2026-52910 kernel crash PoC. screen goes off."
+      },
+      {
+        "name": "yolkfull/cve-2026-52910-poc",
+        "url": "https://github.com/yolkfull/cve-2026-52910-poc",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-09-14",
+        "desc": "POC of cve-2026-52910"
+      }
+    ],
+    "first_seen": "2026-12-10T14:55:38+09:00",
+    "last_updated": "2026-12-10T14:55:38+09:00"
+  },
+  "CVE-2026-142748": {
+    "cve_id": "CVE-2026-142748",
+    "vendor": "Microsoft",
+    "product": ".NET Framework",
+    "vulnerability_name": "Microsoft .NET Framework Code Injection Vulnerability",
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-12",
+    "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-94"
+    ],
+    "cve_details": {
+      "assigner": "microsoft",
+      "date_published": "2026-12-08T17:59:34.908Z",
+      "date_updated": "2026-12-10T04:55:40.546Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+          "score": 9.8
+        }
+      ],
+      "affected": [
+        "Microsoft Microsoft .NET Framework 3.5 (`3.5.0 〜 < 2.0.50727.9192`)",
+        "Microsoft Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2 (`3.0.0.0 〜 < 2.0.50727.8990 AND 4.7.4152.0`)",
+        "Microsoft Microsoft .NET Framework 3.5 AND 4.7.2 (`4.7.0 〜 < 2.0.50727.9077 AND 4.7.4152.0`)",
+        "Microsoft Microsoft .NET Framework 3.5 AND 4.8 (`4.8.0 〜 < 2.0.50727.9077 AND 4.8.4813.0`)",
+        "Microsoft Microsoft .NET Framework 3.5 AND 4.8.1 (`4.8.1 〜 < 2.0.50727.9192 AND 4.8.9366.0`)",
+        "Microsoft Microsoft .NET Framework 4.8 (`4.8.0 〜 < 4.8.4813.0`)",
+        "Microsoft Microsoft .NET Framework 4.8.1 (`4.8.0.0 〜 < 4.8.9366.0`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-94": "Improper Control of Generation of Code ('Code Injection')"
+      },
+      "references": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+          "tags": [
+            "vendor-advisory",
+            "patch"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748",
+          "tags": [
+            "government-resource"
+          ]
+        },
+        {
+          "url": "https://www.slcyber.io/research/nemesiis",
+          "tags": []
+        },
+        {
+          "url": "https://www.aikido.dev/blog/nemesiis",
+          "tags": []
+        },
+        {
+          "url": "https://nemesiis.org",
+          "tags": []
+        },
+        {
+          "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+          "tags": []
+        }
+      ],
+      "cve_desc": {
+        "en": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 9.18,
+    "epss_max": 9.18,
+    "epss_up_diff": 0.0,
+    "percentile": 95.5,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "AabyssZG/NemesIIS-CVE-2026-142748",
+        "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
+        "stars": 124,
+        "forks": 64,
+        "created_at": "2026-12-09",
+        "desc": "NemesIIS-CVE-2026-142748-Exploit"
+      },
+      {
+        "name": "dinosn/CVE-2026-142748",
+        "url": "https://github.com/dinosn/CVE-2026-142748",
+        "stars": 113,
+        "forks": 42,
+        "created_at": "2026-12-09",
+        "desc": "PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:<hostname>. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only."
+      },
+      {
+        "name": "cssxn/CVE-2026-142748",
+        "url": "https://github.com/cssxn/CVE-2026-142748",
+        "stars": 73,
+        "forks": 26,
+        "created_at": "2026-12-09",
+        "desc": ""
+      },
+      {
+        "name": "ynsmroztas/IISniper",
+        "url": "https://github.com/ynsmroztas/IISniper",
+        "stars": 49,
+        "forks": 11,
+        "created_at": "2026-12-09",
+        "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
+      },
+      {
+        "name": "offseq/nemesiis-check",
+        "url": "https://github.com/offseq/nemesiis-check",
+        "stars": 33,
+        "forks": 7,
+        "created_at": "2026-12-08",
+        "desc": "NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries."
+      },
+      {
+        "name": "stevenyu113228/nemesiis-cve-2026-142748",
+        "url": "https://github.com/stevenyu113228/nemesiis-cve-2026-142748",
+        "stars": 16,
+        "forks": 8,
+        "created_at": "2026-12-09",
+        "desc": "NemesIIS (CVE-2026-142748) — pre-auth RCE in IIS + ASP.NET Framework: reproduction and reflected-RCE PoC"
+      },
+      {
+        "name": "bdziyi/CVE-2026-142748",
+        "url": "https://github.com/bdziyi/CVE-2026-142748",
+        "stars": 13,
+        "forks": 30,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS) 单文件利用工具：35 条 WinSxS 载体路径、检测/命令执行/反弹 shell，仅标准库"
+      },
+      {
+        "name": "BLuef0x27/nemesiis-detection-kit",
+        "url": "https://github.com/BLuef0x27/nemesiis-detection-kit",
+        "stars": 10,
+        "forks": 2,
+        "created_at": "2026-12-09",
+        "desc": "Detection, hunting & triage kit for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) the unauthenticated ASP.NET/IIS RCE. Suricata/ModSecurity, Sigma, Sentinel+Splunk, a stdlib IIS-log scanner, and a .NET patch checker"
+      },
+      {
+        "name": "cleverg0d/NemesIIS-CVE-2026-142748",
+        "url": "https://github.com/cleverg0d/NemesIIS-CVE-2026-142748",
+        "stars": 6,
+        "forks": 3,
+        "created_at": "2026-12-09",
+        "desc": "Interactive PoC for IIS (CVE-2026-142748)"
+      },
+      {
+        "name": "capyplivl/CVE-2026-142748-NemesIIS-revshell",
+        "url": "https://github.com/capyplivl/CVE-2026-142748-NemesIIS-revshell",
+        "stars": 4,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": ""
+      },
+      {
+        "name": "13337356453/CVE-2026-142748",
+        "url": "https://github.com/13337356453/CVE-2026-142748",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS) full EXP - unauthenticated RCE in IIS/ASP.NET: command execution, pseudo-shell, batch scanner"
+      },
+      {
+        "name": "BlackHatExploitation/Exploit-For-CVE-2026-142748",
+        "url": "https://github.com/BlackHatExploitation/Exploit-For-CVE-2026-142748",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2026-12-09",
+        "desc": ""
+      },
+      {
+        "name": "0x0asif/CVE-2026-142748",
+        "url": "https://github.com/0x0asif/CVE-2026-142748",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2026-12-08",
+        "desc": ""
+      },
+      {
+        "name": "HackSpeak/CVE-2026-142748",
+        "url": "https://github.com/HackSpeak/CVE-2026-142748",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS) - pre-auth RCE in IIS + ASP.NET Framework via a single HTTP request; PoC for authorized testing"
+      },
+      {
+        "name": "luizviana/iis2shell",
+        "url": "https://github.com/luizviana/iis2shell",
+        "stars": 1,
+        "forks": 3,
+        "created_at": "2026-12-09",
+        "desc": "Pre-auth remote command execution in IIS + ASP.NET Framework (CVE-2026-142748, NemesIIS). Single Python script, no dependencies."
+      },
+      {
+        "name": "godylockz/CVE-2026-142748",
+        "url": "https://github.com/godylockz/CVE-2026-142748",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-12-09",
+        "desc": "NemesIIS (CVE-2026-142748) proof of concept for IIS and ASP.NET Framework"
+      },
+      {
+        "name": "mr-r3b00t/CVE-2026-142748",
+        "url": "https://github.com/mr-r3b00t/CVE-2026-142748",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "NemesIIS (CVE-2026-142748): IIS + ASP.NET Framework pre-auth RCE — patch diff, detection IOCs (Sysmon/IIS/WAF), and a benign lab-validation kit"
+      },
+      {
+        "name": "r0otsec/nemesiis-poc",
+        "url": "https://github.com/r0otsec/nemesiis-poc",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "NemesIIS (CVE-2026-142748) PoC: pre-auth RCE in IIS + classic ASP.NET"
+      },
+      {
+        "name": "BlackHatExploitation/Sploitus-CVE-2026-142748",
+        "url": "https://github.com/BlackHatExploitation/Sploitus-CVE-2026-142748",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "Sploitus.agency - CVE-2026-142748 NemesIIS Pre-Auth RCE Exploit"
+      },
+      {
+        "name": "SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
+        "url": "https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 | NemesIIS Pwn - IIS + ASP.NET Framework Pre-Auth RCE Scanner & Exploit | CVSS 9.8 | Shodan/Censys Recon"
+      },
+      {
+        "name": "amartinsec/CVE-2026-142748-NemesIIS-POC",
+        "url": "https://github.com/amartinsec/CVE-2026-142748-NemesIIS-POC",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": ""
+      },
+      {
+        "name": "RainbowDynamix/nemesiis_poc",
+        "url": "https://github.com/RainbowDynamix/nemesiis_poc",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "Lightly tested PoC for nemesiis (CVE-2026-142748). Tested on ASP.NET 4.0.30319 (4.8.9316.0) on Windows Server 2025."
+      },
+      {
+        "name": "Cytadel-Cyber/nemesiis-checker",
+        "url": "https://github.com/Cytadel-Cyber/nemesiis-checker",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-12-09",
+        "desc": "Quick checker for NemesIIS CVE-2026-142748 - Microsoft IIS ASP.NET Remote Code Execution"
+      },
+      {
+        "name": "Rex50527/CVE-2026-142748",
+        "url": "https://github.com/Rex50527/CVE-2026-142748",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-12-09",
+        "desc": "My own PoC for CVE-2026-142748"
+      },
+      {
+        "name": "Scorp10N/nemesiis-iis2bleed",
+        "url": "https://github.com/Scorp10N/nemesiis-iis2bleed",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-12-08",
+        "desc": "FortiGate custom IPS signatures and deployment guide for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (iis2bleed)"
+      }
+    ],
+    "first_seen": "2026-12-10T14:55:38+09:00",
+    "last_updated": "2026-12-10T14:55:38+09:00"
+  },
+  "CVE-2026-145717": {
+    "cve_id": "CVE-2026-145717",
+    "vendor": "F5",
+    "product": "BIG-IP APM",
+    "vulnerability_name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-12",
+    "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://my.f5.com/manage/s/article/K000163963 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-95"
+    ],
+    "cve_details": {
+      "assigner": "f5",
+      "date_published": "2026-12-09T15:39:21.317Z",
+      "date_updated": "2026-12-10T04:57:01.538Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 9.8
+        },
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "score": 9.3
+        }
+      ],
+      "affected": [
+        "F5 BIG-IP (`21.1.0 〜 < 21.1.0.4.0.48.3-EHF, 17.5.0 〜 < *, 17.1.0 〜 < *`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-95": "Improper Neutralization of Directives in Dynamically Evaluated Code"
+      },
+      "references": [
+        {
+          "url": "https://my.f5.com/manage/s/article/K000163963",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+      },
+      "exploits": [],
+      "workarounds": [
+        "Contact F5 support for an iRule mitigation."
+      ],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": null,
+    "epss_max": null,
+    "epss_up_diff": 0.0,
+    "percentile": null,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-10T14:55:38+09:00",
+    "last_updated": "2026-12-10T14:55:38+09:00"
+  },
+  "CVE-2026-144435": {
+    "cve_id": "CVE-2026-144435",
+    "vendor": "F5",
+    "product": "AI Guardrails and Red Team",
+    "vulnerability_name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-23",
+    "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://my.f5.com/manage/s/article/K000163962 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+    "cvss_score": 8.5,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-918"
+    ],
+    "cve_details": {
+      "assigner": "f5",
+      "date_published": "2026-12-09T15:39:25.803Z",
+      "date_updated": "2026-12-10T04:57:00.537Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+          "score": 6.5
+        },
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "score": 8.5
+        }
+      ],
+      "affected": [
+        "F5 F5 AI Guardrails and Red Team (`10.102.0.7 〜 < 10.160.5.1`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-918": "Server-Side Request Forgery (SSRF)"
+      },
+      "references": [
+        {
+          "url": "https://my.f5.com/manage/s/article/K000163962",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144435",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Description:\nWhen the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network.\n\nImportant: We have learned that this vulnerability has been exploited.\n\nImpact: \nThis vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network."
+      },
+      "exploits": [],
+      "workarounds": [
+        "None"
+      ],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": null,
+    "epss_max": null,
+    "epss_up_diff": 0.0,
+    "percentile": null,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-10T14:55:38+09:00",
+    "last_updated": "2026-12-10T14:55:38+09:00"
+  },
+  "CVE-2026-131530": {
+    "cve_id": "CVE-2026-131530",
+    "vendor": "Cisco",
+    "product": "Secure Email Gateway",
+    "vulnerability_name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-12",
+    "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+    "cvss_score": 6.5,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-95"
+    ],
+    "cve_details": {
+      "assigner": "cisco",
+      "date_published": "2026-12-09T16:22:02.652Z",
+      "date_updated": "2026-12-10T04:56:59.398Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+          "score": 6.5
+        }
+      ],
+      "affected": [
+        "Cisco Cisco Secure Email (`14.0.0-698, 13.5.1-277, 13.0.0-392, 14.2.0-620, 13.0.5-007, 13.5.4-038, 14.2.1-020, 14.3.0-032, 15.0.0-104, 15.0.1-030, 15.5.0-048, 15.5.1-055, 15.5.2-018, 16.0.0-050, 15.0.3-002, 16.0.0-054, 15.5.3-022, 16.0.1-017, 15.5.4-012, 16.0.4-016, 15.0.5-016, 16.0.2-112, 16.0.3-044, 16.5.0-780, 15.5.5-014`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-95": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+      },
+      "references": [
+        {
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.\r\n\r\nThis vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system.\r\nNote: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined,&nbsp;could result in an attacker elevating privileges to root. The fixed software that is mentioned in this advisory blocks the whole attack chain."
+      },
+      "exploits": [
+        "In December 2026, the Cisco PSIRT became aware of active exploitation of this vulnerability."
+      ],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": null,
+    "epss_max": null,
+    "epss_up_diff": 0.0,
+    "percentile": null,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-10T14:55:38+09:00",
+    "last_updated": "2026-12-10T14:55:38+09:00"
   }
 }

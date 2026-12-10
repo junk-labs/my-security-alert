@@ -101,7 +101,7 @@
     "epss": 1.12,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 67.4,
+    "percentile": 67.6,
     "jvn": {
       "id": "JVNDB-2026-044941",
       "title": "optimizelyのWeb Experimentationにおける重要な状態データの外部制御に関する脆弱性",
@@ -111,7 +111,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-131914": {
     "cve_id": "CVE-2026-131914",
@@ -185,7 +185,7 @@
     "epss": 4.24,
     "epss_max": 4.29,
     "epss_up_diff": 0.0,
-    "percentile": 91.3,
+    "percentile": 91.4,
     "jvn": {
       "id": "JVNDB-2026-044981",
       "title": "blowdartのAntiCsrfにおける信頼できないデータのデシリアライゼーションに関する脆弱性",
@@ -204,7 +204,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-132165": {
     "cve_id": "CVE-2026-132165",
@@ -262,10 +262,10 @@
         "CAPEC-180": "CAPEC-180 Exploiting Incorrectly Configured Access Control Security Levels"
       }
     },
-    "epss": 14.95,
-    "epss_max": 14.95,
+    "epss": 16.85,
+    "epss_max": 16.85,
     "epss_up_diff": 0.0,
-    "percentile": 96.8,
+    "percentile": 97.2,
     "jvn": {
       "id": "JVNDB-2026-045383",
       "title": "Drupalにおける重要な機能に対する認証の欠如に関する脆弱性",
@@ -292,7 +292,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-05T04:53:21+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-133968": {
     "cve_id": "CVE-2026-133968",
@@ -471,7 +471,7 @@
     "epss": 1.86,
     "epss_max": 1.86,
     "epss_up_diff": 0.0,
-    "percentile": 80.0,
+    "percentile": 80.2,
     "jvn": {
       "id": "JVNDB-2026-044980",
       "title": "n-ableのMailAssureにおけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -490,7 +490,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-05T04:53:21+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -704,10 +704,18 @@
       {
         "name": "dinosn/CVE-2026-123890",
         "url": "https://github.com/dinosn/CVE-2026-123890",
-        "stars": 20,
-        "forks": 3,
+        "stars": 31,
+        "forks": 6,
         "created_at": "2026-11-23",
         "desc": "PoC for CVE-2026-123890: unauthenticated SRP-6a session-key disclosure in VMware vCenter vmdird DCE/RPC (TCP 2012). Bind -> rpc_srp_verifier new -> get_session_key -> K leaked without password; optional verify_session completes an administrator@vsphere.local session."
+      },
+      {
+        "name": "LLCForge/CVE-2026-123890",
+        "url": "https://github.com/LLCForge/CVE-2026-123890",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2026-11-20",
+        "desc": "VMware vCenter DCERPC Authentication Bypass"
       },
       {
         "name": "Sable-Research/CVE-2026-123890-Research",
@@ -727,7 +735,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2025-42884": {
     "cve_id": "CVE-2025-42884",
@@ -797,7 +805,7 @@
     "epss": 1.1,
     "epss_max": 1.1,
     "epss_up_diff": 0.0,
-    "percentile": 66.9,
+    "percentile": 67.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -811,7 +819,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -885,7 +893,7 @@
     "epss": 2.7,
     "epss_max": 2.7,
     "epss_up_diff": 0.0,
-    "percentile": 86.5,
+    "percentile": 86.6,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -907,7 +915,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-08T05:09:24+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2024-10441": {
     "cve_id": "CVE-2024-10441",
@@ -993,7 +1001,7 @@
     "epss": 3.09,
     "epss_max": 3.13,
     "epss_up_diff": 0.0,
-    "percentile": 88.2,
+    "percentile": 88.3,
     "jvn": {
       "id": "JVNDB-2024-029405",
       "title": "Synology Inc. の Synology BeeStation OS および DiskStation Manager におけるエンコードおよびエスケープに関する脆弱性",
@@ -1020,7 +1028,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-40217": {
     "cve_id": "CVE-2026-40217",
@@ -1869,7 +1877,7 @@
     "epss": 3.27,
     "epss_max": 3.27,
     "epss_up_diff": 0.0,
-    "percentile": 88.8,
+    "percentile": 88.9,
     "jvn": {
       "id": "JVNDB-2026-043676",
       "title": "チェック・ポイント・ソフトウェア・テクノロジーズのGaia OS等の複数製品における複数の脆弱性",
@@ -1888,7 +1896,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-124194": {
     "cve_id": "CVE-2026-124194",
@@ -2067,7 +2075,7 @@
     "epss": 1.32,
     "epss_max": 1.32,
     "epss_up_diff": 0.0,
-    "percentile": 71.9,
+    "percentile": 72.0,
     "jvn": {
       "id": "JVNDB-2026-042611",
       "title": "Webtop Media Transcoderにおける異なる領域間での不適切なリソースの移動の脆弱性",
@@ -2086,7 +2094,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-09T07:37:15+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-20320": {
     "cve_id": "CVE-2026-20320",
@@ -2163,7 +2171,7 @@
     "epss": 2.68,
     "epss_max": 2.68,
     "epss_up_diff": 0.0,
-    "percentile": 86.4,
+    "percentile": 86.5,
     "jvn": {
       "id": "JVNDB-2026-043084",
       "title": "シスコシステムズのCisco BroadWorks Application Delivery Platform等の複数製品におけるXML 外部エンティティの脆弱性",
@@ -2182,7 +2190,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-08T05:09:24+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-111560": {
     "cve_id": "CVE-2026-111560",
@@ -2584,7 +2592,7 @@
     "epss": 20.14,
     "epss_max": 20.14,
     "epss_up_diff": 0.0,
-    "percentile": 97.5,
+    "percentile": 97.6,
     "jvn": {
       "id": "JVNDB-2026-042607",
       "title": "GPUStackにおける複数の脆弱性",
@@ -2619,7 +2627,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-07T00:56:14+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-123158": {
     "cve_id": "CVE-2026-123158",
@@ -2776,6 +2784,14 @@
         "desc": "CVE-2026-123158 SSHole — OpenSSH authentication bypass via musl crypt() overflow on Alpine Linux (Exploit PoC)"
       },
       {
+        "name": "alpha-bet-404/SSHole-CVE-2026-123158-Exploit",
+        "url": "https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit",
+        "stars": 9,
+        "forks": 0,
+        "created_at": "2026-12-01",
+        "desc": "Exploit for SSHole (CVE-2026-123158) sends a password over 256 bytes to OpenSSH on musl-libc systems (without PAM), causing crypt() to return *, matching locked /etc/shadow entries (*) to bypass authentication and execute commands without valid credentials."
+      },
+      {
         "name": "Maalfer/CVE-2026-123158",
         "url": "https://github.com/Maalfer/CVE-2026-123158",
         "stars": 5,
@@ -2808,14 +2824,6 @@
         "desc": "CVE-2026-123158 SSHole PoC"
       },
       {
-        "name": "alpha-bet-404/SSHole-CVE-2026-123158-Exploit",
-        "url": "https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit",
-        "stars": 2,
-        "forks": 0,
-        "created_at": "2026-12-01",
-        "desc": "Exploit for SSHole (CVE-2026-123158), an authentication bypass flaw where sending an overly long password string during login allows command execution on vulnerable targets."
-      },
-      {
         "name": "ghackdeveloper-dotcom/CVE-2026-123158-sshhole",
         "url": "https://github.com/ghackdeveloper-dotcom/CVE-2026-123158-sshhole",
         "stars": 2,
@@ -2832,12 +2840,28 @@
         "desc": "Vulnerability research, PoC reproduction lab, and technical analysis for Alpine Linux OpenSSH authentication bypass (CVE-2026-123158 / sshole)"
       },
       {
+        "name": "halilkirazkaya/CVE-2026-123158",
+        "url": "https://github.com/halilkirazkaya/CVE-2026-123158",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-11-06",
+        "desc": "sshole (CVE-2026-123158): OpenSSH password bypass on alpine Linux"
+      },
+      {
         "name": "coboliqcom/cve-2026-123158-sshole-safe-rust",
         "url": "https://github.com/coboliqcom/cve-2026-123158-sshole-safe-rust",
         "stars": 2,
         "forks": 0,
         "created_at": "2026-11-05",
-        "desc": ""
+        "desc": "CVE-2026-123158 deterministic remediation and #![forbid(unsafe_code)] Safe Rust immunity proof. Synthesized by DecodeIQ CodeTruth Engine (AWS Marketplace Air-Gapped)."
+      },
+      {
+        "name": "achrafzaryouh/CVE-2026-123158",
+        "url": "https://github.com/achrafzaryouh/CVE-2026-123158",
+        "stars": 1,
+        "forks": 2,
+        "created_at": "2026-11-05",
+        "desc": "CVE-2026-123158"
       },
       {
         "name": "HackSpeak/CVE-2026-123158",
@@ -2846,14 +2870,6 @@
         "forks": 1,
         "created_at": "2026-11-06",
         "desc": "OpenSSH + musl password authentication bypass (sshole) checker: local precondition audit + remote verification; for authorized testing"
-      },
-      {
-        "name": "ashrafzaryouh/CVE-2026-123158",
-        "url": "https://github.com/ashrafzaryouh/CVE-2026-123158",
-        "stars": 1,
-        "forks": 1,
-        "created_at": "2026-11-05",
-        "desc": "CVE-2026-123158"
       },
       {
         "name": "ch3m1cl/CVE-2026-123158",
@@ -2904,6 +2920,14 @@
         "desc": "Read-only exposure and compromise check for CVE-2026-123158, the musl-only OpenSSH password-auth bypass"
       },
       {
+        "name": "liamromanis101/MaSSHole",
+        "url": "https://github.com/liamromanis101/MaSSHole",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-07",
+        "desc": "MaSSHole v1.3.0: detection-only checker for *sshole (CVE-2026-123158), with Docker test lab"
+      },
+      {
         "name": "Hel1um17/sshole-bypass-openssh-password",
         "url": "https://github.com/Hel1um17/sshole-bypass-openssh-password",
         "stars": 1,
@@ -2918,14 +2942,6 @@
         "forks": 0,
         "created_at": "2026-11-06",
         "desc": "Prova de conceito para exploração da vulnerabilidade CVE-2026-123158."
-      },
-      {
-        "name": "halilkirazkaya/CVE-2026-123158",
-        "url": "https://github.com/halilkirazkaya/CVE-2026-123158",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-11-06",
-        "desc": "sshole (CVE-2026-123158): OpenSSH password bypass on alpine Linux"
       },
       {
         "name": "rothoma2/cve-2026-123158-sshole",
@@ -2945,7 +2961,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-116779": {
     "cve_id": "CVE-2026-116779",
@@ -3157,7 +3173,7 @@
     "epss": 1.01,
     "epss_max": 1.01,
     "epss_up_diff": 0.0,
-    "percentile": 64.5,
+    "percentile": 64.7,
     "jvn": {
       "id": "JVNDB-2026-042936",
       "title": "IBMのIBM Aspera Faspexにおける不正な認証に関する脆弱性",
@@ -3176,7 +3192,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-08T05:09:24+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-19868": {
     "cve_id": "CVE-2026-19868",
@@ -3730,7 +3746,7 @@
     "epss": 1.82,
     "epss_max": 1.82,
     "epss_up_diff": 0.0,
-    "percentile": 79.6,
+    "percentile": 79.7,
     "jvn": {
       "id": "JVNDB-2026-045354",
       "title": "ジュニパーネットワークスのSession Smart Conductor (SSC)におけるOS コマンドインジェクションの脆弱性",
@@ -3749,7 +3765,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-133469": {
     "cve_id": "CVE-2026-133469",
@@ -3925,7 +3941,7 @@
     "epss": 5.09,
     "epss_max": 5.09,
     "epss_up_diff": 0.0,
-    "percentile": 92.6,
+    "percentile": 92.7,
     "jvn": {
       "id": "JVNDB-2025-005564",
       "title": "Danfoss 製 AK-SM 8xxA シリーズにおける複数の脆弱性",
@@ -3960,7 +3976,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2023-25914": {
     "cve_id": "CVE-2023-25914",
@@ -4036,7 +4052,7 @@
     "epss": 2.2,
     "epss_max": 2.2,
     "epss_up_diff": 0.0,
-    "percentile": 83.2,
+    "percentile": 83.3,
     "jvn": {
       "id": "JVNDB-2023-022350",
       "title": "Danfoss A/S の AK-SM 800A ファームウェアにおけるパストラバーサルの脆弱性",
@@ -4046,7 +4062,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-08T05:09:24+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2023-25915": {
     "cve_id": "CVE-2023-25915",
@@ -4122,7 +4138,7 @@
     "epss": 2.96,
     "epss_max": 2.96,
     "epss_up_diff": 0.0,
-    "percentile": 87.7,
+    "percentile": 87.8,
     "jvn": {
       "id": "JVNDB-2023-022351",
       "title": "Danfoss A/S の AK-SM 800A ファームウェアにおける脆弱性",
@@ -4132,7 +4148,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-133324": {
     "cve_id": "CVE-2026-133324",
@@ -4202,7 +4218,7 @@
     "epss": 0.97,
     "epss_max": 0.97,
     "epss_up_diff": 0.0,
-    "percentile": 63.3,
+    "percentile": 63.5,
     "jvn": {
       "id": "JVNDB-2026-045249",
       "title": "Mitel Networks CorporationのMiCollabにおける安全でない失敗処理に関する脆弱性",
@@ -4212,7 +4228,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-133275": {
     "cve_id": "CVE-2026-133275",
@@ -4284,7 +4300,7 @@
     "epss": 0.9,
     "epss_max": 0.9,
     "epss_up_diff": 0.0,
-    "percentile": 61.1,
+    "percentile": 61.3,
     "jvn": {
       "id": "JVNDB-2026-045253",
       "title": "Mitel Networks CorporationのMiCollabにおける危険なタイプのファイルの無制限アップロードに関する脆弱性",
@@ -4294,7 +4310,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-08T05:09:24+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-133311": {
     "cve_id": "CVE-2026-133311",
@@ -4364,7 +4380,7 @@
     "epss": 1.13,
     "epss_max": 1.13,
     "epss_up_diff": 0.0,
-    "percentile": 67.6,
+    "percentile": 67.7,
     "jvn": {
       "id": "JVNDB-2026-045251",
       "title": "Mitel Networks CorporationのMiCollabにおける弱い認証に関する脆弱性",
@@ -4374,7 +4390,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-09T07:37:15+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-133303": {
     "cve_id": "CVE-2026-133303",
@@ -4444,7 +4460,7 @@
     "epss": 1.55,
     "epss_max": 1.55,
     "epss_up_diff": 0.0,
-    "percentile": 76.1,
+    "percentile": 76.2,
     "jvn": {
       "id": "JVNDB-2026-045252",
       "title": "Mitel Networks CorporationのMiCollabにおけるブラインド XPath インジェクションの脆弱性",
@@ -4454,7 +4470,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-09T07:37:15+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
@@ -4524,7 +4540,7 @@
     "epss": 12.42,
     "epss_max": 12.42,
     "epss_up_diff": 0.0,
-    "percentile": 96.3,
+    "percentile": 96.4,
     "jvn": {
       "id": "JVNDB-2026-045250",
       "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
@@ -4551,7 +4567,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-120705": {
     "cve_id": "CVE-2026-120705",
@@ -4837,10 +4853,10 @@
         "CAPEC-87": "CAPEC-87 Forceful Browsing"
       }
     },
-    "epss": 54.73,
-    "epss_max": 54.73,
-    "epss_up_diff": 49.17,
-    "percentile": 99.0,
+    "epss": 55.34,
+    "epss_max": 55.34,
+    "epss_up_diff": 0.0,
+    "percentile": 99.1,
     "jvn": {
       "id": "JVNDB-2026-045377",
       "title": "Drupalにおける例外的な状態のチェックに関する脆弱性",
@@ -4859,7 +4875,7 @@
       }
     ],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-09T07:37:15+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-125160": {
     "cve_id": "CVE-2026-125160",
@@ -4943,7 +4959,7 @@
     "epss": 0.92,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 61.6,
+    "percentile": 61.8,
     "jvn": {
       "id": "JVNDB-2026-045669",
       "title": "TYPO3 AssociationのTYPO3におけるエラーメッセージによる情報漏えいに関する脆弱性",
@@ -4953,7 +4969,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-10T14:55:38+09:00"
   },
   "CVE-2026-61500": {
     "cve_id": "CVE-2026-61500",
