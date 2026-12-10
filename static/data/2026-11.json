@@ -369,10 +369,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 62.87,
-    "epss_max": 62.87,
-    "epss_up_diff": 0.0,
-    "percentile": 99.2,
+    "epss": 78.21,
+    "epss_max": 78.21,
+    "epss_up_diff": 15.34,
+    "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2026-044983",
       "title": "Project MONAIのMONAI Labelにおけるパストラバーサルの脆弱性",
@@ -407,7 +407,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-134624": {
     "cve_id": "CVE-2026-134624",
@@ -697,7 +697,7 @@
     "epss": 4.93,
     "epss_max": 5.01,
     "epss_up_diff": 0.0,
-    "percentile": 92.4,
+    "percentile": 92.5,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -735,7 +735,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2025-42884": {
     "cve_id": "CVE-2025-42884",
@@ -1556,7 +1556,7 @@
     "epss": 10.2,
     "epss_max": 10.2,
     "epss_up_diff": 0.0,
-    "percentile": 95.8,
+    "percentile": 95.9,
     "jvn": {
       "id": "JVNDB-2026-043565",
       "title": "UnrealIRCdにおける区切り文字の不適切な無害化に関する脆弱性",
@@ -1575,7 +1575,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-123039": {
     "cve_id": "CVE-2026-123039",
@@ -2075,7 +2075,7 @@
     "epss": 1.32,
     "epss_max": 1.32,
     "epss_up_diff": 0.0,
-    "percentile": 72.0,
+    "percentile": 72.1,
     "jvn": {
       "id": "JVNDB-2026-042611",
       "title": "Webtop Media Transcoderにおける異なる領域間での不適切なリソースの移動の脆弱性",
@@ -2094,7 +2094,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-20320": {
     "cve_id": "CVE-2026-20320",
@@ -3746,7 +3746,7 @@
     "epss": 1.82,
     "epss_max": 1.82,
     "epss_up_diff": 0.0,
-    "percentile": 79.7,
+    "percentile": 79.8,
     "jvn": {
       "id": "JVNDB-2026-045354",
       "title": "ジュニパーネットワークスのSession Smart Conductor (SSC)におけるOS コマンドインジェクションの脆弱性",
@@ -3765,7 +3765,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-133469": {
     "cve_id": "CVE-2026-133469",
@@ -4049,10 +4049,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.2,
-    "epss_max": 2.2,
-    "epss_up_diff": 0.0,
-    "percentile": 83.3,
+    "epss": 22.05,
+    "epss_max": 22.05,
+    "epss_up_diff": 19.85,
+    "percentile": 97.8,
     "jvn": {
       "id": "JVNDB-2023-022350",
       "title": "Danfoss A/S の AK-SM 800A ファームウェアにおけるパストラバーサルの脆弱性",
@@ -4062,7 +4062,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2023-25915": {
     "cve_id": "CVE-2023-25915",
@@ -4135,10 +4135,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.96,
-    "epss_max": 2.96,
-    "epss_up_diff": 0.0,
-    "percentile": 87.8,
+    "epss": 28.32,
+    "epss_max": 28.32,
+    "epss_up_diff": 25.36,
+    "percentile": 98.2,
     "jvn": {
       "id": "JVNDB-2023-022351",
       "title": "Danfoss A/S の AK-SM 800A ファームウェアにおける脆弱性",
@@ -4148,7 +4148,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-133324": {
     "cve_id": "CVE-2026-133324",
@@ -4218,7 +4218,7 @@
     "epss": 0.97,
     "epss_max": 0.97,
     "epss_up_diff": 0.0,
-    "percentile": 63.5,
+    "percentile": 63.6,
     "jvn": {
       "id": "JVNDB-2026-045249",
       "title": "Mitel Networks CorporationのMiCollabにおける安全でない失敗処理に関する脆弱性",
@@ -4228,7 +4228,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-133275": {
     "cve_id": "CVE-2026-133275",
@@ -4380,7 +4380,7 @@
     "epss": 1.13,
     "epss_max": 1.13,
     "epss_up_diff": 0.0,
-    "percentile": 67.7,
+    "percentile": 67.8,
     "jvn": {
       "id": "JVNDB-2026-045251",
       "title": "Mitel Networks CorporationのMiCollabにおける弱い認証に関する脆弱性",
@@ -4390,7 +4390,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-133303": {
     "cve_id": "CVE-2026-133303",

@@ -96,7 +96,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-03T23:20:54.796Z",
-      "date_updated": "2026-12-08T20:42:49.949Z",
+      "date_updated": "2026-12-10T21:27:31.377Z",
       "vectors": [
         {
           "source": "cna",
@@ -141,7 +141,7 @@
     },
     "epss": 9.73,
     "epss_max": 9.73,
-    "epss_up_diff": 5.69,
+    "epss_up_diff": 0.0,
     "percentile": 95.7,
     "jvn": {
       "id": "JVNDB-2026-046609",
@@ -152,7 +152,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -350,7 +350,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-07T18:51:33.669Z",
-      "date_updated": "2026-12-08T20:42:59.358Z",
+      "date_updated": "2026-12-10T21:27:41.037Z",
       "vectors": [
         {
           "source": "cna",
@@ -396,7 +396,7 @@
     "epss": 3.06,
     "epss_max": 3.06,
     "epss_up_diff": 0.0,
-    "percentile": 88.1,
+    "percentile": 88.2,
     "jvn": {
       "id": "JVNDB-2026-046786",
       "title": "マイクロソフトのMicrosoft Exchange Server等の複数製品におけるクロスサイトスクリプティングの脆弱性",
@@ -423,7 +423,7 @@
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-23871": {
     "cve_id": "CVE-2026-23871",
@@ -494,15 +494,24 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.48,
-    "epss_max": 0.48,
+    "epss": 1.47,
+    "epss_max": 1.47,
     "epss_up_diff": 0.0,
-    "percentile": 43.1,
+    "percentile": 75.0,
     "jvn": null,
     "jvn_just_added": false,
-    "pocs": [],
+    "pocs": [
+      {
+        "name": "fevar54/cve-2026-23871-detections-",
+        "url": "https://github.com/fevar54/cve-2026-23871-detections-",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": ""
+      }
+    ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-52910": {
     "cve_id": "CVE-2026-52910",
@@ -661,17 +670,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.16,
-    "epss_max": 0.16,
+    "epss": 0.41,
+    "epss_max": 0.41,
     "epss_up_diff": 0.0,
-    "percentile": 5.0,
+    "percentile": 37.0,
     "jvn": {
       "id": "JVNDB-2026-023098",
       "title": "LinuxのLinux Kernelにおける複数の脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-023098.html",
       "desc": "Linuxカーネルにおいて、以下の脆弱性が解決されました：bpfに関する、RCUグレース期間後にreuseportのcBPFプログラムを解放する不具合です。Eulgyu Kim氏がクラッシュを再現手順付きで報告しました[0]。再現手順では、UDP reuseportグループをcBPFプログラムで設定し、別のスレッドがグループへUDPパケットを送信中に新しいプログラムへ差し替えます。reuseportプログラムはsk_reuseport_prog_free()によって解放されます。eBPFプログラムは複数段階を経てbpf_prog_put()で破棄される一方、cBPFプログラムはbpf_release_orig_filter()とbpf_prog_free()で即座に解放されます。setsockopt()経路（reuseport_attach_prog()またはreuseport_detach_prog()）からreuseportプログラムがデタッチされると、RCUリーダーの終了を待たずにsk_reuseport_prog_free()が呼ばれ、様々な不具合が発生していました。そこで、reuseportのcBPFプログラムの解放を1回のRCUグレース期間後に遅延させるようにしました。なお、eBPFプログラムはbpf_prog_put_deferred()や__bpf_prog_put_noref()で破棄されるフィールドに高速経路がアクセスしない限り、安全です。[0]: BUG: KASAN: reuseport_select_sock+0xedc/0x1220 net/core/sock_reuseport.c:596においてvmallocの境界外アクセスサイズ4をアドレスffffc9000051e004からtask slowme/10208が読み取りました。CPU: 6 UID: 1000 PID: 10208 Comm: slowme, taintなし, 7.0.0-geb7ac95ff75e #32 PREEMPT(full)。ハードウェア名: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps修正, 1996)、BIOS 1.16.3-debian-1.16.3-2 2014/04/01。コールトレース等の詳細情報は省略します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "Dere3046/ScreenOff",
@@ -691,7 +700,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-142748": {
     "cve_id": "CVE-2026-142748",
@@ -705,14 +714,14 @@
     "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
     "cvss_score": 9.8,
     "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "ransomware": "Unknown",
+    "ransomware": "Known",
     "cwes": [
       "CWE-94"
     ],
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:59:34.908Z",
-      "date_updated": "2026-12-10T04:55:40.546Z",
+      "date_updated": "2026-12-10T21:34:25.399Z",
       "vectors": [
         {
           "source": "cna",
@@ -777,84 +786,116 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 9.18,
-    "epss_max": 9.18,
-    "epss_up_diff": 0.0,
-    "percentile": 95.5,
+    "epss": 99.06,
+    "epss_max": 99.06,
+    "epss_up_diff": 89.88,
+    "percentile": 99.9,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
       {
         "name": "AabyssZG/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-        "stars": 124,
-        "forks": 64,
+        "stars": 237,
+        "forks": 110,
         "created_at": "2026-12-09",
         "desc": "NemesIIS-CVE-2026-142748-Exploit"
       },
       {
         "name": "dinosn/CVE-2026-142748",
         "url": "https://github.com/dinosn/CVE-2026-142748",
-        "stars": 113,
-        "forks": 42,
+        "stars": 171,
+        "forks": 58,
         "created_at": "2026-12-09",
         "desc": "PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:<hostname>. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only."
       },
       {
         "name": "cssxn/CVE-2026-142748",
         "url": "https://github.com/cssxn/CVE-2026-142748",
-        "stars": 73,
-        "forks": 26,
+        "stars": 103,
+        "forks": 41,
         "created_at": "2026-12-09",
         "desc": ""
       },
       {
         "name": "ynsmroztas/IISniper",
         "url": "https://github.com/ynsmroztas/IISniper",
-        "stars": 49,
-        "forks": 11,
+        "stars": 90,
+        "forks": 23,
         "created_at": "2026-12-09",
         "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
       },
       {
+        "name": "bdziyi/CVE-2026-142748",
+        "url": "https://github.com/bdziyi/CVE-2026-142748",
+        "stars": 74,
+        "forks": 72,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS) 单文件利用工具：35 条 WinSxS 载体路径、检测/命令执行/反弹 shell，仅标准库"
+      },
+      {
         "name": "offseq/nemesiis-check",
         "url": "https://github.com/offseq/nemesiis-check",
-        "stars": 33,
-        "forks": 7,
+        "stars": 54,
+        "forks": 11,
         "created_at": "2026-12-08",
         "desc": "NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries."
       },
       {
         "name": "stevenyu113228/nemesiis-cve-2026-142748",
         "url": "https://github.com/stevenyu113228/nemesiis-cve-2026-142748",
-        "stars": 16,
-        "forks": 8,
+        "stars": 24,
+        "forks": 14,
         "created_at": "2026-12-09",
         "desc": "NemesIIS (CVE-2026-142748) — pre-auth RCE in IIS + ASP.NET Framework: reproduction and reflected-RCE PoC"
       },
       {
-        "name": "bdziyi/CVE-2026-142748",
-        "url": "https://github.com/bdziyi/CVE-2026-142748",
-        "stars": 13,
-        "forks": 30,
-        "created_at": "2026-12-09",
-        "desc": "CVE-2026-142748 (NemesIIS) 单文件利用工具：35 条 WinSxS 载体路径、检测/命令执行/反弹 shell，仅标准库"
-      },
-      {
-        "name": "BLuef0x27/nemesiis-detection-kit",
-        "url": "https://github.com/BLuef0x27/nemesiis-detection-kit",
-        "stars": 10,
-        "forks": 2,
+        "name": "BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
+        "url": "https://github.com/BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
+        "stars": 17,
+        "forks": 6,
         "created_at": "2026-12-09",
         "desc": "Detection, hunting & triage kit for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) the unauthenticated ASP.NET/IIS RCE. Suricata/ModSecurity, Sigma, Sentinel+Splunk, a stdlib IIS-log scanner, and a .NET patch checker"
       },
       {
         "name": "cleverg0d/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/cleverg0d/NemesIIS-CVE-2026-142748",
-        "stars": 6,
-        "forks": 3,
+        "stars": 17,
+        "forks": 6,
         "created_at": "2026-12-09",
         "desc": "Interactive PoC for IIS (CVE-2026-142748)"
+      },
+      {
+        "name": "YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
+        "url": "https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
+        "stars": 8,
+        "forks": 2,
+        "created_at": "2026-12-10",
+        "desc": "CVE-2026-142748 图形化利用工具 · Windows IIS + ASP.NET Framework 编译期注入 / GUI exploitation tool for CVE-2026-142748: Windows IIS + ASP.NET Framework compile-time injection"
+      },
+      {
+        "name": "13337356453/CVE-2026-142748",
+        "url": "https://github.com/13337356453/CVE-2026-142748",
+        "stars": 5,
+        "forks": 1,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS) full EXP - unauthenticated RCE in IIS/ASP.NET: command execution, pseudo-shell, batch scanner"
+      },
+      {
+        "name": "Hann1bl3L3ct3r/NemesIIS",
+        "url": "https://github.com/Hann1bl3L3ct3r/NemesIIS",
+        "stars": 4,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS) proof of concept."
+      },
+      {
+        "name": "mr-r3b00t/CVE-2026-142748",
+        "url": "https://github.com/mr-r3b00t/CVE-2026-142748",
+        "stars": 4,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "NemesIIS (CVE-2026-142748): IIS + ASP.NET Framework pre-auth RCE — patch diff, detection IOCs (Sysmon/IIS/WAF), and a benign lab-validation kit"
       },
       {
         "name": "capyplivl/CVE-2026-142748-NemesIIS-revshell",
@@ -865,20 +906,52 @@
         "desc": ""
       },
       {
-        "name": "13337356453/CVE-2026-142748",
-        "url": "https://github.com/13337356453/CVE-2026-142748",
-        "stars": 2,
+        "name": "materaj2/CVE-2026-142748-scanner",
+        "url": "https://github.com/materaj2/CVE-2026-142748-scanner",
+        "stars": 3,
+        "forks": 2,
+        "created_at": "2026-12-10",
+        "desc": "Multi-asset scanner for CVE-2026-142748 (NemesIIS): bulk/multiline target input, bare-domain support, reachability precheck, CSV reporting. Fork of dinosn/CVE-2026-142748. Authorized testing only."
+      },
+      {
+        "name": "Ta0ing/EMN_NemesIIS",
+        "url": "https://github.com/Ta0ing/EMN_NemesIIS",
+        "stars": 3,
         "forks": 1,
+        "created_at": "2026-12-10",
+        "desc": "易网管智能检测：NemesII(CVE-2026-142748)"
+      },
+      {
+        "name": "luizviana/iis2shell",
+        "url": "https://github.com/luizviana/iis2shell",
+        "stars": 2,
+        "forks": 3,
         "created_at": "2026-12-09",
-        "desc": "CVE-2026-142748 (NemesIIS) full EXP - unauthenticated RCE in IIS/ASP.NET: command execution, pseudo-shell, batch scanner"
+        "desc": "Pre-auth remote command execution in IIS + ASP.NET Framework (CVE-2026-142748, NemesIIS). Single Python script, no dependencies."
       },
       {
         "name": "BlackHatExploitation/Exploit-For-CVE-2026-142748",
         "url": "https://github.com/BlackHatExploitation/Exploit-For-CVE-2026-142748",
         "stars": 2,
-        "forks": 1,
+        "forks": 2,
         "created_at": "2026-12-09",
         "desc": ""
+      },
+      {
+        "name": "DesireSec/CVE-2026-142748-NemesIIS",
+        "url": "https://github.com/DesireSec/CVE-2026-142748-NemesIIS",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2026-12-10",
+        "desc": "Unauthenticated RCE in IIS + ASP.NET Framework (CVE-2026-142748, CVSS 9.8). PoC with check / exec modes and a WinSxS path candidate list. Authorized testing only."
+      },
+      {
+        "name": "oflavioc/nemesiis-cve-2026-142748",
+        "url": "https://github.com/oflavioc/nemesiis-cve-2026-142748",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS): full lab-journey write-up, PoC chain analysis, and FortiGate/FortiWeb defensive signatures. Own-lab research."
       },
       {
         "name": "0x0asif/CVE-2026-142748",
@@ -889,6 +962,22 @@
         "desc": ""
       },
       {
+        "name": "0xh7ml/CVE-2026-142748",
+        "url": "https://github.com/0xh7ml/CVE-2026-142748",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": ""
+      },
+      {
+        "name": "grisutheguru/nemesiis-iocs",
+        "url": "https://github.com/grisutheguru/nemesiis-iocs",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "Consolidated public indicators of compromise for NemesIIS (CVE-2026-142748), with source attribution"
+      },
+      {
         "name": "HackSpeak/CVE-2026-142748",
         "url": "https://github.com/HackSpeak/CVE-2026-142748",
         "stars": 2,
@@ -897,12 +986,36 @@
         "desc": "CVE-2026-142748 (NemesIIS) - pre-auth RCE in IIS + ASP.NET Framework via a single HTTP request; PoC for authorized testing"
       },
       {
-        "name": "luizviana/iis2shell",
-        "url": "https://github.com/luizviana/iis2shell",
-        "stars": 1,
-        "forks": 3,
+        "name": "r0otsec/nemesiis-poc",
+        "url": "https://github.com/r0otsec/nemesiis-poc",
+        "stars": 2,
+        "forks": 0,
         "created_at": "2026-12-09",
-        "desc": "Pre-auth remote command execution in IIS + ASP.NET Framework (CVE-2026-142748, NemesIIS). Single Python script, no dependencies."
+        "desc": "NemesIIS (CVE-2026-142748) PoC: pre-auth RCE in IIS + classic ASP.NET"
+      },
+      {
+        "name": "lxdwnpiper/CVE-2026-142748-IIS-RCE",
+        "url": "https://github.com/lxdwnpiper/CVE-2026-142748-IIS-RCE",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": ""
+      },
+      {
+        "name": "SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
+        "url": "https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 | NemesIIS Pwn - IIS + ASP.NET Framework Pre-Auth RCE Scanner & Exploit | CVSS 9.8 | Shodan/Censys Recon"
+      },
+      {
+        "name": "RainbowDynamix/nemesiis_poc",
+        "url": "https://github.com/RainbowDynamix/nemesiis_poc",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "Lightly tested PoC for nemesiis (CVE-2026-142748). Tested on ASP.NET 4.0.30319 (4.8.9316.0) on Windows Server 2025."
       },
       {
         "name": "godylockz/CVE-2026-142748",
@@ -913,20 +1026,68 @@
         "desc": "NemesIIS (CVE-2026-142748) proof of concept for IIS and ASP.NET Framework"
       },
       {
-        "name": "mr-r3b00t/CVE-2026-142748",
-        "url": "https://github.com/mr-r3b00t/CVE-2026-142748",
+        "name": "Scorp10N/nemesiis-iis2bleed",
+        "url": "https://github.com/Scorp10N/nemesiis-iis2bleed",
         "stars": 1,
-        "forks": 0,
-        "created_at": "2026-12-09",
-        "desc": "NemesIIS (CVE-2026-142748): IIS + ASP.NET Framework pre-auth RCE — patch diff, detection IOCs (Sysmon/IIS/WAF), and a benign lab-validation kit"
+        "forks": 1,
+        "created_at": "2026-12-08",
+        "desc": "FortiGate custom IPS signatures and deployment guide for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (iis2bleed)"
       },
       {
-        "name": "r0otsec/nemesiis-poc",
-        "url": "https://github.com/r0otsec/nemesiis-poc",
+        "name": "zglozman/nemesiis-check",
+        "url": "https://github.com/zglozman/nemesiis-check",
         "stars": 1,
         "forks": 0,
-        "created_at": "2026-12-09",
-        "desc": "NemesIIS (CVE-2026-142748) PoC: pre-auth RCE in IIS + classic ASP.NET"
+        "created_at": "2026-12-10",
+        "desc": "Safe susceptibility checker for NemesIIS (CVE-2026-142748) - ASP.NET/IIS RCE. By Zeev Glozman."
+      },
+      {
+        "name": "ikow/nemesiis-poc",
+        "url": "https://github.com/ikow/nemesiis-poc",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "CVE-2026-142748 NemesIIS IIS/ASP.NET pre-auth RCE proof of concept, command exploit, scanner, and Sigma/Suricata/ModSecurity detection rules."
+      },
+      {
+        "name": "ukmihiran/CVE-2026-142748-NemesIIS-PoC",
+        "url": "https://github.com/ukmihiran/CVE-2026-142748-NemesIIS-PoC",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "Remote proof of concept and local System.Web.dll build checker for CVE-2026-142748 (NemesIIS) in IIS and ASP.NET Framework. Python and PowerShell tools for authorised security testing and defensive assessment."
+      },
+      {
+        "name": "Jinxia62/NemesIIS-Detector",
+        "url": "https://github.com/Jinxia62/NemesIIS-Detector",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "CVE-2026-142748 IIS + ASP.NET pre-auth RCE detection console || 预认证 RCE 检测与验证台 · 作者：金夏安全"
+      },
+      {
+        "name": "shiyeshu/NemesIIS-CVE-2026-142748-GUI",
+        "url": "https://github.com/shiyeshu/NemesIIS-CVE-2026-142748-GUI",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "Unauthenticated RCE for IIS + ASP.NET Framework (CVE-2026-142748) - CLI plus a native tkinter file manager and terminal"
+      },
+      {
+        "name": "RahilSahu/nemesiis-detector",
+        "url": "https://github.com/RahilSahu/nemesiis-detector",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "Detection tool for NemesIIS (CVE-2026-142748): finds IIS servers exposed to the critical classic ASP.NET RCE. Safe fingerprinting, batch + JSON, local PowerShell patch checker."
+      },
+      {
+        "name": "nemesiis-patch/nemesiis-cve-2026-142748-Patch",
+        "url": "https://github.com/nemesiis-patch/nemesiis-cve-2026-142748-Patch",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "nemesiis-cve-2026-142748 is a defensive IIS and .NET Framework patch auditor verifying System.Web.dll fixed builds, pending restarts, and w3wp.exe to vbc.exe Sigma alerts."
       },
       {
         "name": "BlackHatExploitation/Sploitus-CVE-2026-142748",
@@ -937,12 +1098,20 @@
         "desc": "Sploitus.agency - CVE-2026-142748 NemesIIS Pre-Auth RCE Exploit"
       },
       {
-        "name": "SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
-        "url": "https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
+        "name": "dinosn/CVE-2026-142748-htb-lab",
+        "url": "https://github.com/dinosn/CVE-2026-142748-htb-lab",
         "stars": 1,
         "forks": 0,
         "created_at": "2026-12-09",
-        "desc": "CVE-2026-142748 | NemesIIS Pwn - IIS + ASP.NET Framework Pre-Auth RCE Scanner & Exploit | CVSS 9.8 | Shodan/Censys Recon"
+        "desc": "CVE-2026-142748 (NemesIIS): reverse shell variant of the PoC, made for a Hack The Box lab machine that runs Windows Server 2025. Private, lab use only."
+      },
+      {
+        "name": "mainaamos/CVE-2026-142748",
+        "url": "https://github.com/mainaamos/CVE-2026-142748",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework - PoC, root-cause analysis and lab"
       },
       {
         "name": "amartinsec/CVE-2026-142748-NemesIIS-POC",
@@ -953,12 +1122,12 @@
         "desc": ""
       },
       {
-        "name": "RainbowDynamix/nemesiis_poc",
-        "url": "https://github.com/RainbowDynamix/nemesiis_poc",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-12-09",
-        "desc": "Lightly tested PoC for nemesiis (CVE-2026-142748). Tested on ASP.NET 4.0.30319 (4.8.9316.0) on Windows Server 2025."
+        "name": "MorphyKutay/CVE-2026-142748-POC",
+        "url": "https://github.com/MorphyKutay/CVE-2026-142748-POC",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-12-10",
+        "desc": "CVE-2026-142748 (NemesIIS) pre-auth RCE detection scanner, written in Rust."
       },
       {
         "name": "Cytadel-Cyber/nemesiis-checker",
@@ -969,24 +1138,24 @@
         "desc": "Quick checker for NemesIIS CVE-2026-142748 - Microsoft IIS ASP.NET Remote Code Execution"
       },
       {
+        "name": "arnsec/CVE-2026-142748",
+        "url": "https://github.com/arnsec/CVE-2026-142748",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-12-09",
+        "desc": "A PowerShell-based security assessment toolkit for NemesIIS (CVE-2026-142748), designed to audit Windows Server environments, detect IIS and .NET Framework exposure, verify security updates, and generate detailed audit logs with automatic privilege elevation and read-only execution."
+      },
+      {
         "name": "Rex50527/CVE-2026-142748",
         "url": "https://github.com/Rex50527/CVE-2026-142748",
         "stars": 0,
         "forks": 1,
         "created_at": "2026-12-09",
         "desc": "My own PoC for CVE-2026-142748"
-      },
-      {
-        "name": "Scorp10N/nemesiis-iis2bleed",
-        "url": "https://github.com/Scorp10N/nemesiis-iis2bleed",
-        "stars": 0,
-        "forks": 1,
-        "created_at": "2026-12-08",
-        "desc": "FortiGate custom IPS signatures and deployment guide for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (iis2bleed)"
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -1056,15 +1225,24 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": null,
-    "epss_max": null,
+    "epss": 4.36,
+    "epss_max": 4.36,
     "epss_up_diff": 0.0,
-    "percentile": null,
+    "percentile": 91.6,
     "jvn": null,
     "jvn_just_added": false,
-    "pocs": [],
+    "pocs": [
+      {
+        "name": "Sable-Research/CVE-2026-145717",
+        "url": "https://github.com/Sable-Research/CVE-2026-145717",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "Threat Intelligence Advisory: F5 BIG-IP APM VDI Remote Code Execution (CVE-2026-145717 / K000163963). Published by Sable Research"
+      }
+    ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-144435": {
     "cve_id": "CVE-2026-144435",
@@ -1085,7 +1263,7 @@
     "cve_details": {
       "assigner": "f5",
       "date_published": "2026-12-09T15:39:25.803Z",
-      "date_updated": "2026-12-10T04:57:00.537Z",
+      "date_updated": "2026-12-10T18:05:08.801Z",
       "vectors": [
         {
           "source": "cna",
@@ -1134,15 +1312,15 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": null,
-    "epss_max": null,
+    "epss": 2.49,
+    "epss_max": 2.49,
     "epss_up_diff": 0.0,
-    "percentile": null,
+    "percentile": 85.3,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-11T08:28:19+09:00"
   },
   "CVE-2026-131530": {
     "cve_id": "CVE-2026-131530",
@@ -1205,6 +1383,733 @@
       "solutions": [],
       "capec": {}
     },
+    "epss": 2.38,
+    "epss_max": 2.38,
+    "epss_up_diff": 0.0,
+    "percentile": 84.6,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "slabbdev/cisco-esa-cve-2026-131530",
+        "url": "https://github.com/slabbdev/cisco-esa-cve-2026-131530",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": ""
+      }
+    ],
+    "first_seen": "2026-12-10T14:55:38+09:00",
+    "last_updated": "2026-12-11T08:28:19+09:00"
+  },
+  "CVE-2026-136858": {
+    "cve_id": "CVE-2026-136858",
+    "vendor": "JetBrains",
+    "product": "TeamCity",
+    "vulnerability_name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-13",
+    "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+    "cvss_score": 9.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-639"
+    ],
+    "cve_details": {
+      "assigner": "JetBrains",
+      "date_published": "2026-12-02T21:18:46.066Z",
+      "date_updated": "2026-12-10T16:10:12.419Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "score": 9.1
+        }
+      ],
+      "affected": [
+        "JetBrains TeamCity (`0 〜 < 2026.3, 2026.2.3, 2026.1.7`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-639": ""
+      },
+      "references": [
+        {
+          "url": "https://www.jetbrains.com/privacy-security/issues-fixed/",
+          "tags": []
+        },
+        {
+          "url": "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents"
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.66,
+    "epss_max": 1.66,
+    "epss_up_diff": 0.0,
+    "percentile": 77.8,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "foxcornlab/teamcity-scanner",
+        "url": "https://github.com/foxcornlab/teamcity-scanner",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-06",
+        "desc": "Detection-only triage for JetBrains TeamCity CVE-2026-136858 (CVSS 9.1) — unauthenticated build-agent impersonation. Grades versions against the 2026.1.7 / 2026.2.3 / 2026.3 fixes, fingerprints live servers, hunts teamcity-server.log for takeover attempts."
+      }
+    ],
+    "first_seen": "2026-12-11T08:28:19+09:00",
+    "last_updated": "2026-12-11T08:28:19+09:00"
+  },
+  "CVE-2026-147577": {
+    "cve_id": "CVE-2026-147577",
+    "vendor": "Fortinet",
+    "product": "FortiAnalyzer and FortiManager",
+    "vulnerability_name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-13",
+    "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.fortiguard.com/psirt/FG-IR-26-290 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+    "cvss_score": 9.6,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-287"
+    ],
+    "cve_details": {
+      "assigner": "fortinet",
+      "date_published": "2026-12-09T21:57:49.429Z",
+      "date_updated": "2026-12-10T16:10:12.595Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+          "score": 9.6
+        }
+      ],
+      "affected": [
+        "Fortinet FortiAnalyzer (`8.0.1 〜 <= 8.0.2, 7.6.8`)",
+        "Fortinet FortiAnalyzer Cloud (`8.0.1 〜 <= 8.0.2, 7.6.8`)",
+        "Fortinet FortiManager (`8.0.1 〜 <= 8.0.2, 7.6.8`)",
+        "Fortinet FortiManager Cloud (`8.0.1 〜 <= 8.0.2, 7.6.8`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:o:fortinet:fortianalyzer:8.0.1:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:fortinet:fortianalyzer:8.0.2:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:fortinet:fortianalyzer:7.6.8:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortianalyzercloud:8.0.1:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortianalyzercloud:8.0.2:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortianalyzercloud:7.6.8:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:fortinet:fortimanager:8.0.1:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:fortinet:fortimanager:8.0.2:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:fortinet:fortimanager:7.6.8:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortimanagercloud:8.0.1:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortimanagercloud:8.0.2:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortimanagercloud:7.6.8:*:*:*:*:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-287": "Execute unauthorized code or commands"
+      },
+      "references": [
+        {
+          "url": "https://fortiguard.fortinet.com/psirt/#9222",
+          "tags": []
+        },
+        {
+          "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [
+        "Upgrade to FortiAnalyzer version 8.0.3 or above\nUpgrade to FortiAnalyzer version 7.6.9 or above\nUpgrade to FortiAnalyzer Cloud version 8.0.3 or above\nUpgrade to FortiAnalyzer Cloud version 7.6.9 or above\nUpgrade to FortiManager version 8.0.3 or above\nUpgrade to FortiManager version 7.6.9 or above\nUpgrade to FortiManager Cloud version 8.0.3 or above\nUpgrade to FortiManager Cloud version 7.6.9 or above"
+      ],
+      "capec": {}
+    },
+    "epss": 0.99,
+    "epss_max": 0.99,
+    "epss_up_diff": 0.0,
+    "percentile": 64.0,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "Sable-Research/CVE-2026-147577-Private-Module",
+        "url": "https://github.com/Sable-Research/CVE-2026-147577-Private-Module",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "Threat Intelligence Advisory: Fortinet FortiManager / FortiAnalyzer Authentication Bypass (CVE-2026-147577). Includes IoCs, patch diff, detection rules, and private module details. Published by Sable Research."
+      }
+    ],
+    "first_seen": "2026-12-11T08:28:19+09:00",
+    "last_updated": "2026-12-11T08:28:19+09:00"
+  },
+  "CVE-2026-0342": {
+    "cve_id": "CVE-2026-0342",
+    "vendor": "Palo Alto Networks",
+    "product": "PAN-OS",
+    "vulnerability_name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-24",
+    "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://security.paloaltonetworks.com/CVE-2026-0342 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+    "cvss_score": 8.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-347"
+    ],
+    "cve_details": {
+      "assigner": "palo_alto",
+      "date_published": "2026-12-09T22:39:01.361Z",
+      "date_updated": "2026-12-10T16:10:12.780Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
+          "score": 8.3
+        }
+      ],
+      "affected": [
+        "Palo Alto Networks Cloud NGFW",
+        "Palo Alto Networks PAN-OS (`12.2.0 〜 < 12.2.4-h5, 12.1.0 〜 < 12.1.11-h1, 11.2.0 〜 < 11.2.16-h4, 11.1.0 〜 < 11.1.16-h8, 10.2.0 〜 < 10.2.18-h16`)",
+        "Palo Alto Networks Prisma Access (`12.1.0 〜 < 12.1.10-h7, 11.2.0 〜 < 11.2.7-h26, 10.2.0 〜 < 10.2.10-h46`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.2.4:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.2.4:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.2.4:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.2.4:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.2.3:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.2.2:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.11:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.10:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.10:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.10:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.10:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.10:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.9:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.8:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:h15:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:h11:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.7:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.6:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.5:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h15:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h14:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h13:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h11:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.4:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.3:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:12.1.2:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.16:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.16:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.16:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.15:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.13:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.13:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.13:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.13:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.13:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.13:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.12:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.11:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h19:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h17:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h16:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h15:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h14:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h13:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.10:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.9:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.8:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h25:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h23:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h21:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h20:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h19:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h18:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h17:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h16:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h15:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h14:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h13:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h11:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.7:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.6:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.5:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h25:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h24:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h23:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h22:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h21:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h20:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h18:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h17:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h15:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h14:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h11:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.4:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.3:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.2:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.1:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.2.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.16:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.16:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.16:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.16:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.16:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.16:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.15:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.14:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h18:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h16:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h15:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h11:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.13:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.12:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.11:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h38:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h36:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h35:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h33:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h32:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h30:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h28:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h27:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h26:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h25:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h21:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.10:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.9:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.8:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h42:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h41:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h40:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h39:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h38:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h36:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h35:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h34:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h33:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h32:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h29:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h25:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h23:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h22:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h21:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h20:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h19:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h18:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h17:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h14:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.6:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.5:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h40:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h39:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h38:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h37:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h36:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h35:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h34:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h33:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h32:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h27:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h25:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h18:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h17:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h15:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h13:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h11:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.4:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.3:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.2:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.1:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:11.1.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h15:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h14:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h13:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.18:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.17:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h14:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h13:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h11:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.16:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.15:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.14:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h29:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h28:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h27:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h26:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h24:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h23:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h22:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h21:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h18:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h16:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h15:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.13:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.12:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.11:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h45:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h43:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h42:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h41:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h40:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h39:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h37:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h36:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h31:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h30:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h27:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h26:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h23:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h21:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h18:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h17:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h14:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h13:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h11:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.10:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.9:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.8:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h41:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h40:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h39:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h38:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h37:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h36:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h35:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h34:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h32:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h24:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h23:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h22:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h21:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h20:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h19:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h18:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h17:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h16:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h15:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h14:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h13:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h12:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h11:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h10:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h8:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h7:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h6:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h5:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h4:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h3:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h2:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:h1:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.7:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.6:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.5:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.4:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.3:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.2:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.1:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:palo_alto_networks:pan-os:10.2.0:*:*:*:*:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-347": "Improper Verification of Cryptographic Signature"
+      },
+      "references": [
+        {
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability."
+      },
+      "exploits": [
+        "Palo Alto Networks has become aware of exploit attempts on unpatched PAN-OS devices without mitigations applied."
+      ],
+      "workarounds": [
+        "Customers can mitigate the risk of this issue by taking the following actions:\n\n  *  Configure Alternative  Authentication Profiles https://docs.paloaltonetworks.com/ngfw/administration/authentication/configure-an-authentication-profile-and-sequence :  *  In the PAN-OS Web Interface, navigate to Device > Authentication Profile.\n  *  Click Add (or select an existing non-SAML profile) and set the Type to an alternative authentication method\n\n\n\n  *  Remove SAML from GlobalProtect Portals and Gateways:  *   Portal https://docs.paloaltonetworks.com/globalprotect/administration/globalprotect-portals/define-the-globalprotect-client-authentication-configurations : Navigate to Network > GlobalProtect > Portals > [Portal Name] > Authentication. Under Client Authentication, edit each rule and change the Authentication Profile from the SAML profile to an alternative profile.\n  *   Gateway https://docs.paloaltonetworks.com/globalprotect/administration/globalprotect-gateways/configure-a-globalprotect-gateway : Navigate to Network > GlobalProtect > Gateways > [Gateway Name] > Authentication. Under Client Authentication, edit each rule and change the Authentication Profile from the SAML profile to an alternative profile.\n\n\n\n  *  Remove SAML from Administrative Management Interfaces:  *   Firewall Management https://docs.paloaltonetworks.com/ngfw/administration/firewall-administration/manage-firewall-administrators/configure-administrative-accounts-and-authentication : Navigate to Device > Setup > Management, edit Authentication Settings, and switch the Authentication Profile from SAML to a non-SAML authentication profile.\n  *   Panorama Management https://docs.paloaltonetworks.com/panorama/administration/configure-administrative-access-to-panorama/configure-administrative-accounts-and-authentication/configure-saml-authentication-for-panorama-administrators : On Panorama, navigate to Panorama > Setup > Management, edit Authentication Settings, and update the Authentication Profile to a non-SAML authentication profile.\n\n\n\n  *  Remove SAML from Captive Portal and Policy Rules:\n  *   Captive Portal https://docs.paloaltonetworks.com/ngfw/help/11-2/user-identification/device-user-identification-captive-portal-settings : Navigate to Device > User Identification > Captive Portal Settings, edit the configuration, and replace the SAML authentication profile with an alternative profile.\n  *   Authentication Policies https://docs.paloaltonetworks.com/ngfw/help/12-1/policies/policies-authentication : Navigate to Policies > Authentication, review all configured rules, and ensure no rules reference a SAML authentication profile.",
+        "Customers with a Threat Prevention subscription are provided with coverage against this vulnerability by enabling Threat ID 510056, 510059, 510060 (from Applications and Threats content version 9183-10399 and later). Please note that this Threat ID requires SSL Decryption.\n\n\nRefer to the following documentation for each of the scenarios above:\n\n\n  *  GlobalProtect -  A https://live.paloaltonetworks.com/t5/globalprotect-articles/applying-vulnerability-protection-to-globalprotect-interfaces/ta-p/340184  pply https://live.paloaltonetworks.com/t5/globalprotect-articles/applying-vulnerability-protection-to-globalprotect-interfaces/ta-p/340184  Threat Prevention signatures to the GlobalProtect interfaces. On PAN-OS 12.2.4+  enable PAN-OS Shield https://docs.paloaltonetworks.com/ngfw/administration/security-settings/panos-shield .\n  *  Management interface - If the management interface is accessible from the open Internet or to protect against attacks from inside the network,  inspect https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#idbbd82587-17a2-42b4-9245-d3714e1e13a2  all traffic destined for management using Threat Prevention.\n\n\n\n\nCustomers with  Frontier Virtual Patching https://www.paloaltonetworks.com/blog/network-security/harnessing-ai-for-prevention-introducing-frontier-virtual-patching/  (ATP Plus) on PAN-OS 12.2.4 and later versions received advance coverage on Dec 5th and should install ATP signatures when they are available."
+      ],
+      "solutions": [
+        "VERSION              MINOR VERSION                SUGGESTED SOLUTION\nCloud NGFW                                        No action needed.\nPAN-OS 12.2          12.2.0 through 12.2.4-h*     Upgrade to 12.2.4-h5 or later.\nPAN-OS 12.1          12.1.11 through 12.1.11-h*   Upgrade to 12.1.11-h1 or later.\n                     12.1.8 through 12.1.10-h*    Upgrade to 12.1.10-h7 or 12.1.11-h1 or later.\n                     12.1.5 through 12.1.7-h*     Upgrade to 12.1.7-h16 or 12.1.11-h1 or later.\n                     12.1.2 through 12.1.4-h*     Upgrade to 12.1.4-h16 or 12.1.11-h1 or later.\nPAN-OS 11.2          11.2.15 through 11.2.16-h*   Upgrade to 11.2.16-h4 or later.\n                     11.2.11 through 11.2.13-h*   Upgrade to 11.2.13-h7 or 11.2.16-h4 or later.\n                     11.2.8 through 11.2.10-h*    Upgrade to 11.2.10-h20 or 11.2.16-h4 or later.\n                     11.2.5 through 11.2.7-h*     Upgrade to 11.2.7-h26 or 11.2.16-h4 or later.\n                     11.2.0 through 11.2.4-h*     Upgrade to 11.2.4-h26 or 11.2.16-h4 or later.\nPAN-OS 11.1          11.1.14 through 11.1.16-h*   Upgrade to 11.1.16-h8 or later.\n                     11.1.11 through 11.1.13-h*   Upgrade to 11.1.13-h19 or 11.1.16-h8 or later.\n                     11.1.8 through 11.1.10-h*    Upgrade to 11.1.10-h39 or 11.1.16-h8 or later.\n                     11.1.7 through 11.1.7-h*     Upgrade to 11.1.7-h15 or 11.1.16-h8 or later.\n                     11.1.5 through 11.1.6-h*     Upgrade to 11.1.6-h43 or 11.1.16-h8 or later.\n                     11.1.0 through 11.1.4-h*     Upgrade to 11.1.4-h41 or 11.1.16-h8 or later.\nPAN-OS 10.2          10.2.17 through 10.2.18-h*   Upgrade to 10.2.18-h16 or later.\n                     10.2.14 through 10.2.16-h*   Upgrade to 10.2.16-h15 or 10.2.18-h16 or later.\n                     10.2.11 through 10.2.13-h*   Upgrade to 10.2.13-h30 or 10.2.18-h16 or later.\n                     10.2.8 through 10.2.10-h*    Upgrade to 10.2.10-h46 or 10.2.18-h16 or later.\n                     10.2.0 through 10.2.7-h*     Upgrade to 10.2.7-h42 or 10.2.18-h16 or later.\nAll older                                         Upgrade to a supported fixed version.\nunsupported\nPAN-OS versions\nPrisma Access 12.1   12.1.2 through 12.1.10-h*    Upgrade to 12.1.10-h7 or later.\nPrisma Access 11.2   11.2.0 through 11.2.7-h*     Upgrade to 11.2.7-h26 or later.\nPrisma Access 10.2   10.2.0 through 10.2.10-h*    Upgrade to 10.2.10-h46 or later. \n\n\n* See the note under Product Status for information regarding Prisma Access upgrades."
+      ],
+      "capec": {
+        "CAPEC-153": "CAPEC-153 Input Data Manipulation"
+      }
+    },
+    "epss": 0.43,
+    "epss_max": 0.43,
+    "epss_up_diff": 0.0,
+    "percentile": 38.8,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook",
+        "url": "https://github.com/donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "Defensive analysis of PAN-OS CVE-2026-0342 covering SAML security, NGFW exposure assessment, Sentinel KQL threat hunting, patch validation, and incident response.  Copy description"
+      }
+    ],
+    "first_seen": "2026-12-11T08:28:19+09:00",
+    "last_updated": "2026-12-11T08:28:19+09:00"
+  },
+  "CVE-2026-105519": {
+    "cve_id": "CVE-2026-105519",
+    "vendor": "Microsoft",
+    "product": "Windows",
+    "vulnerability_name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-13",
+    "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519 ; https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519 ;  BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+    "cvss_score": 8.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-41"
+    ],
+    "cve_details": {
+      "assigner": "microsoft",
+      "date_published": "2026-12-10T19:17:29.320Z",
+      "date_updated": "2026-12-10T21:27:18.181Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+          "score": 8.1
+        }
+      ],
+      "affected": [
+        "Microsoft Windows 10 Version 1607 (`10.0.14393.0 〜 < 10.0.14393.9784`)",
+        "Microsoft Windows 10 Version 1809 (`10.0.17763.0 〜 < 10.0.17763.9625`)",
+        "Microsoft Windows 10 Version 21H2 (`10.0.19044.0 〜 < 10.0.19044.7943`)",
+        "Microsoft Windows 10 Version 22H2 (`10.0.19045.0 〜 < 10.0.19045.7943`)",
+        "Microsoft Windows 11 Version 24H2 (`10.0.26100.0 〜 < 10.0.26100.10251`)",
+        "Microsoft Windows 11 Version 25H2 (`10.0.26200.0 〜 < 10.0.26200.10251`)",
+        "Microsoft Windows 11 version 26H1 (`10.0.28000.0 〜 < 10.0.28000.3782`)",
+        "Microsoft Windows 11 Version 26H2 (`10.0.26300.0 〜 < 10.0.26300.10251`)",
+        "Microsoft Windows Server 2016 (`10.0.14393.0 〜 < 10.0.14393.9784`)",
+        "Microsoft Windows Server 2016 (Server Core installation) (`10.0.14393.0 〜 < 10.0.14393.9784`)",
+        "Microsoft Windows Server 2019 (`10.0.17763.0 〜 < 10.0.17763.9625`)",
+        "Microsoft Windows Server 2019 (Server Core installation) (`10.0.17763.0 〜 < 10.0.17763.9625`)",
+        "Microsoft Windows Server 2022 (`10.0.20348.0 〜 < 10.0.20348.6019`)",
+        "Microsoft Windows Server 2025 (`10.0.26100.0 〜 < 10.0.26100.34034`)",
+        "Microsoft Windows Server 2025 (Server Core installation) (`10.0.26100.0 〜 < 10.0.26100.34034`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-41": "Improper Resolution of Path Equivalence"
+      },
+      "references": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+          "tags": [
+            "vendor-advisory",
+            "patch"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
     "epss": null,
     "epss_max": null,
     "epss_up_diff": 0.0,
@@ -1212,7 +2117,7 @@
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
-    "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "first_seen": "2026-12-11T08:28:19+09:00",
+    "last_updated": "2026-12-11T08:28:19+09:00"
   }
 }
