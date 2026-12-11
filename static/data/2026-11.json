@@ -101,7 +101,7 @@
     "epss": 1.12,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 67.6,
+    "percentile": 67.7,
     "jvn": {
       "id": "JVNDB-2026-044941",
       "title": "optimizelyのWeb Experimentationにおける重要な状態データの外部制御に関する脆弱性",
@@ -111,7 +111,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-131914": {
     "cve_id": "CVE-2026-131914",
@@ -185,7 +185,7 @@
     "epss": 4.24,
     "epss_max": 4.29,
     "epss_up_diff": 0.0,
-    "percentile": 91.4,
+    "percentile": 91.5,
     "jvn": {
       "id": "JVNDB-2026-044981",
       "title": "blowdartのAntiCsrfにおける信頼できないデータのデシリアライゼーションに関する脆弱性",
@@ -204,7 +204,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-132165": {
     "cve_id": "CVE-2026-132165",
@@ -371,7 +371,7 @@
     },
     "epss": 78.21,
     "epss_max": 78.21,
-    "epss_up_diff": 15.34,
+    "epss_up_diff": 0.0,
     "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2026-044983",
@@ -471,7 +471,7 @@
     "epss": 1.86,
     "epss_max": 1.86,
     "epss_up_diff": 0.0,
-    "percentile": 80.2,
+    "percentile": 80.3,
     "jvn": {
       "id": "JVNDB-2026-044980",
       "title": "n-ableのMailAssureにおけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -490,7 +490,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -805,7 +805,7 @@
     "epss": 1.1,
     "epss_max": 1.1,
     "epss_up_diff": 0.0,
-    "percentile": 67.1,
+    "percentile": 67.2,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -819,7 +819,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -893,7 +893,7 @@
     "epss": 2.7,
     "epss_max": 2.7,
     "epss_up_diff": 0.0,
-    "percentile": 86.6,
+    "percentile": 86.7,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -915,7 +915,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2024-10441": {
     "cve_id": "CVE-2024-10441",
@@ -1001,7 +1001,7 @@
     "epss": 3.09,
     "epss_max": 3.13,
     "epss_up_diff": 0.0,
-    "percentile": 88.3,
+    "percentile": 88.4,
     "jvn": {
       "id": "JVNDB-2024-029405",
       "title": "Synology Inc. の Synology BeeStation OS および DiskStation Manager におけるエンコードおよびエスケープに関する脆弱性",
@@ -1028,7 +1028,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-40217": {
     "cve_id": "CVE-2026-40217",
@@ -1235,10 +1235,10 @@
       ],
       "capec": {}
     },
-    "epss": 37.58,
+    "epss": 34.32,
     "epss_max": 37.58,
     "epss_up_diff": 0.0,
-    "percentile": 98.6,
+    "percentile": 98.5,
     "jvn": {
       "id": "JVNDB-2026-044773",
       "title": "Vanderbiltのredcapにおける複数の脆弱性",
@@ -1273,7 +1273,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-02T18:23:16+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-90436": {
     "cve_id": "CVE-2026-90436",
@@ -1349,7 +1349,7 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 69.49,
+    "epss": 67.95,
     "epss_max": 70.71,
     "epss_up_diff": 0.0,
     "percentile": 99.4,
@@ -1374,7 +1374,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-09T07:37:15+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-115731": {
     "cve_id": "CVE-2026-115731",
@@ -1451,7 +1451,7 @@
     "epss": 12.58,
     "epss_max": 12.84,
     "epss_up_diff": 0.0,
-    "percentile": 96.4,
+    "percentile": 96.5,
     "jvn": {
       "id": "JVNDB-2026-044025",
       "title": "PuppetのPuppet等の複数製品における複数の脆弱性",
@@ -1470,7 +1470,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-05T04:53:21+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-114713": {
     "cve_id": "CVE-2026-114713",
@@ -1877,7 +1877,7 @@
     "epss": 3.27,
     "epss_max": 3.27,
     "epss_up_diff": 0.0,
-    "percentile": 88.9,
+    "percentile": 89.0,
     "jvn": {
       "id": "JVNDB-2026-043676",
       "title": "チェック・ポイント・ソフトウェア・テクノロジーズのGaia OS等の複数製品における複数の脆弱性",
@@ -1896,7 +1896,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-124194": {
     "cve_id": "CVE-2026-124194",
@@ -3852,7 +3852,7 @@
     "epss": 33.32,
     "epss_max": 33.32,
     "epss_up_diff": 0.0,
-    "percentile": 98.4,
+    "percentile": 98.5,
     "jvn": {
       "id": "JVNDB-2026-045356",
       "title": "Xen Orchestraの(VATES) Xen Orchestra等の複数製品における複数の脆弱性",
@@ -3871,7 +3871,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-04T17:46:54+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2025-41450": {
     "cve_id": "CVE-2025-41450",
@@ -3941,7 +3941,7 @@
     "epss": 5.09,
     "epss_max": 5.09,
     "epss_up_diff": 0.0,
-    "percentile": 92.7,
+    "percentile": 92.8,
     "jvn": {
       "id": "JVNDB-2025-005564",
       "title": "Danfoss 製 AK-SM 8xxA シリーズにおける複数の脆弱性",
@@ -3976,7 +3976,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2023-25914": {
     "cve_id": "CVE-2023-25914",
@@ -4137,7 +4137,7 @@
     },
     "epss": 28.32,
     "epss_max": 28.32,
-    "epss_up_diff": 25.36,
+    "epss_up_diff": 0.0,
     "percentile": 98.2,
     "jvn": {
       "id": "JVNDB-2023-022351",
@@ -4218,7 +4218,7 @@
     "epss": 0.97,
     "epss_max": 0.97,
     "epss_up_diff": 0.0,
-    "percentile": 63.6,
+    "percentile": 63.7,
     "jvn": {
       "id": "JVNDB-2026-045249",
       "title": "Mitel Networks CorporationのMiCollabにおける安全でない失敗処理に関する脆弱性",
@@ -4228,7 +4228,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-11T08:28:19+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-133275": {
     "cve_id": "CVE-2026-133275",
@@ -4380,7 +4380,7 @@
     "epss": 1.13,
     "epss_max": 1.13,
     "epss_up_diff": 0.0,
-    "percentile": 67.8,
+    "percentile": 67.9,
     "jvn": {
       "id": "JVNDB-2026-045251",
       "title": "Mitel Networks CorporationのMiCollabにおける弱い認証に関する脆弱性",
@@ -4390,7 +4390,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-11T08:28:19+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-133303": {
     "cve_id": "CVE-2026-133303",
@@ -4460,7 +4460,7 @@
     "epss": 1.55,
     "epss_max": 1.55,
     "epss_up_diff": 0.0,
-    "percentile": 76.2,
+    "percentile": 76.3,
     "jvn": {
       "id": "JVNDB-2026-045252",
       "title": "Mitel Networks CorporationのMiCollabにおけるブラインド XPath インジェクションの脆弱性",
@@ -4470,7 +4470,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
@@ -4777,7 +4777,7 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 38.51,
+    "epss": 36.74,
     "epss_max": 71.19,
     "epss_up_diff": 0.0,
     "percentile": 98.6,
@@ -4790,7 +4790,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-136716": {
     "cve_id": "CVE-2026-136716",
@@ -4959,7 +4959,7 @@
     "epss": 0.92,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 61.8,
+    "percentile": 61.9,
     "jvn": {
       "id": "JVNDB-2026-045669",
       "title": "TYPO3 AssociationのTYPO3におけるエラーメッセージによる情報漏えいに関する脆弱性",
@@ -4969,7 +4969,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T02:06:20+09:00"
   },
   "CVE-2026-61500": {
     "cve_id": "CVE-2026-61500",
