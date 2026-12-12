@@ -3746,7 +3746,7 @@
     "epss": 1.82,
     "epss_max": 1.82,
     "epss_up_diff": 0.0,
-    "percentile": 79.8,
+    "percentile": 79.9,
     "jvn": {
       "id": "JVNDB-2026-045354",
       "title": "ジュニパーネットワークスのSession Smart Conductor (SSC)におけるOS コマンドインジェクションの脆弱性",
@@ -3765,7 +3765,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-11T08:28:19+09:00"
+    "last_updated": "2026-12-12T19:44:31+09:00"
   },
   "CVE-2026-133469": {
     "cve_id": "CVE-2026-133469",
@@ -4051,7 +4051,7 @@
     },
     "epss": 22.05,
     "epss_max": 22.05,
-    "epss_up_diff": 19.85,
+    "epss_up_diff": 0.0,
     "percentile": 97.8,
     "jvn": {
       "id": "JVNDB-2023-022350",
@@ -4300,7 +4300,7 @@
     "epss": 0.9,
     "epss_max": 0.9,
     "epss_up_diff": 0.0,
-    "percentile": 61.3,
+    "percentile": 61.4,
     "jvn": {
       "id": "JVNDB-2026-045253",
       "title": "Mitel Networks CorporationのMiCollabにおける危険なタイプのファイルの無制限アップロードに関する脆弱性",
@@ -4310,7 +4310,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-12T19:44:31+09:00"
   },
   "CVE-2026-133311": {
     "cve_id": "CVE-2026-133311",
