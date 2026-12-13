@@ -675,10 +675,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.36,
-    "epss_max": 0.41,
+    "epss": 0.66,
+    "epss_max": 0.66,
     "epss_up_diff": 0.0,
-    "percentile": 31.8,
+    "percentile": 53.5,
     "jvn": {
       "id": "JVNDB-2026-023098",
       "title": "LinuxのLinux Kernelにおける複数の脆弱性",
@@ -705,7 +705,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   },
   "CVE-2026-142748": {
     "cve_id": "CVE-2026-142748",
@@ -806,34 +806,34 @@
       {
         "name": "AabyssZG/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-        "stars": 287,
-        "forks": 127,
+        "stars": 296,
+        "forks": 128,
         "created_at": "2026-12-09",
         "desc": "NemesIIS-CVE-2026-142748-Exploit"
       },
       {
         "name": "dinosn/CVE-2026-142748",
         "url": "https://github.com/dinosn/CVE-2026-142748",
-        "stars": 196,
+        "stars": 203,
         "forks": 77,
         "created_at": "2026-12-09",
         "desc": "PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:<hostname>. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only."
       },
       {
+        "name": "ynsmroztas/IISniper",
+        "url": "https://github.com/ynsmroztas/IISniper",
+        "stars": 178,
+        "forks": 45,
+        "created_at": "2026-12-09",
+        "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
+      },
+      {
         "name": "cssxn/CVE-2026-142748",
         "url": "https://github.com/cssxn/CVE-2026-142748",
-        "stars": 175,
+        "stars": 176,
         "forks": 63,
         "created_at": "2026-12-09",
         "desc": ""
-      },
-      {
-        "name": "ynsmroztas/IISniper",
-        "url": "https://github.com/ynsmroztas/IISniper",
-        "stars": 171,
-        "forks": 42,
-        "created_at": "2026-12-09",
-        "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
       },
       {
         "name": "bdziyi/CVE-2026-142748",
@@ -846,7 +846,7 @@
       {
         "name": "offseq/nemesiis-check",
         "url": "https://github.com/offseq/nemesiis-check",
-        "stars": 69,
+        "stars": 71,
         "forks": 14,
         "created_at": "2026-12-08",
         "desc": "NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries."
@@ -854,15 +854,23 @@
       {
         "name": "dr34mhacks/NemesIIS-CVE-2026-142748-POC",
         "url": "https://github.com/dr34mhacks/NemesIIS-CVE-2026-142748-POC",
-        "stars": 54,
-        "forks": 18,
+        "stars": 59,
+        "forks": 19,
         "created_at": "2026-12-11",
         "desc": "Working CVE-2026-142748 exploit - Pre-auth RCE in IIS/ASP.NET. WAF bypass, batch scanning, interactive shell. Drops you straight into IIS AppPool."
       },
       {
+        "name": "axoncs/IIS2heal",
+        "url": "https://github.com/axoncs/IIS2heal",
+        "stars": 44,
+        "forks": 14,
+        "created_at": "2026-12-10",
+        "desc": "Check and fix NemesIIS (CVE-2026-142748), IIS2Bleed (CVE-2026-145705) and the IIS access bypass (CVE-2026-105519) on Windows Server 2016-2025, then rotate ASP.NET machine keys"
+      },
+      {
         "name": "stevenyu113228/nemesiis-cve-2026-142748",
         "url": "https://github.com/stevenyu113228/nemesiis-cve-2026-142748",
-        "stars": 33,
+        "stars": 34,
         "forks": 16,
         "created_at": "2026-12-09",
         "desc": "NemesIIS (CVE-2026-142748) — pre-auth RCE in IIS + ASP.NET Framework: reproduction and reflected-RCE PoC"
@@ -870,42 +878,34 @@
       {
         "name": "Lulztigre/nemesiis-CVE-2026-142748",
         "url": "https://github.com/Lulztigre/nemesiis-CVE-2026-142748",
-        "stars": 27,
-        "forks": 6,
+        "stars": 32,
+        "forks": 9,
         "created_at": "2026-12-11",
         "desc": "Microsoft IIS pre-auth RCE"
       },
       {
         "name": "BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
         "url": "https://github.com/BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
-        "stars": 24,
+        "stars": 26,
         "forks": 6,
         "created_at": "2026-12-09",
         "desc": "Detection, hunting & triage kit for CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) the unauthenticated ASP.NET/IIS RCE and CVE-2026-105519. Suricata/ModSecurity, Sigma, Sentinel+Splunk, a stdlib IIS-log scanner, and a .NET patch checker"
       },
       {
-        "name": "cleverg0d/NemesIIS-CVE-2026-142748",
-        "url": "https://github.com/cleverg0d/NemesIIS-CVE-2026-142748",
-        "stars": 22,
-        "forks": 9,
-        "created_at": "2026-12-09",
-        "desc": "Interactive PoC for IIS (CVE-2026-142748)"
-      },
-      {
         "name": "mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
         "url": "https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
-        "stars": 22,
-        "forks": 1,
+        "stars": 26,
+        "forks": 3,
         "created_at": "2026-12-10",
         "desc": "Read-only white-box PowerShell audit for the December 2026 IIS/ASP.NET vulnerabilities CVE-2026-142748 (NemesIIS, RCE) and CVE-2026-105519 (access-restriction bypass). Authorized use only; no exploit code."
       },
       {
-        "name": "axoncs/IIS2heal",
-        "url": "https://github.com/axoncs/IIS2heal",
-        "stars": 21,
-        "forks": 12,
-        "created_at": "2026-12-10",
-        "desc": "Check and fix NemesIIS (CVE-2026-142748), IIS2Bleed (CVE-2026-145705) and the IIS access bypass (CVE-2026-105519) on Windows Server 2016-2025, then rotate ASP.NET machine keys"
+        "name": "cleverg0d/NemesIIS-CVE-2026-142748",
+        "url": "https://github.com/cleverg0d/NemesIIS-CVE-2026-142748",
+        "stars": 24,
+        "forks": 9,
+        "created_at": "2026-12-09",
+        "desc": "Interactive PoC for IIS (CVE-2026-142748)"
       },
       {
         "name": "SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
@@ -926,8 +926,8 @@
       {
         "name": "valystrum/Valystrum-NemesIIS-Hunt",
         "url": "https://github.com/valystrum/Valystrum-NemesIIS-Hunt",
-        "stars": 8,
-        "forks": 1,
+        "stars": 10,
+        "forks": 2,
         "created_at": "2026-12-10",
         "desc": "Read-only PowerShell hunt script for CVE-2026-142748 \"NemesIIS\", the pre-auth RCE in classic ASP.NET on IIS. It checks Windows servers for exploitation, persistence, web shells and stolen machine keys, and writes a CSV report."
       },
@@ -964,20 +964,20 @@
         "desc": "Windows Server 2012 でも利用可能な 暫定緊急パッチ「NemesIIS Guard」Windows IIS CVE-2026-142748 (NemesIIS) 脆弱性研究・対処"
       },
       {
+        "name": "Ta0ing/EMN_NemesIIS",
+        "url": "https://github.com/Ta0ing/EMN_NemesIIS",
+        "stars": 6,
+        "forks": 1,
+        "created_at": "2026-12-10",
+        "desc": "易网管智能检测：NemesII(CVE-2026-142748)"
+      },
+      {
         "name": "13337356453/CVE-2026-142748",
         "url": "https://github.com/13337356453/CVE-2026-142748",
         "stars": 5,
         "forks": 2,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-142748 (NemesIIS) full EXP - unauthenticated RCE in IIS/ASP.NET: command execution, pseudo-shell, batch scanner"
-      },
-      {
-        "name": "Ta0ing/EMN_NemesIIS",
-        "url": "https://github.com/Ta0ing/EMN_NemesIIS",
-        "stars": 5,
-        "forks": 1,
-        "created_at": "2026-12-10",
-        "desc": "易网管智能检测：NemesII(CVE-2026-142748)"
       },
       {
         "name": "0xh7ml/CVE-2026-142748",
@@ -1004,6 +1004,14 @@
         "desc": "Pre-auth remote command execution in IIS + ASP.NET Framework (CVE-2026-142748, NemesIIS). Single Python script, no dependencies."
       },
       {
+        "name": "Salehswt/Hunt-NemesIISBleedPass",
+        "url": "https://github.com/Salehswt/Hunt-NemesIISBleedPass",
+        "stars": 4,
+        "forks": 0,
+        "created_at": "2026-12-11",
+        "desc": "PowerShell log hunter for NemesIIS (CVE-2026-142748), iis2bleed (CVE-2026-145705) and the IIS Forms-auth bypass (CVE-2026-105519). Point it at any IIS, WAF, proxy or firewall logs to find exploit attempts."
+      },
+      {
         "name": "ikow/nemesiis-poc",
         "url": "https://github.com/ikow/nemesiis-poc",
         "stars": 4,
@@ -1018,6 +1026,14 @@
         "forks": 0,
         "created_at": "2026-12-09",
         "desc": "NemesIIS (CVE-2026-142748): IIS + ASP.NET Framework pre-auth RCE — patch diff, detection IOCs (Sysmon/IIS/WAF), and a benign lab-validation kit"
+      },
+      {
+        "name": "dinosn/CVE-2026-142748-htb-lab",
+        "url": "https://github.com/dinosn/CVE-2026-142748-htb-lab",
+        "stars": 4,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS): reverse shell variant of the PoC, made for a Hack The Box lab machine that runs Windows Server 2025. Private, lab use only."
       },
       {
         "name": "capyplivl/CVE-2026-142748-NemesIIS-revshell",
@@ -1036,12 +1052,28 @@
         "desc": "Unauthenticated RCE in IIS + ASP.NET Framework (CVE-2026-142748, CVSS 9.8). PoC with check / exec modes and a WinSxS path candidate list. Authorized testing only."
       },
       {
-        "name": "dinosn/CVE-2026-142748-htb-lab",
-        "url": "https://github.com/dinosn/CVE-2026-142748-htb-lab",
+        "name": "grisutheguru/nemesiis-iocs",
+        "url": "https://github.com/grisutheguru/nemesiis-iocs",
+        "stars": 3,
+        "forks": 1,
+        "created_at": "2026-12-10",
+        "desc": "Consolidated public indicators of compromise for NemesIIS (CVE-2026-142748), with source attribution"
+      },
+      {
+        "name": "mverschu/CVE-2026-142748",
+        "url": "https://github.com/mverschu/CVE-2026-142748",
         "stars": 3,
         "forks": 0,
         "created_at": "2026-12-09",
-        "desc": "CVE-2026-142748 (NemesIIS): reverse shell variant of the PoC, made for a Hack The Box lab machine that runs Windows Server 2025. Private, lab use only."
+        "desc": "CVE-2026-142748 (NemesIIS) | ASP.NET runtime compilation RCE via URL path injection."
+      },
+      {
+        "name": "r0otsec/nemesiis-poc",
+        "url": "https://github.com/r0otsec/nemesiis-poc",
+        "stars": 3,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "NemesIIS (CVE-2026-142748) PoC: pre-auth RCE in IIS + classic ASP.NET"
       },
       {
         "name": "BlackHatExploitation/Exploit-For-CVE-2026-142748",
@@ -1063,9 +1095,25 @@
         "name": "pap4yo/NemesIIS-POC",
         "url": "https://github.com/pap4yo/NemesIIS-POC",
         "stars": 2,
-        "forks": 1,
+        "forks": 2,
         "created_at": "2026-12-10",
         "desc": "CVE-2026-142748 poc exploitation"
+      },
+      {
+        "name": "lubansec/CVE-2026-142748_GUI",
+        "url": "https://github.com/lubansec/CVE-2026-142748_GUI",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2026-12-11",
+        "desc": ""
+      },
+      {
+        "name": "mattm225/IIS_Security_Check",
+        "url": "https://github.com/mattm225/IIS_Security_Check",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2026-12-11",
+        "desc": "A single PowerShell script that checks Windows servers running Microsoft IIS for the December 2026 NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705) fixes, and scans IIS logs, the Windows temp folder and other indicators for signs of compromise. It produces one dynamic HTML report with two tabs (Patch status and Scanning), plus CSV files"
       },
       {
         "name": "0x0asif/CVE-2026-142748",
@@ -1074,6 +1122,22 @@
         "forks": 1,
         "created_at": "2026-12-08",
         "desc": ""
+      },
+      {
+        "name": "Scorp10N/nemesiis-iis2bleed",
+        "url": "https://github.com/Scorp10N/nemesiis-iis2bleed",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2026-12-08",
+        "desc": "FortiGate custom IPS signatures and deployment guide for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (iis2bleed)"
+      },
+      {
+        "name": "zeallag/NemesIISChecker",
+        "url": "https://github.com/zeallag/NemesIISChecker",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-12",
+        "desc": "用来检查Win系统CVE-2026-142748漏洞是否安装补丁的工具"
       },
       {
         "name": "Jacked-cpu/NemesIIS",
@@ -1100,12 +1164,12 @@
         "desc": "Read-only detection toolkit for CVE-2026-142748 (NemesIIS). Checks installed .NET Framework builds against patched versions and triages IIS logs for known probe indicators. No exploitation."
       },
       {
-        "name": "grisutheguru/nemesiis-iocs",
-        "url": "https://github.com/grisutheguru/nemesiis-iocs",
+        "name": "0xSebin/NemesIIS-PowerShell",
+        "url": "https://github.com/0xSebin/NemesIIS-PowerShell",
         "stars": 2,
         "forks": 0,
         "created_at": "2026-12-10",
-        "desc": "Consolidated public indicators of compromise for NemesIIS (CVE-2026-142748), with source attribution"
+        "desc": "PowerShell PoC for CVE-2026-142748 (NemesIIS) - pre-auth RCE on IIS/ASP.NET with 55 WinSxS payloads"
       },
       {
         "name": "HackSpeak/CVE-2026-142748",
@@ -1114,22 +1178,6 @@
         "forks": 0,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-142748 (NemesIIS) - pre-auth RCE in IIS + ASP.NET Framework via a single HTTP request; PoC for authorized testing"
-      },
-      {
-        "name": "mverschu/CVE-2026-142748",
-        "url": "https://github.com/mverschu/CVE-2026-142748",
-        "stars": 2,
-        "forks": 0,
-        "created_at": "2026-12-09",
-        "desc": "CVE-2026-142748 (NemesIIS) | ASP.NET runtime compilation RCE via URL path injection."
-      },
-      {
-        "name": "r0otsec/nemesiis-poc",
-        "url": "https://github.com/r0otsec/nemesiis-poc",
-        "stars": 2,
-        "forks": 0,
-        "created_at": "2026-12-09",
-        "desc": "NemesIIS (CVE-2026-142748) PoC: pre-auth RCE in IIS + classic ASP.NET"
       },
       {
         "name": "BlackHatExploitation/Sploitus-CVE-2026-142748",
@@ -1164,14 +1212,6 @@
         "desc": "Lightly tested PoC for nemesiis (CVE-2026-142748). Tested on ASP.NET 4.0.30319 (4.8.9316.0) on Windows Server 2025."
       },
       {
-        "name": "mattm225/IIS_Security_Check",
-        "url": "https://github.com/mattm225/IIS_Security_Check",
-        "stars": 1,
-        "forks": 1,
-        "created_at": "2026-12-11",
-        "desc": "A single PowerShell script that checks Windows servers running Microsoft IIS for the December 2026 NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705) fixes, and scans IIS logs, the Windows temp folder and other indicators for signs of compromise. It produces one dynamic HTML report with two tabs (Patch status and Scanning), plus CSV files"
-      },
-      {
         "name": "OrnisLab/iis-advisories",
         "url": "https://github.com/OrnisLab/iis-advisories",
         "stars": 1,
@@ -1188,20 +1228,36 @@
         "desc": "NemesIIS (CVE-2026-142748) proof of concept for IIS and ASP.NET Framework"
       },
       {
-        "name": "Scorp10N/nemesiis-iis2bleed",
-        "url": "https://github.com/Scorp10N/nemesiis-iis2bleed",
-        "stars": 1,
-        "forks": 1,
-        "created_at": "2026-12-08",
-        "desc": "FortiGate custom IPS signatures and deployment guide for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (iis2bleed)"
-      },
-      {
-        "name": "zeallag/NemesIISChecker",
-        "url": "https://github.com/zeallag/NemesIISChecker",
+        "name": "lubansec/CVE-2026-142748_CVE-2026-105519_GUI",
+        "url": "https://github.com/lubansec/CVE-2026-142748_CVE-2026-105519_GUI",
         "stars": 1,
         "forks": 0,
         "created_at": "2026-12-12",
-        "desc": "用来检查Win系统CVE-2026-142748漏洞是否安装补丁的工具"
+        "desc": ""
+      },
+      {
+        "name": "Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper",
+        "url": "https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-12",
+        "desc": "Reproduced using https://www.orcarouter.ai/pod by OrcaCyber team"
+      },
+      {
+        "name": "l3tchupkt/NemesIIS-CVE-2026-142748",
+        "url": "https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-12",
+        "desc": "Exploit for CVE-2026-142748 (NemesIIS) — unauthenticated remote code execution in Microsoft IIS + ASP.NET Framework"
+      },
+      {
+        "name": "kediadz/IIS-Shield",
+        "url": "https://github.com/kediadz/IIS-Shield",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-12",
+        "desc": "Zero-impact, 100% read-only PowerShell security assessment & threat hunting tool for IIS, ASP.NET, and Exchange (CVE-2026-142748 / NemesIIS, CVE-2026-105519)."
       },
       {
         "name": "spitefulFr0g/aminemesiis",
@@ -1226,22 +1282,6 @@
         "forks": 0,
         "created_at": "2026-12-11",
         "desc": "Defensive notes for CVE-2026-142748 (NemesIIS, .NET Framework on IIS, exploited): patch KBs, machine key rotation, detection and HOL Guard."
-      },
-      {
-        "name": "ZSHYSRC/POC_CVE-2026-142748",
-        "url": "https://github.com/ZSHYSRC/POC_CVE-2026-142748",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-12-11",
-        "desc": ""
-      },
-      {
-        "name": "Salehswt/Hunt-NemesIISBleedPass",
-        "url": "https://github.com/Salehswt/Hunt-NemesIISBleedPass",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-12-11",
-        "desc": "PowerShell log hunter for NemesIIS (CVE-2026-142748), iis2bleed (CVE-2026-145705) and the IIS Forms-auth bypass (CVE-2026-105519). Point it at any IIS, WAF, proxy or firewall logs to find exploit attempts."
       },
       {
         "name": "BlackArrowsDev/Security-Nemesiis-remediate",
@@ -1300,6 +1340,14 @@
         "desc": "Unauthenticated RCE for IIS + ASP.NET Framework (CVE-2026-142748) - CLI plus a native tkinter file manager and terminal"
       },
       {
+        "name": "bilkil53/DotNet_Zafiyetleri_2026",
+        "url": "https://github.com/bilkil53/DotNet_Zafiyetleri_2026",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": "CVE-2026-142748 (NemesIIS) ve CVE-2026-105519 için PowerShell araç seti: IIS çalıştıran Windows Server filosunu 445/SMB üzerinden uzaktan ölçer, eksik yamayı kurar ve geride sömürü izi arar. Ölçemediği sunucuyu asla \"temiz\" yazmaz."
+      },
+      {
         "name": "RahilSahu/nemesiis-detector",
         "url": "https://github.com/RahilSahu/nemesiis-detector",
         "stars": 1,
@@ -1330,14 +1378,6 @@
         "forks": 0,
         "created_at": "2026-12-10",
         "desc": "nemesiis-cve-2026-142748 is a defensive IIS and .NET Framework patch auditor verifying System.Web.dll fixed builds, pending restarts, and w3wp.exe to vbc.exe Sigma alerts."
-      },
-      {
-        "name": "0xSebin/NemesIIS-PowerShell",
-        "url": "https://github.com/0xSebin/NemesIIS-PowerShell",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-12-10",
-        "desc": "PowerShell PoC for CVE-2026-142748 (NemesIIS) - pre-auth RCE on IIS/ASP.NET with 55 WinSxS payloads"
       },
       {
         "name": "ga85134/nemesiis-scanner",
@@ -1413,7 +1453,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-12T19:44:31+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -1486,7 +1526,7 @@
     "epss": 12.46,
     "epss_max": 12.46,
     "epss_up_diff": 0.0,
-    "percentile": 96.4,
+    "percentile": 96.5,
     "jvn": {
       "id": "JVNDB-2026-047339",
       "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)におけるEval インジェクションに関する脆弱性",
@@ -1505,7 +1545,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   },
   "CVE-2026-144435": {
     "cve_id": "CVE-2026-144435",
@@ -1654,7 +1694,7 @@
     "epss": 9.97,
     "epss_max": 9.97,
     "epss_up_diff": 0.0,
-    "percentile": 95.8,
+    "percentile": 95.9,
     "jvn": {
       "id": "JVNDB-2026-047371",
       "title": "シスコシステムズのAsyncOSにおけるEval インジェクションに関する脆弱性",
@@ -1673,7 +1713,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   },
   "CVE-2026-136858": {
     "cve_id": "CVE-2026-136858",
@@ -1845,7 +1885,7 @@
     "epss": 4.0,
     "epss_max": 4.0,
     "epss_up_diff": 0.0,
-    "percentile": 91.0,
+    "percentile": 91.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -1859,7 +1899,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   },
   "CVE-2026-0342": {
     "cve_id": "CVE-2026-0342",
@@ -2292,8 +2332,13 @@
     "epss_max": 1.61,
     "epss_up_diff": 0.0,
     "percentile": 77.2,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-047570",
+      "title": "Palo Alto NetworksのPAN-OS等の複数製品におけるデジタル署名の検証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047570.html",
+      "desc": "Palo Alto NetworksのPAN-OSソフトウェアのSAML認証機能における不適切な検証の脆弱性により、認証されていないユーザーが特別に細工されたSAMLレスポンスを送信することでサービス拒否（DoS）を引き起こしたり、ファイアウォールを経由して内部サービスに対して不正なリクエストを行うことが可能となります。この問題を繰り返し誘発すると、ファイアウォールが再起動してメンテナンスモードに入る場合があります。本問題はPAシリーズおよびVMシリーズのファイアウォール、ならびにPanorama（仮想およびMシリーズ）のPAN-OSソフトウェアに該当します。本脆弱性によるセキュリティリスクは、管理インターフェイスへのアクセス（https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1）およびUser-ID認証ポータル（キャプティブポータルとも呼ばれます：https://knowledgebase.paloaltonetworks.com/KCSArticleDetail）へのアクセスを信頼できる内部IPアドレスのみに制限して保護することで、部分的に軽減できます。Cloud NGFWは本脆弱性の影響を受けません。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook",
@@ -2305,7 +2350,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   },
   "CVE-2026-105519": {
     "cve_id": "CVE-2026-105519",
@@ -2326,7 +2371,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-10T19:17:29.320Z",
-      "date_updated": "2026-12-11T20:51:03.427Z",
+      "date_updated": "2026-12-12T17:16:32.875Z",
       "vectors": [
         {
           "source": "cna",
@@ -2383,20 +2428,28 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 9.48,
-    "epss_max": 9.48,
-    "epss_up_diff": 0.0,
-    "percentile": 95.7,
+    "epss": 55.47,
+    "epss_max": 55.47,
+    "epss_up_diff": 45.99,
+    "percentile": 99.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
       {
         "name": "dinosn/CVE-2026-105519",
         "url": "https://github.com/dinosn/CVE-2026-105519",
-        "stars": 16,
-        "forks": 10,
+        "stars": 22,
+        "forks": 12,
         "created_at": "2026-12-11",
         "desc": "CVE-2026-105519 PoC: IIS protected-source disclosure and conditional machineKey-to-ViewState RCE. Authorized testing only."
+      },
+      {
+        "name": "tc4dy/CVE-2026-105519-PoC-Exploit",
+        "url": "https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit",
+        "stars": 4,
+        "forks": 0,
+        "created_at": "2026-12-12",
+        "desc": "CVE-2026-105519 | IIS / ASP.NET Path Equivalence Access Control Bypass. Conditional ViewState RCE via machineKey disclosure, mass scan with SHA-256 verified prepatch/postpatch differential detection, protected source disclosure, split-brain canonicalization abuse, and single-target detection. Only authorized & educational security testing."
       },
       {
         "name": "hasankokk/NemesIISGuard",
@@ -2416,7 +2469,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-12T19:44:31+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -2570,10 +2623,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.33,
-    "epss_max": 2.33,
+    "epss": 4.62,
+    "epss_max": 4.62,
     "epss_up_diff": 0.0,
-    "percentile": 84.4,
+    "percentile": 92.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -2587,6 +2640,6 @@
       }
     ],
     "first_seen": "2026-12-12T19:44:31+09:00",
-    "last_updated": "2026-12-12T19:44:31+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   }
 }

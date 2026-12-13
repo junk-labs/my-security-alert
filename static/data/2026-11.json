@@ -694,10 +694,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 4.93,
-    "epss_max": 5.01,
-    "epss_up_diff": 0.0,
-    "percentile": 92.5,
+    "epss": 13.79,
+    "epss_max": 13.79,
+    "epss_up_diff": 8.86,
+    "percentile": 96.7,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -735,7 +735,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-11T08:28:19+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   },
   "CVE-2025-42884": {
     "cve_id": "CVE-2025-42884",
@@ -805,7 +805,7 @@
     "epss": 1.1,
     "epss_max": 1.1,
     "epss_up_diff": 0.0,
-    "percentile": 67.2,
+    "percentile": 67.3,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -819,7 +819,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -4460,7 +4460,7 @@
     "epss": 1.55,
     "epss_max": 1.55,
     "epss_up_diff": 0.0,
-    "percentile": 76.3,
+    "percentile": 76.4,
     "jvn": {
       "id": "JVNDB-2026-045252",
       "title": "Mitel Networks CorporationのMiCollabにおけるブラインド XPath インジェクションの脆弱性",
@@ -4470,7 +4470,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-13T12:15:44+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
