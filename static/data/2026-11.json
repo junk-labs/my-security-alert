@@ -101,7 +101,7 @@
     "epss": 1.12,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 67.7,
+    "percentile": 67.8,
     "jvn": {
       "id": "JVNDB-2026-044941",
       "title": "optimizelyのWeb Experimentationにおける重要な状態データの外部制御に関する脆弱性",
@@ -111,7 +111,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-14T07:11:47+09:00"
   },
   "CVE-2026-131914": {
     "cve_id": "CVE-2026-131914",
@@ -696,7 +696,7 @@
     },
     "epss": 13.79,
     "epss_max": 13.79,
-    "epss_up_diff": 8.86,
+    "epss_up_diff": 0.0,
     "percentile": 96.7,
     "jvn": null,
     "jvn_just_added": false,
