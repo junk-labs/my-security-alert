@@ -1367,7 +1367,7 @@
       {
         "name": "dinosn/axis-cve-2026-90436-lab-poc",
         "url": "https://github.com/dinosn/axis-cve-2026-90436-lab-poc",
-        "stars": 2,
+        "stars": 4,
         "forks": 0,
         "created_at": "2026-11-17",
         "desc": "CVE-2026-90436 Apache Axis 1.x SOAP-fault unsafe reflection: Docker lab + PoC. Unauthenticated class instantiation/static-init on stock Axis 1.4, fires on any URL incl. undeployed services; stock impact = file create/truncate + DNS oracle; RCE needs an app gadget (Spring CPAC)."
@@ -1379,10 +1379,18 @@
         "forks": 0,
         "created_at": "2026-11-10",
         "desc": "POC for CVE-2026-90436 - unauthenticated remote class instantiation in Apache Axis 1.x via SOAP fault exceptionName, bypassing configured auth handlers. EOL software, no fix exists."
+      },
+      {
+        "name": "evenomn/CVE-2026-90436",
+        "url": "https://github.com/evenomn/CVE-2026-90436",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-11-19",
+        "desc": ""
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-16T16:27:33+09:00"
   },
   "CVE-2026-115731": {
     "cve_id": "CVE-2026-115731",
