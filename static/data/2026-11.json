@@ -185,7 +185,7 @@
     "epss": 4.24,
     "epss_max": 4.29,
     "epss_up_diff": 0.0,
-    "percentile": 91.4,
+    "percentile": 91.5,
     "jvn": {
       "id": "JVNDB-2026-044981",
       "title": "blowdartのAntiCsrfにおける信頼できないデータのデシリアライゼーションに関する脆弱性",
@@ -204,7 +204,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-132165": {
     "cve_id": "CVE-2026-132165",
@@ -471,7 +471,7 @@
     "epss": 1.86,
     "epss_max": 1.86,
     "epss_up_diff": 0.0,
-    "percentile": 80.2,
+    "percentile": 80.3,
     "jvn": {
       "id": "JVNDB-2026-044980",
       "title": "n-ableのMailAssureにおけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -490,7 +490,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -893,7 +893,7 @@
     "epss": 2.7,
     "epss_max": 2.7,
     "epss_up_diff": 0.0,
-    "percentile": 86.6,
+    "percentile": 86.7,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -923,7 +923,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2024-10441": {
     "cve_id": "CVE-2024-10441",
@@ -1464,7 +1464,7 @@
         "CAPEC-242": "CAPEC-242 Code Injection"
       }
     },
-    "epss": 12.58,
+    "epss": 12.27,
     "epss_max": 12.84,
     "epss_up_diff": 0.0,
     "percentile": 96.4,
@@ -1486,7 +1486,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-114713": {
     "cve_id": "CVE-2026-114713",
@@ -3762,7 +3762,7 @@
     "epss": 1.82,
     "epss_max": 1.82,
     "epss_up_diff": 0.0,
-    "percentile": 79.8,
+    "percentile": 79.9,
     "jvn": {
       "id": "JVNDB-2026-045354",
       "title": "ジュニパーネットワークスのSession Smart Conductor (SSC)におけるOS コマンドインジェクションの脆弱性",
@@ -3781,7 +3781,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-133469": {
     "cve_id": "CVE-2026-133469",
@@ -4316,7 +4316,7 @@
     "epss": 0.9,
     "epss_max": 0.9,
     "epss_up_diff": 0.0,
-    "percentile": 61.4,
+    "percentile": 61.5,
     "jvn": {
       "id": "JVNDB-2026-045253",
       "title": "Mitel Networks CorporationのMiCollabにおける危険なタイプのファイルの無制限アップロードに関する脆弱性",
@@ -4326,7 +4326,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-12T19:44:31+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-133311": {
     "cve_id": "CVE-2026-133311",
@@ -4476,7 +4476,7 @@
     "epss": 1.55,
     "epss_max": 1.55,
     "epss_up_diff": 0.0,
-    "percentile": 76.3,
+    "percentile": 76.4,
     "jvn": {
       "id": "JVNDB-2026-045252",
       "title": "Mitel Networks CorporationのMiCollabにおけるブラインド XPath インジェクションの脆弱性",
@@ -4486,7 +4486,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
@@ -4684,7 +4684,7 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 40.19,
+    "epss": 39.69,
     "epss_max": 40.19,
     "epss_up_diff": 0.0,
     "percentile": 98.7,
@@ -4706,7 +4706,7 @@
       }
     ],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-07T11:02:33+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-129243": {
     "cve_id": "CVE-2026-129243",
@@ -4793,10 +4793,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 38.51,
+    "epss": 39.58,
     "epss_max": 71.19,
     "epss_up_diff": 0.0,
-    "percentile": 98.6,
+    "percentile": 98.7,
     "jvn": {
       "id": "JVNDB-2026-045618",
       "title": "Open Source Geospatial Foundationのgeoserverにおける不正な認証に関する脆弱性",
@@ -4806,7 +4806,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-136716": {
     "cve_id": "CVE-2026-136716",
@@ -4975,7 +4975,7 @@
     "epss": 0.92,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 61.9,
+    "percentile": 62.0,
     "jvn": {
       "id": "JVNDB-2026-045669",
       "title": "TYPO3 AssociationのTYPO3におけるエラーメッセージによる情報漏えいに関する脆弱性",
@@ -4985,7 +4985,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-61500": {
     "cve_id": "CVE-2026-61500",
@@ -5066,10 +5066,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 53.25,
-    "epss_max": 55.32,
+    "epss": 55.59,
+    "epss_max": 55.59,
     "epss_up_diff": 0.0,
-    "percentile": 99.0,
+    "percentile": 99.1,
     "jvn": {
       "id": "JVNDB-2026-045770",
       "title": "RejettoのHttp File Serverにおける暗号の脆弱な PRNG の使用に関する脆弱性",
@@ -5096,6 +5096,6 @@
       }
     ],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   }
 }

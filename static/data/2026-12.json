@@ -223,10 +223,10 @@
         "CAPEC-180": "CAPEC-180 Exploiting Incorrectly Configured Access Control Security Levels"
       }
     },
-    "epss": 32.44,
-    "epss_max": 32.44,
+    "epss": 37.15,
+    "epss_max": 37.15,
     "epss_up_diff": 0.0,
-    "percentile": 98.4,
+    "percentile": 98.6,
     "jvn": {
       "id": "JVNDB-2026-046624",
       "title": "Ping IdentityのPingIDMにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性",
@@ -245,7 +245,7 @@
       }
     ],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-09T07:37:15+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-80326": {
     "cve_id": "CVE-2026-80326",
@@ -319,7 +319,7 @@
     "epss": 2.53,
     "epss_max": 2.53,
     "epss_up_diff": 0.0,
-    "percentile": 85.6,
+    "percentile": 85.7,
     "jvn": {
       "id": "JVNDB-2026-046623",
       "title": "Ping IdentityのPingIDMにおけるパーミッションの不適切な保持に関する脆弱性",
@@ -329,7 +329,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-145693": {
     "cve_id": "CVE-2026-145693",
@@ -393,10 +393,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 23.79,
-    "epss_max": 23.79,
-    "epss_up_diff": 0.0,
-    "percentile": 97.9,
+    "epss": 30.28,
+    "epss_max": 30.28,
+    "epss_up_diff": 6.49,
+    "percentile": 98.3,
     "jvn": {
       "id": "JVNDB-2026-046786",
       "title": "マイクロソフトのMicrosoft Exchange Server等の複数製品におけるクロスサイトスクリプティングの脆弱性",
@@ -423,7 +423,7 @@
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-16T16:27:33+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-23871": {
     "cve_id": "CVE-2026-23871",
@@ -675,10 +675,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.66,
-    "epss_max": 0.66,
+    "epss": 0.67,
+    "epss_max": 0.67,
     "epss_up_diff": 0.0,
-    "percentile": 53.4,
+    "percentile": 53.6,
     "jvn": {
       "id": "JVNDB-2026-023098",
       "title": "LinuxのLinux Kernelにおける複数の脆弱性",
@@ -705,7 +705,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-142748": {
     "cve_id": "CVE-2026-142748",
@@ -806,31 +806,31 @@
       {
         "name": "AabyssZG/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-        "stars": 315,
-        "forks": 137,
+        "stars": 319,
+        "forks": 139,
         "created_at": "2026-12-09",
         "desc": "NemesIIS-CVE-2026-142748-Exploit"
       },
       {
         "name": "dinosn/CVE-2026-142748",
         "url": "https://github.com/dinosn/CVE-2026-142748",
-        "stars": 226,
-        "forks": 83,
+        "stars": 233,
+        "forks": 87,
         "created_at": "2026-12-09",
         "desc": "PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:<hostname>. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only."
       },
       {
         "name": "ynsmroztas/IISniper",
         "url": "https://github.com/ynsmroztas/IISniper",
-        "stars": 191,
-        "forks": 48,
+        "stars": 197,
+        "forks": 54,
         "created_at": "2026-12-09",
         "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
       },
       {
         "name": "cssxn/CVE-2026-142748",
         "url": "https://github.com/cssxn/CVE-2026-142748",
-        "stars": 182,
+        "stars": 184,
         "forks": 63,
         "created_at": "2026-12-09",
         "desc": ""
@@ -838,7 +838,7 @@
       {
         "name": "bdziyi/CVE-2026-142748",
         "url": "https://github.com/bdziyi/CVE-2026-142748",
-        "stars": 115,
+        "stars": 118,
         "forks": 89,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-142748 (NemesIIS) 单文件利用工具：35 条 WinSxS 载体路径、检测/命令执行/反弹 shell，仅标准库"
@@ -846,7 +846,7 @@
       {
         "name": "offseq/nemesiis-check",
         "url": "https://github.com/offseq/nemesiis-check",
-        "stars": 89,
+        "stars": 93,
         "forks": 25,
         "created_at": "2026-12-08",
         "desc": "NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries."
@@ -854,15 +854,15 @@
       {
         "name": "dr34mhacks/NemesIIS-CVE-2026-142748-POC",
         "url": "https://github.com/dr34mhacks/NemesIIS-CVE-2026-142748-POC",
-        "stars": 72,
-        "forks": 27,
+        "stars": 75,
+        "forks": 28,
         "created_at": "2026-12-11",
         "desc": "Working CVE-2026-142748 exploit - Pre-auth RCE in IIS/ASP.NET. WAF bypass, batch scanning, interactive shell. Drops you straight into IIS AppPool."
       },
       {
         "name": "axoncs/IIS2heal",
         "url": "https://github.com/axoncs/IIS2heal",
-        "stars": 72,
+        "stars": 74,
         "forks": 18,
         "created_at": "2026-12-10",
         "desc": "Check and fix NemesIIS (CVE-2026-142748), IIS2Bleed (CVE-2026-145705) and the IIS access bypass (CVE-2026-105519) on Windows Server 2016-2025, then rotate ASP.NET machine keys"
@@ -870,34 +870,34 @@
       {
         "name": "Lulztigre/nemesiis-CVE-2026-142748",
         "url": "https://github.com/Lulztigre/nemesiis-CVE-2026-142748",
-        "stars": 45,
-        "forks": 11,
+        "stars": 47,
+        "forks": 12,
         "created_at": "2026-12-11",
         "desc": "Microsoft IIS pre-auth RCE"
       },
       {
         "name": "stevenyu113228/nemesiis-cve-2026-142748",
         "url": "https://github.com/stevenyu113228/nemesiis-cve-2026-142748",
-        "stars": 40,
+        "stars": 42,
         "forks": 19,
         "created_at": "2026-12-09",
         "desc": "NemesIIS (CVE-2026-142748) — pre-auth RCE in IIS + ASP.NET Framework: reproduction and reflected-RCE PoC"
       },
       {
+        "name": "BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
+        "url": "https://github.com/BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
+        "stars": 29,
+        "forks": 10,
+        "created_at": "2026-12-09",
+        "desc": "Detection, hunting & triage kit for CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) the unauthenticated ASP.NET/IIS RCE and CVE-2026-105519. Suricata/ModSecurity, Sigma, Sentinel+Splunk, a stdlib IIS-log scanner, and a .NET patch checker"
+      },
+      {
         "name": "cleverg0d/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/cleverg0d/NemesIIS-CVE-2026-142748",
-        "stars": 28,
+        "stars": 29,
         "forks": 10,
         "created_at": "2026-12-09",
         "desc": "Interactive PoC for IIS (CVE-2026-142748)"
-      },
-      {
-        "name": "BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
-        "url": "https://github.com/BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
-        "stars": 28,
-        "forks": 9,
-        "created_at": "2026-12-09",
-        "desc": "Detection, hunting & triage kit for CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) the unauthenticated ASP.NET/IIS RCE and CVE-2026-105519. Suricata/ModSecurity, Sigma, Sentinel+Splunk, a stdlib IIS-log scanner, and a .NET patch checker"
       },
       {
         "name": "mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
@@ -910,23 +910,23 @@
       {
         "name": "YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
         "url": "https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
-        "stars": 22,
-        "forks": 3,
+        "stars": 23,
+        "forks": 6,
         "created_at": "2026-12-10",
         "desc": "CVE-2026-142748 图形化利用工具 · Windows IIS + ASP.NET Framework 编译期注入 / GUI exploitation tool for CVE-2026-142748: Windows IIS + ASP.NET Framework compile-time injection"
       },
       {
         "name": "valystrum/Valystrum-NemesIIS-Hunt",
         "url": "https://github.com/valystrum/Valystrum-NemesIIS-Hunt",
-        "stars": 19,
-        "forks": 2,
+        "stars": 22,
+        "forks": 3,
         "created_at": "2026-12-10",
         "desc": "Read-only PowerShell hunt script for CVE-2026-142748 \"NemesIIS\", the pre-auth RCE in classic ASP.NET on IIS. It checks Windows servers for exploitation, persistence, web shells and stolen machine keys, and writes a CSV report."
       },
       {
         "name": "dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025",
         "url": "https://github.com/dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025",
-        "stars": 12,
+        "stars": 13,
         "forks": 0,
         "created_at": "2026-12-11",
         "desc": "Windows Server 2012 でも利用可能な 暫定緊急パッチ「NemesIIS Guard」Windows IIS CVE-2026-142748 (NemesIIS) 脆弱性研究・対処"
@@ -940,20 +940,36 @@
         "desc": "CVE-2026-142748 | NemesIIS Pwn - IIS + ASP.NET Framework Pre-Auth RCE Scanner & Exploit | CVSS 9.8 | Shodan/Censys Recon"
       },
       {
+        "name": "Hann1bl3L3ct3r/NemesIIS",
+        "url": "https://github.com/Hann1bl3L3ct3r/NemesIIS",
+        "stars": 10,
+        "forks": 2,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS) proof of concept."
+      },
+      {
         "name": "cuiwenyuan/DotNet.NemesIIS.Hot.Fix",
         "url": "https://github.com/cuiwenyuan/DotNet.NemesIIS.Hot.Fix",
-        "stars": 9,
+        "stars": 10,
         "forks": 1,
         "created_at": "2026-12-13",
         "desc": "针对 CVE-2026-142748（NemesIIS） 的 Windows 服务器免安装检测与修复工具。"
       },
       {
-        "name": "Hann1bl3L3ct3r/NemesIIS",
-        "url": "https://github.com/Hann1bl3L3ct3r/NemesIIS",
+        "name": "Ta0ing/EMN_NemesIIS",
+        "url": "https://github.com/Ta0ing/EMN_NemesIIS",
         "stars": 9,
         "forks": 1,
-        "created_at": "2026-12-09",
-        "desc": "CVE-2026-142748 (NemesIIS) proof of concept."
+        "created_at": "2026-12-10",
+        "desc": "易网管智能检测：NemesII(CVE-2026-142748)"
+      },
+      {
+        "name": "NCBrady/NemesIIS",
+        "url": "https://github.com/NCBrady/NemesIIS",
+        "stars": 8,
+        "forks": 4,
+        "created_at": "2026-12-13",
+        "desc": "Read-only PowerShell UI for NemesIIS CVE-2026-142748 evidence collection on SCCM primary servers and distribution points hosting IIS. By Niall Brady."
       },
       {
         "name": "materaj2/CVE-2026-142748-scanner",
@@ -972,28 +988,12 @@
         "desc": "CVE-2026-142748 (NemesIIS): reverse shell variant of the PoC, made for a Hack The Box lab machine that runs Windows Server 2025. Private, lab use only."
       },
       {
-        "name": "Ta0ing/EMN_NemesIIS",
-        "url": "https://github.com/Ta0ing/EMN_NemesIIS",
-        "stars": 8,
-        "forks": 1,
-        "created_at": "2026-12-10",
-        "desc": "易网管智能检测：NemesII(CVE-2026-142748)"
-      },
-      {
         "name": "Dface1221/NemesIIS-sniper",
         "url": "https://github.com/Dface1221/NemesIIS-sniper",
         "stars": 8,
         "forks": 0,
         "created_at": "2026-12-10",
         "desc": "Research harness for CVE-2026-142748 — unauthenticated RCE in IIS + ASP.NET Framework. Detects vulnerable hosts, runs commands via direct or staged strategies, and includes an interactive console. For authorized security testing only."
-      },
-      {
-        "name": "NCBrady/NemesIIS",
-        "url": "https://github.com/NCBrady/NemesIIS",
-        "stars": 7,
-        "forks": 4,
-        "created_at": "2026-12-13",
-        "desc": "Read-only PowerShell UI for NemesIIS CVE-2026-142748 evidence collection on SCCM primary servers and distribution points hosting IIS. By Niall Brady."
       },
       {
         "name": "mverschu/CVE-2026-142748",
@@ -1018,6 +1018,14 @@
         "forks": 1,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-142748 (NemesIIS): full lab-journey write-up, PoC chain analysis, and FortiGate/FortiWeb defensive signatures. Own-lab research."
+      },
+      {
+        "name": "AustinTechnology/nemesiis-fleet-check",
+        "url": "https://github.com/AustinTechnology/nemesiis-fleet-check",
+        "stars": 5,
+        "forks": 2,
+        "created_at": "2026-12-10",
+        "desc": "Read-only PowerShell check for NemesIIS (CVE-2026-142748): patch status and compromise triage for IIS servers, built for RMM fleets"
       },
       {
         "name": "13337356453/CVE-2026-142748",
@@ -1108,14 +1116,6 @@
         "desc": "NemesIIS CVE-2026-142748 ultimate exploit — 集成 dinosn/AabyssZG/bdziyi/cssxn/stevenyu/mainaamos/iis2shell/capyplivl 优点"
       },
       {
-        "name": "AustinTechnology/nemesiis-fleet-check",
-        "url": "https://github.com/AustinTechnology/nemesiis-fleet-check",
-        "stars": 3,
-        "forks": 2,
-        "created_at": "2026-12-10",
-        "desc": "Read-only PowerShell check for NemesIIS (CVE-2026-142748): patch status and compromise triage for IIS servers, built for RMM fleets"
-      },
-      {
         "name": "grisutheguru/nemesiis-iocs",
         "url": "https://github.com/grisutheguru/nemesiis-iocs",
         "stars": 3,
@@ -1138,6 +1138,14 @@
         "forks": 3,
         "created_at": "2026-12-09",
         "desc": ""
+      },
+      {
+        "name": "hazartaspinar/IIS-Exploit-Pack",
+        "url": "https://github.com/hazartaspinar/IIS-Exploit-Pack",
+        "stars": 2,
+        "forks": 2,
+        "created_at": "2026-12-11",
+        "desc": "Multi-CVE IIS/ASP.NET exploit toolkit — CVE-2026-142748 (NemesIIS), CVE-2026-105519 (IIS Bypass), CVE-2026-145705 (IIS2Bleed)"
       },
       {
         "name": "lubansec/CVE-2026-142748_GUI",
@@ -1202,6 +1210,22 @@
         "forks": 1,
         "created_at": "2026-12-08",
         "desc": "FortiGate custom IPS signatures and deployment guide for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (iis2bleed)"
+      },
+      {
+        "name": "L33t33L/nemesiis-autohunt",
+        "url": "https://github.com/L33t33L/nemesiis-autohunt",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-15",
+        "desc": "Self-propagating CVE-2026-142748 IIS cryptomining worm: analysis, IOCs, YARA/Sigma/Suricata, samples"
+      },
+      {
+        "name": "AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage",
+        "url": "https://github.com/AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-14",
+        "desc": "A PowerShell-based exposure assessment and compromise triage tool for CVE-2026-142748 (NemesIIS)."
       },
       {
         "name": "zeallag/NemesIISChecker",
@@ -1300,14 +1324,6 @@
         "desc": "Fleet verifier for CVE-2026-142748 (NemesIIS): pre-auth ASP.NET/IIS RCE. One ordered CSV row per listener."
       },
       {
-        "name": "hazartaspinar/IIS-Exploit-Pack",
-        "url": "https://github.com/hazartaspinar/IIS-Exploit-Pack",
-        "stars": 1,
-        "forks": 1,
-        "created_at": "2026-12-11",
-        "desc": "Multi-CVE IIS/ASP.NET exploit toolkit — CVE-2026-142748 (NemesIIS), CVE-2026-105519 (IIS Bypass), CVE-2026-145705 (IIS2Bleed)"
-      },
-      {
         "name": "OrnisLab/iis-advisories",
         "url": "https://github.com/OrnisLab/iis-advisories",
         "stars": 1,
@@ -1340,6 +1356,14 @@
         "desc": "NemesIIS RCE 漏洞（CVE-2026-142748）PoC，Go 实现，仅限授权安全测试"
       },
       {
+        "name": "emnsec/emn-iis-threat-scanner",
+        "url": "https://github.com/emnsec/emn-iis-threat-scanner",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-15",
+        "desc": "Free, read-only PowerShell scanner and dashboard for NemesIIS (CVE-2026-142748), IIS2Bleed (CVE-2026-145705) and CVE-2026-105519"
+      },
+      {
         "name": "L33t33L/NemesIIS-CVE-2026-142748-Honeypot",
         "url": "https://github.com/L33t33L/NemesIIS-CVE-2026-142748-Honeypot",
         "stars": 1,
@@ -1348,12 +1372,12 @@
         "desc": ""
       },
       {
-        "name": "AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage",
-        "url": "https://github.com/AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage",
+        "name": "SamsonCyber/nemesiis-ir-suite",
+        "url": "https://github.com/SamsonCyber/nemesiis-ir-suite",
         "stars": 1,
         "forks": 0,
         "created_at": "2026-12-14",
-        "desc": "A PowerShell-based exposure assessment and compromise triage tool for CVE-2026-142748 (NemesIIS)."
+        "desc": "Modular PowerShell triage, evidence acquisition, remediation, Defender XDR KQL library, and unified threat intel for NemesIIS (CVE-2026-142748), CVE-2026-105519, and IIS2Bleed (CVE-2026-145705)"
       },
       {
         "name": "pseudosu/nemesiis-iocs",
@@ -1653,7 +1677,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-16T16:27:33+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -2546,10 +2570,10 @@
         "CAPEC-153": "CAPEC-153 Input Data Manipulation"
       }
     },
-    "epss": 1.61,
-    "epss_max": 1.61,
+    "epss": 4.32,
+    "epss_max": 4.32,
     "epss_up_diff": 0.0,
-    "percentile": 77.1,
+    "percentile": 91.6,
     "jvn": {
       "id": "JVNDB-2026-047570",
       "title": "Palo Alto NetworksのPAN-OS等の複数製品におけるデジタル署名の検証に関する脆弱性",
@@ -2568,7 +2592,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-105519": {
     "cve_id": "CVE-2026-105519",
@@ -2646,10 +2670,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 87.94,
-    "epss_max": 87.94,
-    "epss_up_diff": 0.0,
-    "percentile": 99.8,
+    "epss": 95.76,
+    "epss_max": 95.76,
+    "epss_up_diff": 7.82,
+    "percentile": 99.9,
     "jvn": {
       "id": "JVNDB-2026-047925",
       "title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるパスの等価性の不適切な解決に関する脆弱性",
@@ -2661,8 +2685,8 @@
       {
         "name": "dinosn/CVE-2026-105519",
         "url": "https://github.com/dinosn/CVE-2026-105519",
-        "stars": 26,
-        "forks": 15,
+        "stars": 27,
+        "forks": 16,
         "created_at": "2026-12-11",
         "desc": "CVE-2026-105519 PoC: IIS protected-source disclosure and conditional machineKey-to-ViewState RCE. Authorized testing only."
       },
@@ -2677,7 +2701,7 @@
       {
         "name": "hasankokk/NemesIISGuard",
         "url": "https://github.com/hasankokk/NemesIISGuard",
-        "stars": 2,
+        "stars": 3,
         "forks": 0,
         "created_at": "2026-12-11",
         "desc": "CVE-2026-105519  CVE-2026-142748(NemesIIS)"
@@ -2699,6 +2723,14 @@
         "desc": "cve-2026-105519 provides a defensive Microsoft IIS path-equivalence patch verifier, out-of-band KB matrix, ASP.NET web.config auditor, and Azure WAF mitigation templates."
       },
       {
+        "name": "valystrum/Valystrum-CVE-2026-105519-Hunt",
+        "url": "https://github.com/valystrum/Valystrum-CVE-2026-105519-Hunt",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-11",
+        "desc": "Read-only PowerShell exposure check and hunt script for CVE-2026-105519, the IIS path-equivalence flaw that lets a crafted request walk past ASP.NET Forms-auth access rules. It checks Windows servers for the patch, the vulnerable configuration, the bypass in IIS logs, Defender detections and what a bypass led to, and writes a CSV report."
+      },
+      {
         "name": "rafaelscheel/CVE-2026-105519-checker",
         "url": "https://github.com/rafaelscheel/CVE-2026-105519-checker",
         "stars": 0,
@@ -2708,7 +2740,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-16T16:27:33+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -2862,17 +2894,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 4.78,
-    "epss_max": 4.78,
-    "epss_up_diff": 0.0,
-    "percentile": 92.3,
+    "epss": 56.38,
+    "epss_max": 56.38,
+    "epss_up_diff": 51.6,
+    "percentile": 99.1,
     "jvn": {
       "id": "JVNDB-2026-048106",
       "title": "vitejs等の複数ベンダの製品におけるエンコードおよびエスケープに関する脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048106.html",
       "desc": "ViteはJavaScript向けのフロントエンドツーリングフレームワークです。Viteのバージョン4.0.0から6.4.6、7.3.8、8.1.7、8.2.5、および8.3.7まで、ならびにvite-plusの1.5.1以前のバージョンにおいて、ネットワークに公開された開発サーバーは、要求に由来するモジュール識別子を__vite-browser-external:＜suffix＞および__vite-optional-peer-dep:＜suffix＞という仮想モジュールから信頼された生成済みJavaScriptにエスケープせずに埋め込んでいます。遠隔の認証されていない攻撃者は、サーバーのfsモジュールの許可リストに外部ファイルを追加するインポートを注入できます。さらに、新しいWorkerやimport.meta.globの処理を通じてサーバーサイドで評価が行われるため、ローカルファイルの情報漏えいおよび開発サーバープロセス内での任意コード実行を引き起こす可能性があります。この問題はViteの6.4.6、7.3.8、8.1.7、8.2.5、および8.3.7、ならびにvite-plusの1.5.1で修正されています。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "radvansec/CVE-2026-140097",
@@ -2892,7 +2924,7 @@
       }
     ],
     "first_seen": "2026-12-12T19:44:31+09:00",
-    "last_updated": "2026-12-16T16:27:33+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-142119": {
     "cve_id": "CVE-2026-142119",
@@ -2963,12 +2995,17 @@
       ],
       "capec": {}
     },
-    "epss": 5.86,
-    "epss_max": 5.86,
-    "epss_up_diff": 0.0,
-    "percentile": 93.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "epss": 26.46,
+    "epss_max": 26.46,
+    "epss_up_diff": 20.6,
+    "percentile": 98.1,
+    "jvn": {
+      "id": "JVNDB-2026-048251",
+      "title": "ONLYOFFICEのonlyofficeにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048251.html",
+      "desc": "Mono 上で動作する ONLYOFFICE Workspace バージョン 12.8 以下には、影響を受ける認証ページの ViewState データの整合性を検証しない問題があります。認証されていないリモート攻撃者は、この弱点を悪用して ONLYOFFICE サービスアカウントの権限で任意のコマンドを実行することが可能です。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "himfatihoner/CVE-2026-142119",
@@ -2980,7 +3017,7 @@
       }
     ],
     "first_seen": "2026-12-16T16:27:33+09:00",
-    "last_updated": "2026-12-16T16:27:33+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
   },
   "CVE-2026-123903": {
     "cve_id": "CVE-2026-123903",
@@ -3050,12 +3087,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 20.71,
-    "epss_max": 20.71,
-    "epss_up_diff": 0.0,
-    "percentile": 97.6,
-    "jvn": null,
-    "jvn_just_added": false,
+    "epss": 85.24,
+    "epss_max": 85.24,
+    "epss_up_diff": 64.53,
+    "percentile": 99.7,
+    "jvn": {
+      "id": "JVNDB-2026-048252",
+      "title": "VMwareのVMware Cloud Foundation等の複数製品における認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048252.html",
+      "desc": "VMware vCenter は VMware Directory Service に認証バイパスの脆弱性を含んでいます。Broadcom はこの問題の深刻度を最大のCVSSv3基本スコア9.8の重大（Critical）範囲と評価しています。影響を受けるバージョンは以下のとおりです。VMware vCenter Server 9.1.x.x は 9.1.2 で修正されています。VMware vCenter Server 9.0.x.x は 9.0.2.0300 で修正されています。VMware vCenter Server 8.0 は 8.0 U3m で修正されています。VMware Cloud Foundation 5.x は 5.2.5 で修正されています。VMware Telco Cloud Platform 3.0 は KB463501 で修正されています。VMware Telco Cloud Platform 4.x は KB463501 で修正されています。VMware Telco Cloud Platform 5.0.x は KB463501 で修正されています。VMware Telco Cloud Platform 5.1.x は KB463501 で修正されています。VMware Telco Cloud Platform 5.2 は KB463501 で修正されています。VMware Telco Cloud Infrastructure 3.0 は KB463501 で修正されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "dinosn/CVE-2026-123903",
@@ -3075,6 +3117,2913 @@
       }
     ],
     "first_seen": "2026-12-16T16:27:33+09:00",
-    "last_updated": "2026-12-16T16:27:33+09:00"
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2022-32793": {
+    "cve_id": "CVE-2022-32793",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "vulnerability_name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://support.apple.com/en-us/HT213345 ; https://support.apple.com/en-us/HT213340 ; https://support.apple.com/en-us/HT213342 ; https://support.apple.com/en-us/HT213346 ; https://support.apple.com/kb/HT213446 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+    "cvss_score": 7.5,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-787"
+    ],
+    "cve_details": {
+      "assigner": "apple",
+      "date_published": "2022-08-24T00:00:00.000Z",
+      "date_updated": "2026-12-16T18:40:47.750Z",
+      "vectors": [
+        {
+          "source": "adp",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "score": 7.5
+        }
+      ],
+      "affected": [
+        "Apple macOS (`unspecified 〜 < 12.5`)",
+        "Apple tvOS (`unspecified 〜 < 15.6`)",
+        "Apple watchOS (`unspecified 〜 < 8.7`)",
+        "Apple watchOS (`unspecified 〜 < 15.6`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:*` (< 15.6)",
+        "`cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:*` (< 15.6)",
+        "`cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:*` (>= 12.0, < 12.5)",
+        "`cpe:2.3:o:apple:tvos:*:*:*:*:*:*:*:*` (< 15.6)",
+        "`cpe:2.3:o:apple:watchos:*:*:*:*:*:*:*:*` (< 8.7)",
+        "`cpe:2.3:o:fedoraproject:fedora:35:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:fedoraproject:fedora:36:*:*:*:*:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-787": "Out-of-bounds Write"
+      },
+      "references": [
+        {
+          "url": "https://support.apple.com/en-us/HT213345",
+          "tags": []
+        },
+        {
+          "url": "https://support.apple.com/en-us/HT213340",
+          "tags": []
+        },
+        {
+          "url": "https://support.apple.com/en-us/HT213342",
+          "tags": []
+        },
+        {
+          "url": "https://support.apple.com/en-us/HT213346",
+          "tags": []
+        },
+        {
+          "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/7SETAAXEPGNBMYKTUDFEZHS5LGSQ64QL/",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YKJGV2EXVMYQW3OAJNI4WUTKKVMD2YYK/",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://support.apple.com/kb/HT213446",
+          "tags": []
+        },
+        {
+          "url": "https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-32793",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.19,
+    "epss_max": 1.19,
+    "epss_up_diff": 0.0,
+    "percentile": 69.4,
+    "jvn": {
+      "id": "JVNDB-2022-017283",
+      "title": "アップルの iPadOS 他複数ベンダの製品における境界外書き込みに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2022/JVNDB-2022-017283.html",
+      "desc": "アップルの iPadOS 他複数ベンダの製品には、境界外書き込みに関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2022-26771": {
+    "cve_id": "CVE-2022-26771",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "vulnerability_name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://support.apple.com/en-us/HT213258 ; https://support.apple.com/en-us/HT213253 ; https://support.apple.com/en-us/HT213254 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+    "cvss_score": 8.4,
+    "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-787"
+    ],
+    "cve_details": {
+      "assigner": "apple",
+      "date_published": "2022-05-26T19:26:34.000Z",
+      "date_updated": "2026-12-16T18:40:47.900Z",
+      "vectors": [
+        {
+          "source": "adp",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 8.4
+        }
+      ],
+      "affected": [
+        "Apple watchOS (`unspecified 〜 < 8.6`)",
+        "Apple watchOS (`unspecified 〜 < 15.5`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:*` (< 15.5)",
+        "`cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:*` (< 15.5)",
+        "`cpe:2.3:o:apple:tvos:*:*:*:*:*:*:*:*` (< 15.5)",
+        "`cpe:2.3:o:apple:watchos:*:*:*:*:*:*:*:*` (< 8.6)"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-787": "Out-of-bounds Write"
+      },
+      "references": [
+        {
+          "url": "https://support.apple.com/en-us/HT213258",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://support.apple.com/en-us/HT213253",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://support.apple.com/en-us/HT213254",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.1,
+    "epss_max": 1.1,
+    "epss_up_diff": 0.0,
+    "percentile": 67.3,
+    "jvn": {
+      "id": "JVNDB-2022-011250",
+      "title": "複数の Apple 製品における境界外書き込みに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2022/JVNDB-2022-011250.html",
+      "desc": "複数の Apple 製品には、境界外書き込みに関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2024-3157": {
+    "cve_id": "CVE-2024-3157",
+    "vendor": "Google",
+    "product": "Chromium",
+    "vulnerability_name": "Google Chromium Out-of-Bounds Write Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html ; https://issues.chromium.org/issues/331237485 ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/ ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/ ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+    "cvss_score": 8.3,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-787"
+    ],
+    "cve_details": {
+      "assigner": "Chrome",
+      "date_published": "2024-04-10T18:41:38.145Z",
+      "date_updated": "2026-12-16T18:40:48.044Z",
+      "vectors": [
+        {
+          "source": "adp",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "score": 8.3
+        }
+      ],
+      "affected": [
+        "Google Chrome (`123.0.6312.122 〜 < 123.0.6312.122`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*` (< 123.0.6312.122)",
+        "`cpe:2.3:o:fedoraproject:fedora:38:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:fedoraproject:fedora:39:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:fedoraproject:fedora:40:*:*:*:*:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-787": "Out-of-bounds Write"
+      },
+      "references": [
+        {
+          "url": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html",
+          "tags": []
+        },
+        {
+          "url": "https://issues.chromium.org/issues/331237485",
+          "tags": []
+        },
+        {
+          "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NDHNEFD76ORM7WBWAEZT6HSYDMZVIED4/",
+          "tags": []
+        },
+        {
+          "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/",
+          "tags": []
+        },
+        {
+          "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)"
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.85,
+    "epss_max": 0.85,
+    "epss_up_diff": 0.0,
+    "percentile": 59.8,
+    "jvn": {
+      "id": "JVNDB-2024-015257",
+      "title": "Google の Google Chrome 等複数ベンダの製品における境界外書き込みに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-015257.html",
+      "desc": "Google の Google Chrome 等複数ベンダの製品には、境界外書き込みに関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2026-120017": {
+    "cve_id": "CVE-2026-120017",
+    "vendor": "SAP",
+    "product": "NetWeaver AS ABAP and ABAP Platform",
+    "vulnerability_name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://me.sap.com/notes/3849308 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+    "cvss_score": 10,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-347"
+    ],
+    "cve_details": {
+      "assigner": "sap",
+      "date_published": "2026-11-10T00:43:09.084Z",
+      "date_updated": "2026-12-16T18:40:48.186Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "score": 10
+        }
+      ],
+      "affected": [
+        "SAP_SE SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider) (`SAP_BASIS 702, SAP_BASIS 731, SAP_BASIS 740, SAP_BASIS 750, SAP_BASIS 751, SAP_BASIS 752, SAP_BASIS 753, SAP_BASIS 754, SAP_BASIS 755, SAP_BASIS 756, SAP_BASIS 757, SAP_BASIS 758, SAP_BASIS 816, SAP_BASIS 920, SAP_BASIS 921, SAP_BASIS 922`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-347": "Improper Verification of Cryptographic Signature"
+      },
+      "references": [
+        {
+          "url": "https://me.sap.com/notes/3849308",
+          "tags": []
+        },
+        {
+          "url": "https://url.sap/sapsecuritypatchday",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.44,
+    "epss_max": 0.44,
+    "epss_up_diff": 0.0,
+    "percentile": 39.9,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2025-29927": {
+    "cve_id": "CVE-2025-29927",
+    "vendor": "Vercel",
+    "product": "Next.js",
+    "vulnerability_name": "Vercel Next.js Improper Authorization Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+    "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "notes": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+    "cvss_score": 9.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-285"
+    ],
+    "cve_details": {
+      "assigner": "GitHub_M",
+      "date_published": "2025-03-21T14:34:49.570Z",
+      "date_updated": "2026-12-16T18:40:48.326Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "score": 9.1
+        }
+      ],
+      "affected": [
+        "vercel next.js (`>= 11.1.4, < 12.3.5, >= 14.0.0, < 14.2.25, >= 15.0.0, < 15.2.3, >= 13.0.0, < 13.5.9`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:vercel:next.js:*:*:*:*:*:node.js:*:*` (>= 11.1.4, < 12.3.5)",
+        "`cpe:2.3:a:vercel:next.js:*:*:*:*:*:node.js:*:*` (>= 13.0.0, < 13.5.9)",
+        "`cpe:2.3:a:vercel:next.js:*:*:*:*:*:node.js:*:*` (>= 14.0.0, < 14.2.25)",
+        "`cpe:2.3:a:vercel:next.js:*:*:*:*:*:node.js:*:*` (>= 15.0.0, < 15.2.3)"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-285": "Improper Authorization"
+      },
+      "references": [
+        {
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://github.com/vercel/next.js/commit/52a078da3884efe6501613c7834a3d02a91676d2",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/vercel/next.js/commit/5fd3ae8f8542677c6294f32d18022731eab6fe48",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/vercel/next.js/releases/tag/v12.3.5",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/vercel/next.js/releases/tag/v13.5.9",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927",
+          "tags": [
+            "government-resource"
+          ]
+        },
+        {
+          "url": "http://www.openwall.com/lists/oss-security/2025/03/23/3",
+          "tags": []
+        },
+        {
+          "url": "http://www.openwall.com/lists/oss-security/2025/03/23/4",
+          "tags": []
+        },
+        {
+          "url": "https://security.netapp.com/advisory/ntap-20250328-0002/",
+          "tags": []
+        }
+      ],
+      "cve_desc": {
+        "en": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 99.22,
+    "epss_max": 99.22,
+    "epss_up_diff": 0.0,
+    "percentile": 99.9,
+    "jvn": {
+      "id": "JVNDB-2025-013743",
+      "title": "Vercel, Inc. (旧 Zeit, Inc.) の Node.js 用 Next.js における不正な認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-013743.html",
+      "desc": "Vercel, Inc. (旧 Zeit, Inc.) の Node.js 用 Next.js には、不正な認証に関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [
+      {
+        "name": "aydinnyunus/CVE-2025-29927",
+        "url": "https://github.com/aydinnyunus/CVE-2025-29927",
+        "stars": 103,
+        "forks": 28,
+        "created_at": "2025-03-23",
+        "desc": "CVE-2025-29927 Proof of Concept"
+      },
+      {
+        "name": "AnonKryptiQuz/NextSploit",
+        "url": "https://github.com/AnonKryptiQuz/NextSploit",
+        "stars": 94,
+        "forks": 18,
+        "created_at": "2025-03-28",
+        "desc": "NextSploit is a command-line tool designed to detect and exploit CVE-2025-29927, a security flaw in Next.js"
+      },
+      {
+        "name": "websecnl/CVE-2025-29927-PoC-Exploit",
+        "url": "https://github.com/websecnl/CVE-2025-29927-PoC-Exploit",
+        "stars": 20,
+        "forks": 4,
+        "created_at": "2025-03-23",
+        "desc": "Proof-of-Concept for Authorization Bypass in Next.js Middleware"
+      },
+      {
+        "name": "6mile/nextjs-CVE-2025-29927",
+        "url": "https://github.com/6mile/nextjs-CVE-2025-29927",
+        "stars": 19,
+        "forks": 3,
+        "created_at": "2025-03-23",
+        "desc": "A Nuclei template to detect CVE-2025-29927 the Next.js authentication bypass vulnerability"
+      },
+      {
+        "name": "UNICORDev/exploit-CVE-2025-29927",
+        "url": "https://github.com/UNICORDev/exploit-CVE-2025-29927",
+        "stars": 15,
+        "forks": 2,
+        "created_at": "2025-04-14",
+        "desc": "Exploit for CVE-2025-29927 (Next.js) - Authorization Bypass"
+      },
+      {
+        "name": "azu/nextjs-cve-2025-29927-poc",
+        "url": "https://github.com/azu/nextjs-cve-2025-29927-poc",
+        "stars": 15,
+        "forks": 0,
+        "created_at": "2025-03-23",
+        "desc": "Next.js PoC for CVE-2025-29927"
+      },
+      {
+        "name": "lirantal/vulnerable-nextjs-14-CVE-2025-29927",
+        "url": "https://github.com/lirantal/vulnerable-nextjs-14-CVE-2025-29927",
+        "stars": 14,
+        "forks": 8,
+        "created_at": "2025-03-23",
+        "desc": ""
+      },
+      {
+        "name": "MuhammadWaseem29/CVE-2025-29927-POC",
+        "url": "https://github.com/MuhammadWaseem29/CVE-2025-29927-POC",
+        "stars": 11,
+        "forks": 3,
+        "created_at": "2025-03-23",
+        "desc": "Authorization Bypass in Next.js Middleware"
+      },
+      {
+        "name": "kOaDT/poc-cve-2025-29927",
+        "url": "https://github.com/kOaDT/poc-cve-2025-29927",
+        "stars": 10,
+        "forks": 3,
+        "created_at": "2025-03-26",
+        "desc": "This repository contains a proof of concept (POC) and an exploit script for CVE-2025-29927, a critical vulnerability in Next.js that allows attackers to bypass authorization checks implemented in middleware."
+      },
+      {
+        "name": "phoscoder/ghost-route",
+        "url": "https://github.com/phoscoder/ghost-route",
+        "stars": 9,
+        "forks": 0,
+        "created_at": "2025-03-25",
+        "desc": "Ghost Route detects if a Next JS site is vulnerable to the corrupt middleware bypass bug (CVE-2025-29927)"
+      },
+      {
+        "name": "gotr00t0day/CVE-2025-29927",
+        "url": "https://github.com/gotr00t0day/CVE-2025-29927",
+        "stars": 8,
+        "forks": 1,
+        "created_at": "2025-04-06",
+        "desc": "Next.js Middleware Bypass Scanne"
+      },
+      {
+        "name": "strobes-security/nextjs-vulnerable-app",
+        "url": "https://github.com/strobes-security/nextjs-vulnerable-app",
+        "stars": 6,
+        "forks": 9,
+        "created_at": "2025-03-24",
+        "desc": "CVE-2025-29927 lab"
+      },
+      {
+        "name": "alihussainzada/CVE-2025-29927-PoC",
+        "url": "https://github.com/alihussainzada/CVE-2025-29927-PoC",
+        "stars": 6,
+        "forks": 1,
+        "created_at": "2025-03-25",
+        "desc": "PoC for CVE-2025-29927: Next.js Middleware Bypass Vulnerability. Demonstrates how x-middleware-subrequest can bypass authentication checks. Includes Docker setup for testing."
+      },
+      {
+        "name": "HoumanPashaei/CVE-2025-29927",
+        "url": "https://github.com/HoumanPashaei/CVE-2025-29927",
+        "stars": 5,
+        "forks": 0,
+        "created_at": "2025-04-29",
+        "desc": "This is a CVE-2025-29927 Scanner."
+      },
+      {
+        "name": "fourcube/nextjs-middleware-bypass-demo",
+        "url": "https://github.com/fourcube/nextjs-middleware-bypass-demo",
+        "stars": 5,
+        "forks": 0,
+        "created_at": "2025-03-24",
+        "desc": "Demo for Next.js middleware bypass - CVE-2025-29927"
+      },
+      {
+        "name": "Ademking/CVE-2025-29927",
+        "url": "https://github.com/Ademking/CVE-2025-29927",
+        "stars": 4,
+        "forks": 1,
+        "created_at": "2025-03-22",
+        "desc": "Next.js Middleware Authorization Bypass"
+      },
+      {
+        "name": "t3tra-dev/cve-2025-29927-demo",
+        "url": "https://github.com/t3tra-dev/cve-2025-29927-demo",
+        "stars": 4,
+        "forks": 0,
+        "created_at": "2025-03-23",
+        "desc": "Next.js における認可バイパスの脆弱性 CVE-2025-29927 を再現するデモです。"
+      },
+      {
+        "name": "0xWhoknows/CVE-2025-29927",
+        "url": "https://github.com/0xWhoknows/CVE-2025-29927",
+        "stars": 3,
+        "forks": 2,
+        "created_at": "2025-03-24",
+        "desc": "Async Python scanner for Next.js CVE-2025-29927. Uses aiohttp & aiofiles to efficiently process large URL lists, detect vulnerabilities, and save results. Features connection pooling, caching, and chunked processing for fast performance"
+      },
+      {
+        "name": "c0dejump/CVE-2025-29927-check",
+        "url": "https://github.com/c0dejump/CVE-2025-29927-check",
+        "stars": 3,
+        "forks": 1,
+        "created_at": "2025-03-25",
+        "desc": "script to check cve \"CVE-2025-29927\" while waiting to add it to HExHTTP"
+      },
+      {
+        "name": "Eve-SatOrU/POC-CVE-2025-29927",
+        "url": "https://github.com/Eve-SatOrU/POC-CVE-2025-29927",
+        "stars": 3,
+        "forks": 1,
+        "created_at": "2025-03-24",
+        "desc": "CVE-2025-29927 Proof of Concept"
+      },
+      {
+        "name": "ferpalma21/nextjs-scanner",
+        "url": "https://github.com/ferpalma21/nextjs-scanner",
+        "stars": 3,
+        "forks": 0,
+        "created_at": "2025-03-29",
+        "desc": "This script scans a list of URLs to detect if they are using **Next.js** and determines whether they are vulnerable to **CVE-2025-29927**. It optionally attempts exploitation using a wordlist."
+      },
+      {
+        "name": "TheresAFewConors/CVE-2025-29927-Testing",
+        "url": "https://github.com/TheresAFewConors/CVE-2025-29927-Testing",
+        "stars": 2,
+        "forks": 2,
+        "created_at": "2025-03-25",
+        "desc": "PowerShell script to test if a web app is vulnerable to CVE-2025-29927"
+      },
+      {
+        "name": "jmbowes/NextSecureScan",
+        "url": "https://github.com/jmbowes/NextSecureScan",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2025-03-27",
+        "desc": "Next.js CVE-2025-29927 Vulnerability Scanner"
+      },
+      {
+        "name": "vulnace/CVE-2025-29927",
+        "url": "https://github.com/vulnace/CVE-2025-29927",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-09-30",
+        "desc": "POC for react2shell"
+      },
+      {
+        "name": "Bongni/CVE-2025-29927",
+        "url": "https://github.com/Bongni/CVE-2025-29927",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-10-08",
+        "desc": "Reproduction and fix of the CVE-2025-29927 vulnerability."
+      },
+      {
+        "name": "lstudlo/nextjs-cve-demo",
+        "url": "https://github.com/lstudlo/nextjs-cve-demo",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-05-15",
+        "desc": "演示 Next.js 中的 Middleware 授權繞過漏洞 (CVE-2025-29927) 允許未經授權的用戶存取受保護的資訊。"
+      },
+      {
+        "name": "EQSTLab/CVE-2025-29927",
+        "url": "https://github.com/EQSTLab/CVE-2025-29927",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-04-25",
+        "desc": "Next.js middleware bypass exploit"
+      },
+      {
+        "name": "kh4sh3i/CVE-2025-29927",
+        "url": "https://github.com/kh4sh3i/CVE-2025-29927",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-04-23",
+        "desc": "CVE-2025-29927: Next.js Middleware Bypass Vulnerability"
+      },
+      {
+        "name": "pouriam23/Next.js-Middleware-Bypass-CVE-2025-29927-",
+        "url": "https://github.com/pouriam23/Next.js-Middleware-Bypass-CVE-2025-29927-",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-04-21",
+        "desc": ""
+      },
+      {
+        "name": "pixilated730/NextJS-Exploit-",
+        "url": "https://github.com/pixilated730/NextJS-Exploit-",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-04-07",
+        "desc": "CVE-2025-29927"
+      },
+      {
+        "name": "emadshanab/CVE-2025-29927",
+        "url": "https://github.com/emadshanab/CVE-2025-29927",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-03-26",
+        "desc": "New nuclei CVE"
+      },
+      {
+        "name": "RoyCampos/CVE-2025-29927",
+        "url": "https://github.com/RoyCampos/CVE-2025-29927",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-03-24",
+        "desc": "CVE-2025-29927 Exploit Checker"
+      },
+      {
+        "name": "arvion-agent/next-CVE-2025-29927",
+        "url": "https://github.com/arvion-agent/next-CVE-2025-29927",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-03-24",
+        "desc": "CVE-2025-29927 Authorization Bypass in Next.js Middleware"
+      },
+      {
+        "name": "Oyst3r1ng/CVE-2025-29927",
+        "url": "https://github.com/Oyst3r1ng/CVE-2025-29927",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-03-24",
+        "desc": "Next.js Middleware Auth Bypass"
+      },
+      {
+        "name": "lem0n817/CVE-2025-29927",
+        "url": "https://github.com/lem0n817/CVE-2025-29927",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-03-24",
+        "desc": "Next.js 中间件授权绕过漏洞测试环境 (CVE-2025-29927)"
+      },
+      {
+        "name": "liamromanis101/CVE-2025-29927-NextJS",
+        "url": "https://github.com/liamromanis101/CVE-2025-29927-NextJS",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2025-12-02",
+        "desc": "PoC for testing CVE-2025-29927 for Next.js versions 11.x, 12.x <= 12.3.5, 13.x <= 13.5.9, 14.x <=14.2.25, 15.x <= 15.2.3"
+      },
+      {
+        "name": "sermikr0/nextjs-middleware-auth-bypass",
+        "url": "https://github.com/sermikr0/nextjs-middleware-auth-bypass",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2025-09-23",
+        "desc": "CVE-2025-29927"
+      },
+      {
+        "name": "nocomp/CVE-2025-29927-scanner",
+        "url": "https://github.com/nocomp/CVE-2025-29927-scanner",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2025-03-27",
+        "desc": "python script for evaluate if you are vulnerable or not to next.js CVE-2025-29927"
+      },
+      {
+        "name": "yugo-eliatrope/test-cve-2025-29927",
+        "url": "https://github.com/yugo-eliatrope/test-cve-2025-29927",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2025-03-26",
+        "desc": ""
+      },
+      {
+        "name": "Renzo2812/ethical-hacking-grupo6",
+        "url": "https://github.com/Renzo2812/ethical-hacking-grupo6",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-16",
+        "desc": "Laboratorio académico CVE-2025-29927 - UPC"
+      },
+      {
+        "name": "elkhaoudari/CVE-2025-29927-Python",
+        "url": "https://github.com/elkhaoudari/CVE-2025-29927-Python",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-11-10",
+        "desc": "Python implementation and local lab diagnostic for CVE-2025-29927"
+      },
+      {
+        "name": "berraesen/nextjs-middleware-auth-bypass-lab",
+        "url": "https://github.com/berraesen/nextjs-middleware-auth-bypass-lab",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-08-03",
+        "desc": "Bu laboratuvar ortamını sıfırdan kendim oluşturdum. Next.js uygulaması içerisinde giriş, ana sayfa ve admin sayfalarını hazırladım. Middleware ile yetkilendirme mekanizmasını kurduktan sonra Burp Suite kullanarak CVE-2025-29927 zafiyetini kontrollü ortamda gösterdim."
+      },
+      {
+        "name": "shahin-shadow/nextjs-auth-bypass",
+        "url": "https://github.com/shahin-shadow/nextjs-auth-bypass",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-04-04",
+        "desc": "Analysis and exploitation of a Next.js authorization bypass vulnerability (CVE-2025-29927)"
+      },
+      {
+        "name": "sangrok-jeon/CVE-2025-29927-Nextjs-Analysis",
+        "url": "https://github.com/sangrok-jeon/CVE-2025-29927-Nextjs-Analysis",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-03-17",
+        "desc": "CVE-2025-29927-Nextjs 분석 보고서"
+      },
+      {
+        "name": "DanielHallbro/CVE-2025-29927-Nextjs-Bypass-PoC",
+        "url": "https://github.com/DanielHallbro/CVE-2025-29927-Nextjs-Bypass-PoC",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-01-26",
+        "desc": "A Proof of Concept for CVE-2025-29927 demonstrating a middleware bypass in Next.js versions prior to 13.5.9"
+      },
+      {
+        "name": "diogolourencodev/middleforce",
+        "url": "https://github.com/diogolourencodev/middleforce",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-10-04",
+        "desc": "Simple script to attempt a Bypass on a server possibly vulnerable to CVE-2025-29927 (Next.js Middleware)"
+      },
+      {
+        "name": "iteride/CVE-2025-29927",
+        "url": "https://github.com/iteride/CVE-2025-29927",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-09-21",
+        "desc": ""
+      },
+      {
+        "name": "kazuya256/next-js-auth-bypass",
+        "url": "https://github.com/kazuya256/next-js-auth-bypass",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-07-06",
+        "desc": "🔓 Next.js Auth Bypass Demo - Educational application demonstrating CVE-2025-29927 middleware authentication bypass vulnerability . ⚠️ For educational use only.[Made using Ai]"
+      },
+      {
+        "name": "moften/CVE-2025-29927_Next.js_Auth_Bypass",
+        "url": "https://github.com/moften/CVE-2025-29927_Next.js_Auth_Bypass",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-05-06",
+        "desc": "Next.js Auth Bypass PoC Edge Runtime Env Leak via Middleware Bug"
+      },
+      {
+        "name": "olimpiofreitas/CVE-2025-29927-scanner",
+        "url": "https://github.com/olimpiofreitas/CVE-2025-29927-scanner",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-05-03",
+        "desc": ""
+      },
+      {
+        "name": "rubbxalc/CVE-2025-29927",
+        "url": "https://github.com/rubbxalc/CVE-2025-29927",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-04-29",
+        "desc": ""
+      },
+      {
+        "name": "mhamzakhattak/CVE-2025-29927",
+        "url": "https://github.com/mhamzakhattak/CVE-2025-29927",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-04-16",
+        "desc": ""
+      },
+      {
+        "name": "l1uk/nextjs-middleware-exploit",
+        "url": "https://github.com/l1uk/nextjs-middleware-exploit",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-04-09",
+        "desc": "Research on Next.js middleware vulnerability (CVE-2025-29927) allowing authorization bypass and potential exploits."
+      },
+      {
+        "name": "0xnxt1me/CVE-2025-29927",
+        "url": "https://github.com/0xnxt1me/CVE-2025-29927",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-04-08",
+        "desc": ""
+      },
+      {
+        "name": "alastair66/CVE-2025-29927",
+        "url": "https://github.com/alastair66/CVE-2025-29927",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-04-01",
+        "desc": "Next.js Middleware Bypass Vulnerability"
+      },
+      {
+        "name": "Kamal-418/Vulnerable-Lab-NextJS-CVE-2025-29927",
+        "url": "https://github.com/Kamal-418/Vulnerable-Lab-NextJS-CVE-2025-29927",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-03-30",
+        "desc": ""
+      },
+      {
+        "name": "w2hcorp/CVE-2025-29927-PoC",
+        "url": "https://github.com/w2hcorp/CVE-2025-29927-PoC",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-03-29",
+        "desc": "Here is a simple but effective exploit for CVE-2025-29927."
+      },
+      {
+        "name": "Nekicj/CVE-2025-29927-exploit",
+        "url": "https://github.com/Nekicj/CVE-2025-29927-exploit",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-03-27",
+        "desc": "next.js CVE-2025-29927 vulnerability exploit"
+      },
+      {
+        "name": "m2hcz/PoC-for-Next.js-Middleware",
+        "url": "https://github.com/m2hcz/PoC-for-Next.js-Middleware",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-03-27",
+        "desc": "> 🔓 Proof-of-Concept for a fictional Next.js middleware bypass (CVE-2025-29927) — craft sub-requests to test protected routes."
+      },
+      {
+        "name": "nicknisi/next-attack",
+        "url": "https://github.com/nicknisi/next-attack",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-03-26",
+        "desc": "A demo of the CVE-2025-29927 vulnerability for a NebraskaJS lightning talk"
+      },
+      {
+        "name": "kuzushiki/CVE-2025-29927-test",
+        "url": "https://github.com/kuzushiki/CVE-2025-29927-test",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-03-24",
+        "desc": "CVE-2025-29927の検証"
+      },
+      {
+        "name": "ricsirigu/CVE-2025-29927",
+        "url": "https://github.com/ricsirigu/CVE-2025-29927",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2025-03-24",
+        "desc": "A deliberately Next.js app, vulnerable to CVE-2025-29927, Authorization Bypass"
+      },
+      {
+        "name": "sodiptabadiabanurea/ntu-se6013-nextjs-auth-bypass",
+        "url": "https://github.com/sodiptabadiabanurea/ntu-se6013-nextjs-auth-bypass",
+        "stars": 0,
+        "forks": 3,
+        "created_at": "2026-10-30",
+        "desc": "NTU SE6013 Software Security: Next.js CVE-2025-29927 group project. Maintainer-reviewed fork-and-PR contributions."
+      },
+      {
+        "name": "dedibagus/cve-2025-29927-poc",
+        "url": "https://github.com/dedibagus/cve-2025-29927-poc",
+        "stars": 0,
+        "forks": 3,
+        "created_at": "2025-04-01",
+        "desc": "Authorization Bypass in Next.js Middleware"
+      },
+      {
+        "name": "Hacck3y/CVE-2025-29927-POC",
+        "url": "https://github.com/Hacck3y/CVE-2025-29927-POC",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-11-15",
+        "desc": "Authorization Bypass in Next.js Middleware"
+      },
+      {
+        "name": "hujiaozhuzhu/CVE-2025-29927__Next.js",
+        "url": "https://github.com/hujiaozhuzhu/CVE-2025-29927__Next.js",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-04-02",
+        "desc": "CVE-2025-29927 - Next.js漏洞测试工具"
+      },
+      {
+        "name": "SugiB3o/vulnerable-nextjs-14-CVE-2025-29927",
+        "url": "https://github.com/SugiB3o/vulnerable-nextjs-14-CVE-2025-29927",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2025-05-29",
+        "desc": "vulnerable-nextjs-14-CVE-2025-29927"
+      },
+      {
+        "name": "Ev3rPalestine/0xMiddleware",
+        "url": "https://github.com/Ev3rPalestine/0xMiddleware",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2025-03-30",
+        "desc": "CVE-2025-29927: Next.js Middleware Exploit"
+      },
+      {
+        "name": "aleongx/CVE-2025-29927_Scanner",
+        "url": "https://github.com/aleongx/CVE-2025-29927_Scanner",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2025-03-27",
+        "desc": "Este script verifica la vulnerabilidad CVE-2025-29927 en servidores Next.js, probando múltiples cargas en la cabecera x-middleware-subrequest para detectar accesos no autorizados."
+      },
+      {
+        "name": "jeymo092/cve-2025-29927",
+        "url": "https://github.com/jeymo092/cve-2025-29927",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2025-03-25",
+        "desc": ""
+      },
+      {
+        "name": "0xcucumbersalad/cve-2025-29927",
+        "url": "https://github.com/0xcucumbersalad/cve-2025-29927",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2025-03-25",
+        "desc": ""
+      }
+    ],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2026-86934": {
+    "cve_id": "CVE-2026-86934",
+    "vendor": "Claris",
+    "product": "FileMaker Server",
+    "vulnerability_name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://support.claris.com/s/answerview?anum=000049217&language=en_US ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+    "cvss_score": 9.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-693",
+      "CWE-639"
+    ],
+    "cve_details": {
+      "assigner": "apple",
+      "date_published": "2026-09-23T17:20:20.178Z",
+      "date_updated": "2026-12-16T18:40:48.479Z",
+      "vectors": [
+        {
+          "source": "adp",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "score": 9.1
+        }
+      ],
+      "affected": [
+        "Claris FileMaker Server (`0 〜 < 26.0.3`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-639": "Authorization Bypass Through User-Controlled Key"
+      },
+      "references": [
+        {
+          "url": "https://support.claris.com/s/answerview?anum=000049217&language=en_US",
+          "tags": []
+        },
+        {
+          "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.32,
+    "epss_max": 0.32,
+    "epss_up_diff": 0.0,
+    "percentile": 26.1,
+    "jvn": {
+      "id": "JVNDB-2026-036602",
+      "title": "Claris International Inc. (旧 FileMaker, Inc)のFileMaker Serverにおけるユーザ制御の鍵による認証回避に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-036602.html",
+      "desc": "FileMaker Server Web Publishing Engineにおける認可バイパスの脆弱性により、拡張特権ヘッダーを含むリクエストが、無効化されたXMLを使用したカスタムWeb公開設定を回避して、XML Web公開インターフェースにアクセスできてしまう問題がありました。この脆弱性は、FileMaker Serverバージョン26.0.3で修正されています。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2026-58072": {
+    "cve_id": "CVE-2026-58072",
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "vulnerability_name": "Veeam Service Provider Console Path Traversal Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+    "cvss_score": 9,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-22"
+    ],
+    "cve_details": {
+      "assigner": "hackerone",
+      "date_published": "2026-08-04T15:56:03.652Z",
+      "date_updated": "2026-12-16T18:40:48.618Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "score": 9
+        }
+      ],
+      "affected": [
+        "Veeam Service Provider Console (`0 〜 < 9.3`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-22": "Path Traversal"
+      },
+      "references": [
+        {
+          "url": "https://www.veeam.com/kb4893",
+          "tags": []
+        },
+        {
+          "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.47,
+    "epss_max": 0.47,
+    "epss_up_diff": 0.0,
+    "percentile": 42.5,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2026-58073": {
+    "cve_id": "CVE-2026-58073",
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "vulnerability_name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+    "cvss_score": 9.5,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-288"
+    ],
+    "cve_details": {
+      "assigner": "hackerone",
+      "date_published": "2026-08-04T15:56:03.546Z",
+      "date_updated": "2026-12-16T18:40:48.765Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "score": 9.5
+        }
+      ],
+      "affected": [
+        "Veeam Service Provider Console (`0 〜 < 9.3`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-288": "Authentication Bypass Using an Alternate Path or Channel"
+      },
+      "references": [
+        {
+          "url": "https://www.veeam.com/kb4893",
+          "tags": []
+        },
+        {
+          "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58073",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.32,
+    "epss_max": 0.32,
+    "epss_up_diff": 0.0,
+    "percentile": 26.3,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "BishopFox/CVE-2026-58073-check",
+        "url": "https://github.com/BishopFox/CVE-2026-58073-check",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-08-25",
+        "desc": "Safely detect Veeam Service Provider Console auth bypass CVE-2026-58073"
+      }
+    ],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2026-41225": {
+    "cve_id": "CVE-2026-41225",
+    "vendor": "F5",
+    "product": "BIG-IP",
+    "vulnerability_name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://my.f5.com/manage/s/article/K000160916 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+    "cvss_score": 9.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-648"
+    ],
+    "cve_details": {
+      "assigner": "f5",
+      "date_published": "2026-05-13T14:12:37.945Z",
+      "date_updated": "2026-12-16T18:40:48.905Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "score": 7.2
+        },
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "score": 8.6
+        },
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "score": 9.1
+        }
+      ],
+      "affected": [
+        "F5 BIG-IP (`21.0.0 〜 < 21.0.0.2, 17.5.0 〜 < 17.5.1.6, 17.1.0 〜 < 17.1.3.2, 16.1.0 〜 < *`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:f5:big-ip_access_policy_manager:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_access_policy_manager:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_advanced_firewall_manager:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_advanced_firewall_manager:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_advanced_web_application_firewall:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_advanced_web_application_firewall:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_analytics:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_analytics:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_application_acceleration_manager:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_application_acceleration_manager:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_application_security_manager:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_application_security_manager:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_application_visibility_and_reporting:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_application_visibility_and_reporting:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_automation_toolchain:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_automation_toolchain:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_carrier-grade_nat:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_carrier-grade_nat:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_container_ingress_services:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_container_ingress_services:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_ddos_hybrid_defender:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_ddos_hybrid_defender:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_domain_name_system:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_domain_name_system:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_edge_gateway:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_edge_gateway:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_fraud_protection_service:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_fraud_protection_service:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_global_traffic_manager:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_global_traffic_manager:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_link_controller:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_link_controller:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_local_traffic_manager:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_local_traffic_manager:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_policy_enforcement_manager:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_policy_enforcement_manager:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_ssl_orchestrator:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_ssl_orchestrator:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_webaccelerator:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_webaccelerator:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_websafe:*:*:*:*:*:*:*:*` (>= 17.1.0, <= 17.1.3)",
+        "`cpe:2.3:a:f5:big-ip_websafe:*:*:*:*:*:*:*:*` (>= 17.5.0, <= 17.5.1)",
+        "`cpe:2.3:a:f5:big-ip_access_policy_manager:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_advanced_firewall_manager:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_advanced_web_application_firewall:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_analytics:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_application_acceleration_manager:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_application_security_manager:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_application_visibility_and_reporting:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_automation_toolchain:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_carrier-grade_nat:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_container_ingress_services:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_ddos_hybrid_defender:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_domain_name_system:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_edge_gateway:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_fraud_protection_service:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_global_traffic_manager:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_link_controller:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_local_traffic_manager:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_policy_enforcement_manager:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_ssl_orchestrator:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_webaccelerator:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_websafe:*:*:*:*:*:*:*:*` (>= 16.1.0, <= 16.1.6)",
+        "`cpe:2.3:a:f5:big-ip_access_policy_manager:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_advanced_firewall_manager:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_advanced_web_application_firewall:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_analytics:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_application_acceleration_manager:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_application_security_manager:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_application_visibility_and_reporting:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_automation_toolchain:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_carrier-grade_nat:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_container_ingress_services:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_ddos_hybrid_defender:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_domain_name_system:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_edge_gateway:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_fraud_protection_service:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_global_traffic_manager:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_link_controller:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_local_traffic_manager:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_policy_enforcement_manager:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_ssl_orchestrator:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_webaccelerator:21.0.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:f5:big-ip_websafe:21.0.0:*:*:*:*:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-648": "Incorrect Use of Privileged APIs"
+      },
+      "references": [
+        {
+          "url": "https://my.f5.com/manage/s/article/K000160916",
+          "tags": [
+            "vendor-advisory",
+            "patch"
+          ]
+        },
+        {
+          "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands.\n\n Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+      },
+      "exploits": [],
+      "workarounds": [
+        "None"
+      ],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.37,
+    "epss_max": 0.37,
+    "epss_up_diff": 0.0,
+    "percentile": 32.4,
+    "jvn": {
+      "id": "JVNDB-2026-020785",
+      "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)等の複数製品における特権 API の不適切な使用に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-020785.html",
+      "desc": "iControl RESTに脆弱性が存在し、高度な権限を持つ少なくともManagerロールの認証済み攻撃者が、任意のコマンドを実行できる構成オブジェクトを作成することが可能です。注意: 技術サポートが終了（EoTS）したソフトウェアバージョンは評価されていません。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2025-54249": {
+    "cve_id": "CVE-2025-54249",
+    "vendor": "Adobe",
+    "product": "Experience Manager",
+    "vulnerability_name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+    "cvss_score": 6.5,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-918"
+    ],
+    "cve_details": {
+      "assigner": "adobe",
+      "date_published": "2025-09-09T16:36:26.875Z",
+      "date_updated": "2026-12-16T18:40:49.049Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "score": 6.5
+        }
+      ],
+      "affected": [
+        "Adobe Adobe Experience Manager (`0 〜 <= 6.5.23.0`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:adobe:experience_manager:*:*:*:*:-:*:*:*` (<= 6.5.23.0)",
+        "`cpe:2.3:a:adobe:experience_manager:*:*:*:*:aem_cloud_service:*:*:*` (<= 2025.8.0)",
+        "`cpe:2.3:a:adobe:experience_manager:6.5:-:*:*:lts:*:*:*`",
+        "`cpe:2.3:a:adobe:experience_manager:6.5:sp1:*:*:lts:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-918": "Server-Side Request Forgery (SSRF) (CWE-918)"
+      },
+      "references": [
+        {
+          "url": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-54249",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to manipulate server-side requests and bypass security controls allowing unauthorized read access."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 2.25,
+    "epss_max": 2.25,
+    "epss_up_diff": 0.0,
+    "percentile": 83.8,
+    "jvn": {
+      "id": "JVNDB-2025-013951",
+      "title": "アドビの Adobe Experience Manager におけるサーバサイドのリクエストフォージェリの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-013951.html",
+      "desc": "アドビの Adobe Experience Manager には、サーバサイドのリクエストフォージェリの脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2025-4576": {
+    "cve_id": "CVE-2025-4576",
+    "vendor": "Liferay",
+    "product": "Portal and DXP",
+    "vulnerability_name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+    "cvss_score": 6.9,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-79"
+    ],
+    "cve_details": {
+      "assigner": "Liferay",
+      "date_published": "2025-08-08T15:42:34.497Z",
+      "date_updated": "2026-12-16T18:40:49.207Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N",
+          "score": 6.9
+        }
+      ],
+      "affected": [
+        "Liferay Portal (`7.4.0 〜 <= 7.4.3.132`)",
+        "Liferay DXP (`7.4.13 〜 <= 7.4.13-u92, 2024.Q1.1 〜 <= 2024.Q1.15, 2024.Q2.0 〜 <= 2024.Q2.13, 2024.Q3.1 〜 <= 2024.Q3.13, 2024.Q4.0 〜 <= 2024.Q4.7, 2025.Q1.0 〜 <= 2025.Q1.4`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*` (>= 2024.q1.1, <= 2024.q1.15)",
+        "`cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*` (>= 2024.q2.0, <= 2024.q2.13)",
+        "`cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*` (>= 2024.q3.1, <= 2024.q3.13)",
+        "`cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*` (>= 2024.q4.0, <= 2024.q4.7)",
+        "`cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*` (>= 2025.q1.0, <= 2025.q1.4)",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update1:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update10:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update11:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update12:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update13:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update14:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update15:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update16:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update17:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update18:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update19:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update2:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update20:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update21:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update22:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update23:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update24:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update25:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update26:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update27:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update28:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update29:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update3:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update30:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update31:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update32:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update33:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update34:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update35:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update36:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update37:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update38:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update39:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update4:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update40:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update41:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update42:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update43:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update44:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update45:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update46:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update47:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update48:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update49:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update5:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update50:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update51:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update52:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update53:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update54:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update55:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update56:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update57:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update58:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update59:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update6:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update60:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update61:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update62:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update63:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update64:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update65:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update66:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update67:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update68:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update69:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update7:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update70:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update71:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update72:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update73:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update74:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update75:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update76:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update77:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update78:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update79:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update8:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update80:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update81:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update82:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update83:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update84:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update85:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update86:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update87:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update88:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update89:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update9:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update90:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update91:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update92:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:liferay_portal:*:*:*:*:*:*:*:*` (>= 7.4.0, <= 7.4.3.133)"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-79": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting')"
+      },
+      "references": [
+        {
+          "url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4576",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.133, and Liferay DXP 2025.Q1.0 through 2025.Q1.4 ,2024.Q4.0 through 2024.Q4.7, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.15, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/blogs/blogs-web/src/main/resources/META-INF/resources/blogs/entry_cover_image_caption.jsp"
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.65,
+    "epss_max": 0.65,
+    "epss_up_diff": 0.0,
+    "percentile": 52.7,
+    "jvn": {
+      "id": "JVNDB-2025-022154",
+      "title": "Liferay の Digital Experience Platform におけるクロスサイトスクリプティングの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-022154.html",
+      "desc": "Liferay の Digital Experience Platform には、クロスサイトスクリプティングの脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2025-4123": {
+    "cve_id": "CVE-2025-4123",
+    "vendor": "Grafana",
+    "product": "Grafana",
+    "vulnerability_name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://grafana.com/security/security-advisories/cve-2025-4123/ ; https://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+    "cvss_score": 7.6,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-79",
+      "CWE-601"
+    ],
+    "cve_details": {
+      "assigner": "GRAFANA",
+      "date_published": "2025-05-22T07:44:09.491Z",
+      "date_updated": "2026-12-16T18:40:49.379Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+          "score": 7.6
+        }
+      ],
+      "affected": [
+        "Grafana Grafana (`10.4.18+security-01 〜 < 10.4.19, 11.2.9+security-01 〜 < 11.2.10, 11.3.6+security-01 〜 < 11.3.7, 11.4.4+security-01 〜 < 11.4.5, 11.5.4+security-01 〜 < 11.5.5, 11.6.1+security-01 〜 < 11.6.2, 12.0.0+security-01 〜 < 12.0.1`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*` (< 10.4.18)",
+        "`cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*` (>= 11.2.0, < 11.2.9)",
+        "`cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*` (>= 11.3.0, < 11.3.6)",
+        "`cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*` (>= 11.4.0, < 11.4.4)",
+        "`cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*` (>= 11.5.0, < 11.5.4)",
+        "`cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*` (>= 11.6.0, < 11.6.1)",
+        "`cpe:2.3:a:grafana:grafana:10.4.18:-:*:*:*:*:*:*`",
+        "`cpe:2.3:a:grafana:grafana:11.2.9:-:*:*:*:*:*:*`",
+        "`cpe:2.3:a:grafana:grafana:11.3.6:-:*:*:*:*:*:*`",
+        "`cpe:2.3:a:grafana:grafana:11.4.4:-:*:*:*:*:*:*`",
+        "`cpe:2.3:a:grafana:grafana:11.5.4:-:*:*:*:*:*:*`",
+        "`cpe:2.3:a:grafana:grafana:11.6.1:-:*:*:*:*:*:*`",
+        "`cpe:2.3:a:grafana:grafana:12.0.0:-:*:*:*:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-79": "",
+        "CWE-601": ""
+      },
+      "references": [
+        {
+          "url": "https://grafana.com/security/security-advisories/cve-2025-4123/",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/",
+          "tags": [
+            "mitigation",
+            "release-notes"
+          ]
+        },
+        {
+          "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4123",
+          "tags": [
+            "government-resource"
+          ]
+        },
+        {
+          "url": "https://www.exploit-db.com/exploits/52491",
+          "tags": []
+        }
+      ],
+      "cve_desc": {
+        "en": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions and if anonymous access is enabled, the XSS will work. If the Grafana Image Renderer plugin is installed, it is possible to exploit the open redirect to achieve a full read SSRF.\n\nThe default Content-Security-Policy (CSP) in Grafana will block the XSS though the `connect-src` directive."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {
+        "CAPEC-63": "CAPEC-63",
+        "CAPEC-204": "CAPEC-204"
+      }
+    },
+    "epss": 97.4,
+    "epss_max": 97.4,
+    "epss_up_diff": 0.0,
+    "percentile": 99.9,
+    "jvn": {
+      "id": "JVNDB-2025-011750",
+      "title": "Grafana Labs の Grafana におけるクロスサイトスクリプティングの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-011750.html",
+      "desc": "Grafana Labs の Grafana には、クロスサイトスクリプティングの脆弱性、オープンリダイレクトの脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [
+      {
+        "name": "NightBloodZ/CVE-2025-4123",
+        "url": "https://github.com/NightBloodZ/CVE-2025-4123",
+        "stars": 58,
+        "forks": 10,
+        "created_at": "2025-05-22",
+        "desc": "Script to exploit Grafana CVE-2025-4123: XSS and Full-Read SSRF"
+      },
+      {
+        "name": "ynsmroztas/CVE-2025-4123-Exploit-Tool-Grafana-",
+        "url": "https://github.com/ynsmroztas/CVE-2025-4123-Exploit-Tool-Grafana-",
+        "stars": 33,
+        "forks": 6,
+        "created_at": "2025-06-04",
+        "desc": "CVE-2025-4123 - Grafana Tool"
+      },
+      {
+        "name": "punitdarji/Grafana-cve-2025-4123",
+        "url": "https://github.com/punitdarji/Grafana-cve-2025-4123",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2025-06-21",
+        "desc": ""
+      }
+    ],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2025-4388": {
+    "cve_id": "CVE-2025-4388",
+    "vendor": "Liferay",
+    "product": "Portal and DXP",
+    "vulnerability_name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+    "cvss_score": 6.9,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-79"
+    ],
+    "cve_details": {
+      "assigner": "Liferay",
+      "date_published": "2025-05-06T18:01:18.908Z",
+      "date_updated": "2026-12-16T18:40:49.565Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+          "score": 6.9
+        }
+      ],
+      "affected": [
+        "Liferay Portal (`7.4.0 〜 <= 7.4.3.131`)",
+        "Liferay DXP (`7.4.13 〜 <= 7.4.13-u92, 2024.Q1.1 〜 <= 2024.Q1.12, 2024.Q2.0 〜 <= 2024.Q2.13, 2024.Q3.1 〜 <= 2024.Q3.13, 2024.Q4.0 〜 <= 2024.Q4.5`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*` (>= 2024.Q1.1, < 2024.Q1.13)",
+        "`cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*` (>= 2024.q2.0, < 2024.q4.6)",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:liferay_portal:*:*:*:*:*:*:*:*` (>= 7.4.0, < 7.4.3.132)"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-79": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting')"
+      },
+      "references": [
+        {
+          "url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388",
+          "tags": []
+        },
+        {
+          "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4388",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/marketplace/marketplace-app-manager-web."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 3.9,
+    "epss_max": 3.9,
+    "epss_up_diff": 0.0,
+    "percentile": 90.7,
+    "jvn": {
+      "id": "JVNDB-2025-022303",
+      "title": "Liferay の Digital Experience Platform および Liferay Portal におけるクロスサイトスクリプティングの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-022303.html",
+      "desc": "Liferay の Digital Experience Platform および Liferay Portal には、クロスサイトスクリプティングの脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2025-46337": {
+    "cve_id": "CVE-2025-46337",
+    "vendor": "ADOdb",
+    "product": "ADOdb",
+    "vulnerability_name": "ADOdb SQL Injection Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://github.com/ADOdb/ADOdb/security/advisories/GHSA-8x27-jwjr-8545 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+    "cvss_score": 10,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-89"
+    ],
+    "cve_details": {
+      "assigner": "GitHub_M",
+      "date_published": "2025-05-01T17:20:10.658Z",
+      "date_updated": "2026-12-16T18:40:51.885Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
+          "score": 10
+        }
+      ],
+      "affected": [
+        "ADOdb ADOdb (`< 5.22.9`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-89": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+      },
+      "references": [
+        {
+          "url": "https://github.com/ADOdb/ADOdb/security/advisories/GHSA-8x27-jwjr-8545",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://github.com/ADOdb/ADOdb/issues/1070",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/ADOdb/ADOdb/commit/11107d6d6e5160b62e05dff8a3a2678cf0e3a426",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://www.acn.gov.it/portale/en/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-46337",
+          "tags": [
+            "government-resource"
+          ]
+        },
+        {
+          "url": "https://xaliom.blogspot.com/2025/05/from-sast-to-cve-2025-46337.html",
+          "tags": []
+        },
+        {
+          "url": "https://lists.debian.org/debian-lts-announce/2025/05/msg00029.html",
+          "tags": []
+        }
+      ],
+      "cve_desc": {
+        "en": "ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.77,
+    "epss_max": 0.77,
+    "epss_up_diff": 0.0,
+    "percentile": 57.4,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2024-38474": {
+    "cve_id": "CVE-2024-38474",
+    "vendor": "Apache",
+    "product": "HTTP Server",
+    "vulnerability_name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://httpd.apache.org/security/vulnerabilities_24.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+    "cvss_score": 8.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-116"
+    ],
+    "cve_details": {
+      "assigner": "apache",
+      "date_published": "2024-07-01T18:14:47.004Z",
+      "date_updated": "2026-12-16T18:41:00.356Z",
+      "vectors": [
+        {
+          "source": "adp",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+          "score": 8.1
+        }
+      ],
+      "affected": [
+        "Apache Software Foundation Apache HTTP Server (`2.4.0 〜 <= 2.4.59`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*` (>= 2.4.0, < 2.4.60)",
+        "`cpe:2.3:o:netapp:clustered_data_ontap:9.0:*:*:*:*:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-116": "Improper Encoding or Escaping of Output"
+      },
+      "references": [
+        {
+          "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://security.netapp.com/advisory/ntap-20240712-0001/",
+          "tags": []
+        },
+        {
+          "url": "https://www.acn.gov.it/portale/en/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-38474",
+          "tags": [
+            "government-resource"
+          ]
+        },
+        {
+          "url": "http://www.openwall.com/lists/oss-security/2024/07/01/7",
+          "tags": []
+        }
+      ],
+      "cve_desc": {
+        "en": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 2.46,
+    "epss_max": 2.46,
+    "epss_up_diff": 0.0,
+    "percentile": 85.2,
+    "jvn": {
+      "id": "JVNDB-2024-006246",
+      "title": "Apache Software Foundation の Apache HTTP Server 等複数ベンダの製品におけるエンコードおよびエスケープに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-006246.html",
+      "desc": "Apache Software Foundation の Apache HTTP Server 等複数ベンダの製品には、エンコードおよびエスケープに関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [
+      {
+        "name": "d13-l1t3/cve-2024-38474",
+        "url": "https://github.com/d13-l1t3/cve-2024-38474",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-16",
+        "desc": ""
+      }
+    ],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2024-25608": {
+    "cve_id": "CVE-2024-25608",
+    "vendor": "Liferay",
+    "product": "Portal and DXP",
+    "vulnerability_name": "Liferay Portal and DXP Open Redirect Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "desc": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+    "cvss_score": 6.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-601"
+    ],
+    "cve_details": {
+      "assigner": "Liferay",
+      "date_published": "2024-02-20T09:26:10.743Z",
+      "date_updated": "2026-12-16T18:41:08.653Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "score": 6.1
+        }
+      ],
+      "affected": [
+        "Liferay Portal (`7.2.0 〜 <= 7.4.3.18`)",
+        "Liferay DXP (`7.4.13 〜 <= 7.4.13.u18, 7.3.10 〜 <= 7.3.10-dxp-3, 7.2.10 〜 <= 7.2.10-dxp-18`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:liferay:digital_experience_platform:*:*:*:*:*:*:*:*` (< 7.2)",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:-:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_1:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_10:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_11:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_12:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_13:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_14:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_15:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_16:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_17:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_18:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_2:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_3:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_4:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_5:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_6:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_7:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_8:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:fix_pack_9:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_1:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_2:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_3:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_4:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_5:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.2:service_pack_6:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.3:-:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.3:fix_pack_1:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.3:fix_pack_2:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.3:service_pack_1:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.3:service_pack_3:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:-:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update1:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update10:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update11:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update12:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update13:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update14:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update15:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update16:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update17:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update18:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update2:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update3:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update4:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update5:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update6:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update7:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update8:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:digital_experience_platform:7.4:update9:*:*:*:*:*:*`",
+        "`cpe:2.3:a:liferay:liferay_portal:*:*:*:*:*:*:*:*` (< 7.4.3.19)"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-601": "URL Redirection to Untrusted Site ('Open Redirect')"
+      },
+      "references": [
+        {
+          "url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.acn.gov.it/portale/en/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-25608",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) 'redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) others parameters that rely on HtmlUtil.escapeRedirect."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.97,
+    "epss_max": 0.97,
+    "epss_up_diff": 0.0,
+    "percentile": 63.5,
+    "jvn": {
+      "id": "JVNDB-2024-014426",
+      "title": "Liferay の Digital Experience Platform におけるオープンリダイレクトの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-014426.html",
+      "desc": "Liferay の Digital Experience Platform には、オープンリダイレクトの脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2024-37152": {
+    "cve_id": "CVE-2024-37152",
+    "vendor": "Argo Project",
+    "product": "Argo CD",
+    "vulnerability_name": "Argo Project Argo CD Improper Authentication Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/argoproj/argo-cd/security/advisories/GHSA-87p9-x75h-p4j2 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+    "cvss_score": 5.3,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-287",
+      "CWE-306"
+    ],
+    "cve_details": {
+      "assigner": "GitHub_M",
+      "date_published": "2024-06-06T15:33:29.843Z",
+      "date_updated": "2026-12-16T18:41:17.208Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+          "score": 5.3
+        }
+      ],
+      "affected": [
+        "argoproj argo-cd (`>= 2.9.3, < 2.9.17, >= 2.10.0, < 2.10.12, >= 2.11.0, < 2.11.3`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:argoproj:argo_cd:*:*:*:*:*:*:*:*` (>= 2.9.3, < 2.9.17)",
+        "`cpe:2.3:a:argoproj:argo_cd:*:*:*:*:*:*:*:*` (>= 2.10.0, < 2.10.12)",
+        "`cpe:2.3:a:argoproj:argo_cd:*:*:*:*:*:*:*:*` (>= 2.11.0, < 2.11.3)"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-287": "Improper Authentication",
+        "CWE-306": "Missing Authentication for Critical Function"
+      },
+      "references": [
+        {
+          "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-87p9-x75h-p4j2",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://github.com/argoproj/argo-cd/commit/256d90178b11b04bc8174d08d7b663a2a7b1771b",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-37152",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. The vulnerability allows unauthorized access to the sensitive settings exposed by  /api/v1/settings endpoint without authentication. All sensitive settings are hidden except passwordPattern. This vulnerability is fixed in 2.11.3, 2.10.12, and 2.9.17."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 2.35,
+    "epss_max": 2.35,
+    "epss_up_diff": 0.0,
+    "percentile": 84.5,
+    "jvn": {
+      "id": "JVNDB-2024-008496",
+      "title": "Argo Project Authors の Argo CD における重要な機能に対する認証の欠如に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-008496.html",
+      "desc": "Argo Project Authors の Argo CD には、重要な機能に対する認証の欠如に関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2023-45648": {
+    "cve_id": "CVE-2023-45648",
+    "vendor": "Apache",
+    "product": "Tomcat",
+    "vulnerability_name": "Apache Tomcat Improper Input Validation Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://tomcat.apache.org/security-9 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+    "cvss_score": 5.3,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-20"
+    ],
+    "cve_details": {
+      "assigner": "apache",
+      "date_published": "2023-10-10T18:38:34.097Z",
+      "date_updated": "2026-12-16T18:41:28.123Z",
+      "vectors": [
+        {
+          "source": "adp",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+          "score": 5.3
+        }
+      ],
+      "affected": [
+        "Apache Software Foundation Apache Tomcat (`11.0.0-M1 〜 <= 11.0.0-M11, 10.1.0-M1 〜 <= 10.1.13, 9.0.0-M1 〜 <= 9.0.81, 8.5.0 〜 <= 8.5.93`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*` (>= 8.5.0, < 8.5.94)",
+        "`cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*` (>= 9.0.1, < 9.0.81)",
+        "`cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*` (>= 10.1.1, < 10.1.14)",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone1:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone10:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone11:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone12:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone13:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone14:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone15:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone16:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone17:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone18:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone19:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone2:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone20:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone21:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone22:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone23:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone24:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone25:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone26:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone27:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone3:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone4:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone5:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone6:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone7:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone8:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:9.0.0:milestone9:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone1:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone10:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone11:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone12:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone13:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone14:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone15:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone16:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone17:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone18:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone19:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone2:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone20:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone3:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone4:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone5:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone6:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone7:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone8:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:10.1.0:milestone9:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone1:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone10:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone11:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone2:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone3:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone4:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone5:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone6:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone7:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone8:*:*:*:*:*:*`",
+        "`cpe:2.3:a:apache:tomcat:11.0.0:milestone9:*:*:*:*:*:*`",
+        "`cpe:2.3:o:debian:debian_linux:10.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:debian:debian_linux:11.0:*:*:*:*:*:*:*`",
+        "`cpe:2.3:o:debian:debian_linux:12.0:*:*:*:*:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-20": "Improper Input Validation"
+      },
+      "references": [
+        {
+          "url": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "http://www.openwall.com/lists/oss-security/2023/10/10/10",
+          "tags": [
+            "x_transferred"
+          ]
+        },
+        {
+          "url": "https://www.debian.org/security/2023/dsa-5522",
+          "tags": [
+            "x_transferred"
+          ]
+        },
+        {
+          "url": "https://www.debian.org/security/2023/dsa-5521",
+          "tags": [
+            "x_transferred"
+          ]
+        },
+        {
+          "url": "https://lists.debian.org/debian-lts-announce/2023/10/msg00020.html",
+          "tags": [
+            "x_transferred"
+          ]
+        },
+        {
+          "url": "https://security.netapp.com/advisory/ntap-20231103-0007/",
+          "tags": [
+            "x_transferred"
+          ]
+        },
+        {
+          "url": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 5.88,
+    "epss_max": 5.88,
+    "epss_up_diff": 0.0,
+    "percentile": 93.5,
+    "jvn": {
+      "id": "JVNDB-2023-015290",
+      "title": "Apache Software Foundation の Apache Tomcat 等複数ベンダの製品における入力確認に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2023/JVNDB-2023-015290.html",
+      "desc": "Apache Software Foundation の Apache Tomcat 等複数ベンダの製品には、HTTP trailer ヘッダを正しく解析しないため、入力確認に関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2022-0342": {
+    "cve_id": "CVE-2022-0342",
+    "vendor": "Zyxel",
+    "product": "Multiple Firewalls",
+    "vulnerability_name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-287"
+    ],
+    "cve_details": {
+      "assigner": "Zyxel",
+      "date_published": "2022-03-28T12:05:11.000Z",
+      "date_updated": "2026-12-16T18:41:47.745Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 9.8
+        }
+      ],
+      "affected": [
+        "Zyxel USG/ZyWALL series firmware (`4.20 through 4.70`)",
+        "Zyxel USG FLEX series firmware (`4.50 through 5.20`)",
+        "Zyxel ATP series firmware (`4.32 through 5.20`)",
+        "Zyxel VPN series firmware (`4.30 through 5.20`)",
+        "Zyxel NSG series firmware (`1.20 through 1.33 Patch 4`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:o:zyxel:usg40_firmware:*:*:*:*:*:*:*:*` (>= 4.20, < 4.71)",
+        "`cpe:2.3:o:zyxel:usg40w_firmware:*:*:*:*:*:*:*:*` (>= 4.20, < 4.71)",
+        "`cpe:2.3:o:zyxel:usg60_firmware:*:*:*:*:*:*:*:*` (>= 4.20, < 4.71)",
+        "`cpe:2.3:o:zyxel:usg60w_firmware:*:*:*:*:*:*:*:*` (>= 4.20, < 4.71)",
+        "`cpe:2.3:o:zyxel:zywall_110_firmware:*:*:*:*:*:*:*:*` (>= 4.20, < 4.71)",
+        "`cpe:2.3:o:zyxel:zywall_310_firmware:*:*:*:*:*:*:*:*` (>= 4.20, < 4.71)",
+        "`cpe:2.3:o:zyxel:zywall_1100_firmware:*:*:*:*:*:*:*:*` (>= 4.20, < 4.71)",
+        "`cpe:2.3:o:zyxel:usg_flex_100_firmware:*:*:*:*:*:*:*:*` (>= 4.50, <= 5.20)",
+        "`cpe:2.3:o:zyxel:usg_flex_200_firmware:*:*:*:*:*:*:*:*` (>= 4.50, <= 5.20)",
+        "`cpe:2.3:o:zyxel:usg_flex_500_firmware:*:*:*:*:*:*:*:*` (>= 4.50, <= 5.20)",
+        "`cpe:2.3:o:zyxel:usg_flex_100w_firmware:*:*:*:*:*:*:*:*` (>= 4.50, <= 5.20)",
+        "`cpe:2.3:o:zyxel:usg_flex_700_firmware:*:*:*:*:*:*:*:*` (>= 4.50, <= 5.20)",
+        "`cpe:2.3:o:zyxel:atp100_firmware:*:*:*:*:*:*:*:*` (>= 4.32, <= 5.20)",
+        "`cpe:2.3:o:zyxel:atp100w_firmware:*:*:*:*:*:*:*:*` (>= 4.32, <= 5.20)",
+        "`cpe:2.3:o:zyxel:atp200_firmware:*:*:*:*:*:*:*:*` (>= 4.32, <= 5.20)",
+        "`cpe:2.3:o:zyxel:atp500_firmware:*:*:*:*:*:*:*:*` (>= 4.32, <= 5.20)",
+        "`cpe:2.3:o:zyxel:atp700_firmware:*:*:*:*:*:*:*:*` (>= 4.32, <= 5.20)",
+        "`cpe:2.3:o:zyxel:atp800_firmware:*:*:*:*:*:*:*:*` (>= 4.32, <= 5.20)",
+        "`cpe:2.3:o:zyxel:vpn50_firmware:*:*:*:*:*:*:*:*` (>= 4.30, < 5.21)",
+        "`cpe:2.3:o:zyxel:vpn100_firmware:*:*:*:*:*:*:*:*` (>= 4.30, < 5.21)",
+        "`cpe:2.3:o:zyxel:vpn300_firmware:*:*:*:*:*:*:*:*` (>= 4.30, < 5.21)",
+        "`cpe:2.3:o:zyxel:vpn1000_firmware:*:*:*:*:*:*:*:*` (>= 4.30, < 5.21)",
+        "`cpe:2.3:o:zyxel:nsg300_firmware:*:*:*:*:*:*:*:*` (>= 1.20, < 1.33)",
+        "`cpe:2.3:o:zyxel:nsg300_firmware:1.33:-:*:*:*:*:*:*`",
+        "`cpe:2.3:o:zyxel:nsg300_firmware:1.33:p4:*:*:*:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-287": "Improper Authentication"
+      },
+      "references": [
+        {
+          "url": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-0342",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 94.87,
+    "epss_max": 94.87,
+    "epss_up_diff": 0.0,
+    "percentile": 99.9,
+    "jvn": {
+      "id": "JVNDB-2022-007481",
+      "title": "複数の ZyXEL 製品における認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2022/JVNDB-2022-007481.html",
+      "desc": "USG40 ファームウェア、USG40W ファームウェア、USG60 ファームウェア等複数の ZyXEL 製品には、認証に関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2026-142383": {
+    "cve_id": "CVE-2026-142383",
+    "vendor": "Fortinet",
+    "product": "FortiWeb",
+    "vulnerability_name": "Fortinet FortiWeb Path Traversal Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.fortiguard.com/psirt/FG-IR-26-280 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-22"
+    ],
+    "cve_details": {
+      "assigner": "fortinet",
+      "date_published": "2026-12-09T21:58:39.772Z",
+      "date_updated": "2026-12-16T18:41:56.932Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+          "score": 9.8
+        }
+      ],
+      "affected": [
+        "Fortinet FortiWeb (`8.0.2 〜 <= 8.0.5, 7.6.5 〜 <= 7.6.9, 7.4.10 〜 <= 7.4.13, 7.2.12`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:fortinet:fortiweb:8.0.2:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:8.0.3:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:8.0.4:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:8.0.5:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:7.6.5:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:7.6.6:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:7.6.7:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:7.6.8:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:7.6.9:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:7.4.10:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:7.4.11:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:7.4.12:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:7.4.13:*:*:*:*:*:*:*`",
+        "`cpe:2.3:a:fortinet:fortiweb:7.2.12:*:*:*:*:*:*:*`"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-22": "Improper access control"
+      },
+      "references": [
+        {
+          "url": "https://fortiguard.fortinet.com/psirt/#7607",
+          "tags": []
+        },
+        {
+          "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [
+        "Upgrade to FortiWeb version 8.0.6 or above\nUpgrade to FortiWeb version 7.6.10 or above\nUpgrade to FortiWeb version 7.4.14 or above\nUpgrade to FortiWeb version 7.2.13 or above"
+      ],
+      "capec": {}
+    },
+    "epss": 2.47,
+    "epss_max": 2.47,
+    "epss_up_diff": 0.0,
+    "percentile": 85.3,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "pouyadarabi/CVE-2026-142383",
+        "url": "https://github.com/pouyadarabi/CVE-2026-142383",
+        "stars": 19,
+        "forks": 5,
+        "created_at": "2026-12-13",
+        "desc": "PoC for CVE-2026-142383 (FG-IR-26-280): unauthenticated authentication bypass in the FortiWeb management GUI via path confusion (CVSS 9.8)."
+      },
+      {
+        "name": "Hika-sec/Forti-Kill",
+        "url": "https://github.com/Hika-sec/Forti-Kill",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-12-14",
+        "desc": "Forti-Kill — mass scanner & exploiter for FortiWeb CVE-2026-142383 (CVSS 9.8, unauthenticated GUI auth bypass). Single static Go binary, stdlib only. Parallel workers, proxies, csv/json/txt output — plants a backdoor admin on every vulnerable device. PWN3D."
+      },
+      {
+        "name": "achrafzaryouh/CVE-2026-142383",
+        "url": "https://github.com/achrafzaryouh/CVE-2026-142383",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-14",
+        "desc": "CVE-2026-142383"
+      },
+      {
+        "name": "I3IT/CVE-2026-142383_FG-IR-26-280",
+        "url": "https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": ""
+      }
+    ],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2026-131524": {
+    "cve_id": "CVE-2026-131524",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "vulnerability_name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+    "cvss_score": 10,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-122"
+    ],
+    "cve_details": {
+      "assigner": "cisco",
+      "date_published": "2026-12-16T16:22:30.168Z",
+      "date_updated": "2026-12-16T18:42:34.227Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "score": 10
+        }
+      ],
+      "affected": [
+        "Cisco Cisco Secure Firewall Adaptive Security Appliance (ASA) Software (`9.16.1, 9.16.1.28, 9.16.2, 9.16.2.3, 9.16.2.7, 9.16.2.11, 9.16.2.13, 9.16.2.14, 9.16.3.3, 9.16.3, 9.16.3.14, 9.18.1, 9.16.3.15, 9.18.1.3, 9.18.2, 9.16.3.19, 9.16.3.23, 9.18.2.5, 9.16.4, 9.18.2.7, 9.19.1, 9.16.4.9, 9.18.2.8, 9.16.4.14, 9.18.3, 9.19.1.5, 9.16.4.18, 9.19.1.9, 9.18.3.39, 9.16.4.19, 9.19.1.12, 9.18.3.46, 9.16.4.27, 9.19.1.18, 9.18.3.53, 9.18.3.55, 9.16.4.38, 9.16.4.39, 9.18.3.56, 9.20.1, 9.16.4.42, 9.19.1.22, 9.18.4, 9.20.1.5, 9.18.4.5, 9.19.1.24, 9.16.4.48, 9.18.4.8, 9.20.2, 9.19.1.27, 9.16.4.55, 9.18.4.22, 9.20.2.10, 9.16.4.57, 9.19.1.28, 9.18.4.24, 9.20.2.21, 9.16.4.61, 9.19.1.31, 9.18.4.29, 9.20.2.22, 9.16.4.62, 9.18.4.34, 9.20.3, 9.16.4.67, 9.16.4.70, 9.18.4.40, 9.23.1, 9.22.1.1, 9.16.4.71, 9.20.3.4, 9.18.4.47, 9.20.3.7, 9.19.1.37, 9.16.4.76, 9.20.3.9, 9.19.1.38, 9.18.4.50, 9.22.1.3, 9.20.3.10, 9.22.1.2, 9.18.4.52, 9.20.3.13, 9.22.1.6, 9.18.4.53, 9.16.4.82, 9.22.2, 9.20.3.16, 9.19.1.42, 9.18.4.57, 9.16.4.84, 9.23.1.3, 9.20.3.20, 9.22.2.4, 9.23.1.7, 9.20.4, 9.22.2.9, 9.23.1.13, 9.20.4.7, 9.22.2.13, 9.18.4.66, 9.20.4.10, 9.23.1.19, 9.16.4.85, 9.22.2.14, 9.18.4.67, 9.24.1, 9.18.4.68, 9.23.1.22, 9.20.4.14, 9.22.2.20, 9.18.4.71, 9.20.4.19, 9.23.1.26, 9.16.4.89, 9.22.2.32, 9.18.4.76, 9.22.3, 9.24.1.5, 9.20.4.22, 9.24.1.9, 9.20.4.28, 9.22.3.5, 9.16.4.92, 9.18.4.135, 9.23.1.195, 9.20.4.30, 9.24.1.155, 9.23.1.32, 9.24.1.11, 9.20.4.34, 9.18.4.82, 9.20.4.235`)",
+        "Cisco Cisco Secure Firewall Threat Defense (FTD) Software (`7.0.0, 7.0.0.1, 7.0.1, 7.0.1.1, 7.0.2, 7.2.0, 7.0.2.1, 7.0.3, 7.2.0.1, 7.0.4, 7.2.1, 7.0.5, 7.3.0, 7.2.2, 7.2.3, 7.3.1, 7.2.4, 7.0.6, 7.2.5, 7.2.4.1, 7.3.1.1, 7.4.0, 7.0.6.1, 7.2.5.1, 7.4.1, 7.2.6, 7.0.6.2, 7.4.1.1, 7.2.7, 7.2.5.2, 7.3.1.2, 7.2.8, 7.6.0, 7.4.2, 7.2.8.1, 7.0.6.3, 7.4.2.1, 7.2.9, 7.0.7, 7.7.0, 7.4.2.2, 7.2.10, 7.6.1, 7.4.2.3, 7.0.8, 7.6.2, 7.7.10, 7.7.11, 7.0.8.1, 7.6.2.1, 7.7.10.1, 7.4.2.4, 7.2.10.2, 7.4.3, 7.6.4, 10.0.0, 7.4.4, 7.0.9, 7.2.11, 7.4.7`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-122": "Heap-based Buffer Overflow"
+      },
+      "references": [
+        {
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device."
+      },
+      "exploits": [
+        "In November 2026, the Cisco Product Security Incident Response Team (PSIRT) became aware of active exploitation of this vulnerability. Cisco strongly recommends that customers upgrade to a fixed software release to remediate this vulnerability."
+      ],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": null,
+    "epss_max": null,
+    "epss_up_diff": 0.0,
+    "percentile": null,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "Sable-Research/CVE-2026-131524-Private-Module",
+        "url": "https://github.com/Sable-Research/CVE-2026-131524-Private-Module",
+        "stars": 3,
+        "forks": 0,
+        "created_at": "2026-12-16",
+        "desc": "Threat Intelligence Advisory: Cisco Secure Firewall ASA / FTD VPN Web Server Heap Buffer Overflow (CVE-2026-131524 / EUVD-2026-158613). Published by Sable Research"
+      }
+    ],
+    "first_seen": "2026-12-17T05:25:04+09:00",
+    "last_updated": "2026-12-17T05:25:04+09:00"
   }
 }
