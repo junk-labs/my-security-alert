@@ -395,7 +395,7 @@
     },
     "epss": 30.28,
     "epss_max": 30.28,
-    "epss_up_diff": 6.49,
+    "epss_up_diff": 0.0,
     "percentile": 98.3,
     "jvn": {
       "id": "JVNDB-2026-046786",
@@ -2672,7 +2672,7 @@
     },
     "epss": 95.76,
     "epss_max": 95.76,
-    "epss_up_diff": 7.82,
+    "epss_up_diff": 0.0,
     "percentile": 99.9,
     "jvn": {
       "id": "JVNDB-2026-047925",
@@ -2896,7 +2896,7 @@
     },
     "epss": 56.38,
     "epss_max": 56.38,
-    "epss_up_diff": 51.6,
+    "epss_up_diff": 0.0,
     "percentile": 99.1,
     "jvn": {
       "id": "JVNDB-2026-048106",
@@ -2997,7 +2997,7 @@
     },
     "epss": 26.46,
     "epss_max": 26.46,
-    "epss_up_diff": 20.6,
+    "epss_up_diff": 0.0,
     "percentile": 98.1,
     "jvn": {
       "id": "JVNDB-2026-048251",
@@ -3005,7 +3005,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048251.html",
       "desc": "Mono 上で動作する ONLYOFFICE Workspace バージョン 12.8 以下には、影響を受ける認証ページの ViewState データの整合性を検証しない問題があります。認証されていないリモート攻撃者は、この弱点を悪用して ONLYOFFICE サービスアカウントの権限で任意のコマンドを実行することが可能です。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "himfatihoner/CVE-2026-142119",
@@ -3089,7 +3089,7 @@
     },
     "epss": 85.24,
     "epss_max": 85.24,
-    "epss_up_diff": 64.53,
+    "epss_up_diff": 0.0,
     "percentile": 99.7,
     "jvn": {
       "id": "JVNDB-2026-048252",
@@ -3097,7 +3097,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048252.html",
       "desc": "VMware vCenter は VMware Directory Service に認証バイパスの脆弱性を含んでいます。Broadcom はこの問題の深刻度を最大のCVSSv3基本スコア9.8の重大（Critical）範囲と評価しています。影響を受けるバージョンは以下のとおりです。VMware vCenter Server 9.1.x.x は 9.1.2 で修正されています。VMware vCenter Server 9.0.x.x は 9.0.2.0300 で修正されています。VMware vCenter Server 8.0 は 8.0 U3m で修正されています。VMware Cloud Foundation 5.x は 5.2.5 で修正されています。VMware Telco Cloud Platform 3.0 は KB463501 で修正されています。VMware Telco Cloud Platform 4.x は KB463501 で修正されています。VMware Telco Cloud Platform 5.0.x は KB463501 で修正されています。VMware Telco Cloud Platform 5.1.x は KB463501 で修正されています。VMware Telco Cloud Platform 5.2 は KB463501 で修正されています。VMware Telco Cloud Infrastructure 3.0 は KB463501 で修正されています。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "dinosn/CVE-2026-123903",
@@ -3233,7 +3233,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2022/JVNDB-2022-017283.html",
       "desc": "アップルの iPadOS 他複数ベンダの製品には、境界外書き込みに関する脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -3333,7 +3333,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2022/JVNDB-2022-011250.html",
       "desc": "複数の Apple 製品には、境界外書き込みに関する脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -3428,7 +3428,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-015257.html",
       "desc": "Google の Google Chrome 等複数ベンダの製品には、境界外書き込みに関する脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -3624,7 +3624,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-013743.html",
       "desc": "Vercel, Inc. (旧 Zeit, Inc.) の Node.js 用 Next.js には、不正な認証に関する脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "aydinnyunus/CVE-2025-29927",
@@ -4274,7 +4274,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-036602.html",
       "desc": "FileMaker Server Web Publishing Engineにおける認可バイパスの脆弱性により、拡張特権ヘッダーを含むリクエストが、無効化されたXMLを使用したカスタムWeb公開設定を回避して、XML Web公開インターフェースにアクセスできてしまう問題がありました。この脆弱性は、FileMaker Serverバージョン26.0.3で修正されています。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -4613,7 +4613,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-020785.html",
       "desc": "iControl RESTに脆弱性が存在し、高度な権限を持つ少なくともManagerロールの認証済み攻撃者が、任意のコマンドを実行できる構成オブジェクトを作成することが可能です。注意: 技術サポートが終了（EoTS）したソフトウェアバージョンは評価されていません。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -4700,7 +4700,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-013951.html",
       "desc": "アドビの Adobe Experience Manager には、サーバサイドのリクエストフォージェリの脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -4875,7 +4875,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-022154.html",
       "desc": "Liferay の Digital Experience Platform には、クロスサイトスクリプティングの脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -4987,7 +4987,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-011750.html",
       "desc": "Grafana Labs の Grafana には、クロスサイトスクリプティングの脆弱性、オープンリダイレクトの脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "NightBloodZ/CVE-2025-4123",
@@ -5098,7 +5098,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2025/JVNDB-2025-022303.html",
       "desc": "Liferay の Digital Experience Platform および Liferay Portal には、クロスサイトスクリプティングの脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -5288,7 +5288,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-006246.html",
       "desc": "Apache Software Foundation の Apache HTTP Server 等複数ベンダの製品には、エンコードおよびエスケープに関する脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "d13-l1t3/cve-2024-38474",
@@ -5432,7 +5432,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-014426.html",
       "desc": "Liferay の Digital Experience Platform には、オープンリダイレクトの脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -5526,7 +5526,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2024/JVNDB-2024-008496.html",
       "desc": "Argo Project Authors の Argo CD には、重要な機能に対する認証の欠如に関する脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -5703,7 +5703,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2023/JVNDB-2023-015290.html",
       "desc": "Apache Software Foundation の Apache Tomcat 等複数ベンダの製品には、HTTP trailer ヘッダを正しく解析しないため、入力確認に関する脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -5815,7 +5815,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2022/JVNDB-2022-007481.html",
       "desc": "USG40 ファームウェア、USG40W ファームウェア、USG60 ファームウェア等複数の ZyXEL 製品には、認証に関する脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
@@ -6025,5 +6025,189 @@
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
     "last_updated": "2026-12-17T05:25:04+09:00"
+  },
+  "CVE-2026-145705": {
+    "cve_id": "CVE-2026-145705",
+    "vendor": "Microsoft",
+    "product": "Windows",
+    "vulnerability_name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "desc": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+    "cvss_score": 7.5,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-125"
+    ],
+    "cve_details": {
+      "assigner": "microsoft",
+      "date_published": "2026-12-08T17:52:34.031Z",
+      "date_updated": "2026-12-17T01:02:19.778Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
+          "score": 7.5
+        }
+      ],
+      "affected": [
+        "Microsoft Windows 10 Version 1809 (`10.0.17763.0 〜 < 10.0.17763.9623`)",
+        "Microsoft Windows 10 Version 21H2 (`10.0.19044.0 〜 < 10.0.19044.7940`)",
+        "Microsoft Windows 10 Version 22H2 (`10.0.19045.0 〜 < 10.0.19045.7940`)",
+        "Microsoft Windows 11 Version 24H2 (`10.0.26100.0 〜 < 10.0.26100.10248`)",
+        "Microsoft Windows 11 Version 25H2 (`10.0.26200.0 〜 < 10.0.26200.10248`)",
+        "Microsoft Windows 11 version 26H1 (`10.0.28000.0 〜 < 10.0.28000.3779`)",
+        "Microsoft Windows 11 Version 26H2 (`10.0.26300.0 〜 < 10.0.26300.10248`)",
+        "Microsoft Windows Server 2019 (`10.0.17763.0 〜 < 10.0.17763.9623`)",
+        "Microsoft Windows Server 2019 (Server Core installation) (`10.0.17763.0 〜 < 10.0.17763.9623`)",
+        "Microsoft Windows Server 2022 (`10.0.20348.0 〜 < 10.0.20348.6016`)",
+        "Microsoft Windows Server 2025 (`10.0.26100.0 〜 < 10.0.26100.34029`)",
+        "Microsoft Windows Server 2025 (Server Core installation) (`10.0.26100.0 〜 < 10.0.26100.34029`)",
+        "Siemens Desigo CC family V10 (`0 〜 < *`)",
+        "Siemens Desigo CC family V8 (`0 〜 < *`)",
+        "Siemens Desigo CC family V9 (`0 〜 < *`)",
+        "Siemens SENTRON Powermanager V10 (`0 〜 < *`)",
+        "Siemens SENTRON Powermanager V8 (`0 〜 < *`)",
+        "Siemens SENTRON Powermanager V9 (`0 〜 < *`)",
+        "Siemens SiPass (`0 〜 < *`)",
+        "Siemens SIPORT (`0 〜 < *`)",
+        "Siemens Siveillance Video (`0 〜 < *`)",
+        "Siemens BMS - Brake Measurement System (`0 〜 < *`)",
+        "Siemens Fleetware (`0 〜 < *`)",
+        "Siemens PCK - Profile Check (`0 〜 < *`)",
+        "Siemens PMS - Pantograph Measurement System (`0 〜 < *`)",
+        "Siemens PSCK3D - Profile & Surface Check 3D (`0 〜 < *`)",
+        "Siemens RailStudio (`0 〜 < *`)",
+        "Siemens SCK2D - Surface Check 2D (`0 〜 < *`)",
+        "Siemens SMS - Straightness Measuring Machine (`0 〜 < *`)",
+        "Siemens UPMS - Under Press Measurement System (`0 〜 < *`)",
+        "Siemens WCH - Wheel Check Hot (`0 〜 < *`)",
+        "Siemens WPMS - Wheel Profile Measurement System (`0 〜 < *`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-125": "Out-of-bounds Read"
+      },
+      "references": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+          "tags": [
+            "vendor-advisory",
+            "patch"
+          ]
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-774070.html",
+          "tags": []
+        },
+        {
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-476645.html",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145705",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 76.91,
+    "epss_max": 76.91,
+    "epss_up_diff": 0.0,
+    "percentile": 99.6,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "YOLOP0wn/iis2bleed-exploit",
+        "url": "https://github.com/YOLOP0wn/iis2bleed-exploit",
+        "stars": 48,
+        "forks": 10,
+        "created_at": "2026-12-11",
+        "desc": "Exploit for CVE-2026-145705 aka iis2bleed"
+      },
+      {
+        "name": "caveeroo/IIS2BLEED",
+        "url": "https://github.com/caveeroo/IIS2BLEED",
+        "stars": 42,
+        "forks": 14,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-145705 PoC. Authorized testing only."
+      },
+      {
+        "name": "Ibonok/CVE-2026-145705-Poc",
+        "url": "https://github.com/Ibonok/CVE-2026-145705-Poc",
+        "stars": 11,
+        "forks": 3,
+        "created_at": "2026-12-08",
+        "desc": "Poc for CVE-2026-145705 AI slopped"
+      },
+      {
+        "name": "shamo0/CVE-2026-145705-iis2bleed-Scanner",
+        "url": "https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner",
+        "stars": 7,
+        "forks": 2,
+        "created_at": "2026-12-09",
+        "desc": "Detects the http.sys out-of-bounds read primitive behind CVE-2026-145705 (iis2bleed) over HTTP/2. It confirms the vulnerability fingerprint only"
+      },
+      {
+        "name": "soufianetahiri/iis2bleed-nemesiis-iocs",
+        "url": "https://github.com/soufianetahiri/iis2bleed-nemesiis-iocs",
+        "stars": 4,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "IOCs for CVE-2026-145705 (IIS2Bleed) and CVE-2026-142748 (NemesIIS), observed in a lab"
+      },
+      {
+        "name": "Secragon/iis2bleed-radar",
+        "url": "https://github.com/Secragon/iis2bleed-radar",
+        "stars": 3,
+        "forks": 0,
+        "created_at": "2026-12-08",
+        "desc": "Find IIS websites and prioritize exposure to IIS2Bleed - CVE-2026-145705 and NemesIIS - CVE-2026-142748"
+      },
+      {
+        "name": "Hann1bl3L3ct3r/IIS2Bleed",
+        "url": "https://github.com/Hann1bl3L3ct3r/IIS2Bleed",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-11",
+        "desc": "CVE-2026-145705 http.sys leak to ViewState RCE"
+      },
+      {
+        "name": "JW-0042/server-update-manager",
+        "url": "https://github.com/JW-0042/server-update-manager",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-12-11",
+        "desc": "Windows GUI tool for SCCM/Software Center updates, IIS detection, and restarts over WinRM with per-server concurrent jobs — ideal for quickly patching IIS2Bleed (CVE-2026-145705) & NemesIIS (CVE-2026-142748). Open-source (MIT; attribution to JW-0042 required for forks)."
+      },
+      {
+        "name": "achrafzaryouh/CVE-2026-145705",
+        "url": "https://github.com/achrafzaryouh/CVE-2026-145705",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-12-08",
+        "desc": "CVE-2026-145705"
+      }
+    ],
+    "first_seen": "2026-12-17T10:35:15+09:00",
+    "last_updated": "2026-12-17T10:35:15+09:00"
   }
 }
