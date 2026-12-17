@@ -2570,10 +2570,10 @@
         "CAPEC-153": "CAPEC-153 Input Data Manipulation"
       }
     },
-    "epss": 4.32,
+    "epss": 1.61,
     "epss_max": 4.32,
     "epss_up_diff": 0.0,
-    "percentile": 91.6,
+    "percentile": 77.1,
     "jvn": {
       "id": "JVNDB-2026-047570",
       "title": "Palo Alto NetworksのPAN-OS等の複数製品におけるデジタル署名の検証に関する脆弱性",
@@ -2592,7 +2592,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-17T16:43:44+09:00"
   },
   "CVE-2026-105519": {
     "cve_id": "CVE-2026-105519",
@@ -2670,10 +2670,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 95.76,
+    "epss": 87.94,
     "epss_max": 95.76,
     "epss_up_diff": 0.0,
-    "percentile": 99.9,
+    "percentile": 99.8,
     "jvn": {
       "id": "JVNDB-2026-047925",
       "title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるパスの等価性の不適切な解決に関する脆弱性",
@@ -2740,7 +2740,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-17T16:43:44+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -2894,10 +2894,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 56.38,
+    "epss": 4.78,
     "epss_max": 56.38,
     "epss_up_diff": 0.0,
-    "percentile": 99.1,
+    "percentile": 92.3,
     "jvn": {
       "id": "JVNDB-2026-048106",
       "title": "vitejs等の複数ベンダの製品におけるエンコードおよびエスケープに関する脆弱性",
@@ -2924,7 +2924,7 @@
       }
     ],
     "first_seen": "2026-12-12T19:44:31+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-17T16:43:44+09:00"
   },
   "CVE-2026-142119": {
     "cve_id": "CVE-2026-142119",
@@ -3226,7 +3226,7 @@
     "epss": 1.19,
     "epss_max": 1.19,
     "epss_up_diff": 0.0,
-    "percentile": 69.4,
+    "percentile": 69.5,
     "jvn": {
       "id": "JVNDB-2022-017283",
       "title": "アップルの iPadOS 他複数ベンダの製品における境界外書き込みに関する脆弱性",
@@ -3236,7 +3236,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-17T16:43:44+09:00"
   },
   "CVE-2022-26771": {
     "cve_id": "CVE-2022-26771",
@@ -3326,7 +3326,7 @@
     "epss": 1.1,
     "epss_max": 1.1,
     "epss_up_diff": 0.0,
-    "percentile": 67.3,
+    "percentile": 67.4,
     "jvn": {
       "id": "JVNDB-2022-011250",
       "title": "複数の Apple 製品における境界外書き込みに関する脆弱性",
@@ -3336,7 +3336,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-17T16:43:44+09:00"
   },
   "CVE-2024-3157": {
     "cve_id": "CVE-2024-3157",
@@ -3418,10 +3418,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.85,
-    "epss_max": 0.85,
+    "epss": 0.86,
+    "epss_max": 0.86,
     "epss_up_diff": 0.0,
-    "percentile": 59.8,
+    "percentile": 60.1,
     "jvn": {
       "id": "JVNDB-2024-015257",
       "title": "Google の Google Chrome 等複数ベンダの製品における境界外書き込みに関する脆弱性",
@@ -3431,7 +3431,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-17T16:43:44+09:00"
   },
   "CVE-2026-120017": {
     "cve_id": "CVE-2026-120017",
