@@ -262,10 +262,10 @@
         "CAPEC-180": "CAPEC-180 Exploiting Incorrectly Configured Access Control Security Levels"
       }
     },
-    "epss": 16.85,
-    "epss_max": 16.85,
-    "epss_up_diff": 0.0,
-    "percentile": 97.2,
+    "epss": 77.3,
+    "epss_max": 77.3,
+    "epss_up_diff": 60.45,
+    "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2026-045383",
       "title": "Drupalにおける重要な機能に対する認証の欠如に関する脆弱性",
@@ -292,7 +292,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-18T02:19:46+09:00"
   },
   "CVE-2026-133968": {
     "cve_id": "CVE-2026-133968",
@@ -756,7 +756,7 @@
     "cve_details": {
       "assigner": "sap",
       "date_published": "2025-11-11T00:14:02.774Z",
-      "date_updated": "2026-11-21T04:55:22.428Z",
+      "date_updated": "2026-12-17T15:50:37.561Z",
       "vectors": [
         {
           "source": "cna",
@@ -805,7 +805,7 @@
     "epss": 1.1,
     "epss_max": 1.1,
     "epss_up_diff": 0.0,
-    "percentile": 67.3,
+    "percentile": 67.4,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -819,7 +819,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-17T16:43:44+09:00"
+    "last_updated": "2026-12-18T02:19:46+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -1009,7 +1009,7 @@
     "epss": 3.09,
     "epss_max": 3.13,
     "epss_up_diff": 0.0,
-    "percentile": 88.3,
+    "percentile": 88.4,
     "jvn": {
       "id": "JVNDB-2024-029405",
       "title": "Synology Inc. の Synology BeeStation OS および DiskStation Manager におけるエンコードおよびエスケープに関する脆弱性",
@@ -1036,7 +1036,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-18T02:19:46+09:00"
   },
   "CVE-2026-40217": {
     "cve_id": "CVE-2026-40217",
@@ -4234,7 +4234,7 @@
     "epss": 0.97,
     "epss_max": 0.97,
     "epss_up_diff": 0.0,
-    "percentile": 63.7,
+    "percentile": 63.8,
     "jvn": {
       "id": "JVNDB-2026-045249",
       "title": "Mitel Networks CorporationのMiCollabにおける安全でない失敗処理に関する脆弱性",
@@ -4244,7 +4244,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-18T02:19:46+09:00"
   },
   "CVE-2026-133275": {
     "cve_id": "CVE-2026-133275",
@@ -4396,7 +4396,7 @@
     "epss": 1.13,
     "epss_max": 1.13,
     "epss_up_diff": 0.0,
-    "percentile": 67.9,
+    "percentile": 68.0,
     "jvn": {
       "id": "JVNDB-2026-045251",
       "title": "Mitel Networks CorporationのMiCollabにおける弱い認証に関する脆弱性",
@@ -4406,7 +4406,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-12T02:06:20+09:00"
+    "last_updated": "2026-12-18T02:19:46+09:00"
   },
   "CVE-2026-133303": {
     "cve_id": "CVE-2026-133303",
