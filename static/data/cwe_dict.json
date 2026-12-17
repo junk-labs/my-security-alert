@@ -23,6 +23,7 @@
   "CWE-140": "区切り文字の不適切な無害化",
   "CWE-158": "NULLバイトまたはNUL文字の不適切な無害化",
   "CWE-177": "URLエンコーディング (16進エンコーディング) の不適切な処理",
+  "CWE-184": "Incomplete list of disallowed inputs",
   "CWE-190": "整数オーバーフロー",
   "CWE-200": "機密情報の漏えい",
   "CWE-209": "Generation of Error Message Containing Sensitive Information",
@@ -99,6 +100,7 @@
   "CAPEC-153": "CAPEC-153 Input Data Manipulation",
   "CAPEC-180": "CAPEC-180 Exploiting Incorrectly Configured Access Control Security Levels",
   "CAPEC-194": "データ送信元の偽装 (なりすまし)",
+  "CAPEC-233": "CAPEC-233 Privilege Escalation",
   "CAPEC-234": "高権限の実行中プログラムの制御奪取 (特権プロセスの乗っ取り)",
   "CAPEC-242": "不正なプログラムコードの注入・実行 (コードインジェクション)",
   "CAPEC-586": "細工されたデータの注入による不正処理 (オブジェクトインジェクション)"
