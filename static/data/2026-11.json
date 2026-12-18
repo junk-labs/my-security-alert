@@ -101,7 +101,7 @@
     "epss": 1.12,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 67.8,
+    "percentile": 67.9,
     "jvn": {
       "id": "JVNDB-2026-044941",
       "title": "optimizelyのWeb Experimentationにおける重要な状態データの外部制御に関する脆弱性",
@@ -111,7 +111,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-17T16:43:44+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-131914": {
     "cve_id": "CVE-2026-131914",
@@ -264,7 +264,7 @@
     },
     "epss": 77.3,
     "epss_max": 77.3,
-    "epss_up_diff": 60.45,
+    "epss_up_diff": 0.0,
     "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2026-045383",
@@ -471,7 +471,7 @@
     "epss": 1.86,
     "epss_max": 1.86,
     "epss_up_diff": 0.0,
-    "percentile": 80.3,
+    "percentile": 80.4,
     "jvn": {
       "id": "JVNDB-2026-044980",
       "title": "n-ableのMailAssureにおけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -490,7 +490,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -802,10 +802,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.1,
-    "epss_max": 1.1,
+    "epss": 1.19,
+    "epss_max": 1.19,
     "epss_up_diff": 0.0,
-    "percentile": 67.4,
+    "percentile": 69.4,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -819,7 +819,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-76466": {
     "cve_id": "CVE-2026-76466",
@@ -3957,7 +3957,7 @@
     "epss": 5.09,
     "epss_max": 5.09,
     "epss_up_diff": 0.0,
-    "percentile": 92.7,
+    "percentile": 92.8,
     "jvn": {
       "id": "JVNDB-2025-005564",
       "title": "Danfoss 製 AK-SM 8xxA シリーズにおける複数の脆弱性",
@@ -3992,7 +3992,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2023-25914": {
     "cve_id": "CVE-2023-25914",
@@ -4316,7 +4316,7 @@
     "epss": 0.9,
     "epss_max": 0.9,
     "epss_up_diff": 0.0,
-    "percentile": 61.5,
+    "percentile": 61.6,
     "jvn": {
       "id": "JVNDB-2026-045253",
       "title": "Mitel Networks CorporationのMiCollabにおける危険なタイプのファイルの無制限アップロードに関する脆弱性",
@@ -4326,7 +4326,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-133311": {
     "cve_id": "CVE-2026-133311",
@@ -4975,7 +4975,7 @@
     "epss": 0.92,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 62.0,
+    "percentile": 62.1,
     "jvn": {
       "id": "JVNDB-2026-045669",
       "title": "TYPO3 AssociationのTYPO3におけるエラーメッセージによる情報漏えいに関する脆弱性",
@@ -4985,7 +4985,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-61500": {
     "cve_id": "CVE-2026-61500",

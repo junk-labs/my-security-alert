@@ -142,7 +142,7 @@
     "epss": 11.68,
     "epss_max": 11.68,
     "epss_up_diff": 0.0,
-    "percentile": 96.2,
+    "percentile": 96.3,
     "jvn": {
       "id": "JVNDB-2026-046609",
       "title": "マイクロソフトのAzure API Management (APIM)における不正な認証に関する脆弱性",
@@ -152,7 +152,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-18T16:09:05+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -223,10 +223,10 @@
         "CAPEC-180": "CAPEC-180 Exploiting Incorrectly Configured Access Control Security Levels"
       }
     },
-    "epss": 37.15,
+    "epss": 32.87,
     "epss_max": 37.15,
     "epss_up_diff": 0.0,
-    "percentile": 98.6,
+    "percentile": 98.4,
     "jvn": {
       "id": "JVNDB-2026-046624",
       "title": "Ping IdentityのPingIDMにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性",
@@ -245,7 +245,7 @@
       }
     ],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-18T16:09:05+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-80326": {
     "cve_id": "CVE-2026-80326",
@@ -316,10 +316,10 @@
         "CAPEC-1": "CAPEC-1 Accessing Functionality Not Properly Constrained by ACLs"
       }
     },
-    "epss": 2.53,
+    "epss": 2.0,
     "epss_max": 2.53,
     "epss_up_diff": 0.0,
-    "percentile": 85.7,
+    "percentile": 81.9,
     "jvn": {
       "id": "JVNDB-2026-046623",
       "title": "Ping IdentityのPingIDMにおけるパーミッションの不適切な保持に関する脆弱性",
@@ -329,7 +329,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-18T16:09:05+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-145693": {
     "cve_id": "CVE-2026-145693",
@@ -791,7 +791,7 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 99.8,
+    "epss": 99.81,
     "epss_max": 99.99,
     "epss_up_diff": 0.0,
     "percentile": 100.0,
@@ -1701,7 +1701,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-18T16:09:05+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -2694,8 +2694,8 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 98.57,
-    "epss_max": 98.57,
+    "epss": 99.18,
+    "epss_max": 99.18,
     "epss_up_diff": 0.0,
     "percentile": 99.9,
     "jvn": {
@@ -2764,7 +2764,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-18T16:09:05+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -3247,10 +3247,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.9,
-    "epss_max": 1.9,
+    "epss": 2.25,
+    "epss_max": 2.25,
     "epss_up_diff": 0.0,
-    "percentile": 80.7,
+    "percentile": 83.8,
     "jvn": {
       "id": "JVNDB-2022-017283",
       "title": "アップルの iPadOS 他複数ベンダの製品における境界外書き込みに関する脆弱性",
@@ -3260,7 +3260,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2022-26771": {
     "cve_id": "CVE-2022-26771",
@@ -3347,10 +3347,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.34,
-    "epss_max": 2.34,
+    "epss": 2.8,
+    "epss_max": 2.8,
     "epss_up_diff": 0.0,
-    "percentile": 84.5,
+    "percentile": 87.2,
     "jvn": {
       "id": "JVNDB-2022-011250",
       "title": "複数の Apple 製品における境界外書き込みに関する脆弱性",
@@ -3360,7 +3360,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2024-3157": {
     "cve_id": "CVE-2024-3157",
@@ -3442,10 +3442,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.64,
-    "epss_max": 1.64,
+    "epss": 1.85,
+    "epss_max": 1.85,
     "epss_up_diff": 0.0,
-    "percentile": 77.6,
+    "percentile": 80.2,
     "jvn": {
       "id": "JVNDB-2024-015257",
       "title": "Google の Google Chrome 等複数ベンダの製品における境界外書き込みに関する脆弱性",
@@ -3455,7 +3455,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-120017": {
     "cve_id": "CVE-2026-120017",
@@ -3520,15 +3520,15 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.97,
-    "epss_max": 0.97,
+    "epss": 1.08,
+    "epss_max": 1.08,
     "epss_up_diff": 0.0,
-    "percentile": 63.6,
+    "percentile": 66.8,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2025-29927": {
     "cve_id": "CVE-2025-29927",
@@ -3638,8 +3638,8 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 99.21,
-    "epss_max": 99.22,
+    "epss": 99.48,
+    "epss_max": 99.48,
     "epss_up_diff": 0.0,
     "percentile": 99.9,
     "jvn": {
@@ -4220,7 +4220,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-86934": {
     "cve_id": "CVE-2026-86934",
@@ -4288,10 +4288,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.81,
-    "epss_max": 0.81,
-    "epss_up_diff": 0.0,
-    "percentile": 58.7,
+    "epss": 10.48,
+    "epss_max": 10.48,
+    "epss_up_diff": 9.67,
+    "percentile": 96.0,
     "jvn": {
       "id": "JVNDB-2026-036602",
       "title": "Claris International Inc. (旧 FileMaker, Inc)のFileMaker Serverにおけるユーザ制御の鍵による認証回避に関する脆弱性",
@@ -4301,7 +4301,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-58072": {
     "cve_id": "CVE-2026-58072",
@@ -4368,15 +4368,15 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.29,
-    "epss_max": 1.29,
+    "epss": 1.44,
+    "epss_max": 1.44,
     "epss_up_diff": 0.0,
-    "percentile": 71.6,
+    "percentile": 74.7,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-58073": {
     "cve_id": "CVE-2026-58073",
@@ -4443,10 +4443,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.53,
-    "epss_max": 1.53,
+    "epss": 1.63,
+    "epss_max": 1.63,
     "epss_up_diff": 0.0,
-    "percentile": 76.1,
+    "percentile": 77.5,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -4460,7 +4460,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-41225": {
     "cve_id": "CVE-2026-41225",
@@ -4627,10 +4627,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.79,
-    "epss_max": 0.79,
+    "epss": 0.86,
+    "epss_max": 0.86,
     "epss_up_diff": 0.0,
-    "percentile": 58.0,
+    "percentile": 60.3,
     "jvn": {
       "id": "JVNDB-2026-020785",
       "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)等の複数製品における特権 API の不適切な使用に関する脆弱性",
@@ -4640,7 +4640,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2025-54249": {
     "cve_id": "CVE-2025-54249",
@@ -4714,10 +4714,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 24.63,
-    "epss_max": 24.63,
+    "epss": 25.79,
+    "epss_max": 25.79,
     "epss_up_diff": 0.0,
-    "percentile": 98.0,
+    "percentile": 98.1,
     "jvn": {
       "id": "JVNDB-2025-013951",
       "title": "アドビの Adobe Experience Manager におけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -4727,7 +4727,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2025-4576": {
     "cve_id": "CVE-2025-4576",
@@ -5001,7 +5001,7 @@
         "CAPEC-204": "CAPEC-204"
       }
     },
-    "epss": 98.81,
+    "epss": 98.7,
     "epss_max": 98.81,
     "epss_up_diff": 0.0,
     "percentile": 99.9,
@@ -5039,7 +5039,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2025-4388": {
     "cve_id": "CVE-2025-4388",
@@ -5112,8 +5112,8 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 16.56,
-    "epss_max": 16.56,
+    "epss": 17.14,
+    "epss_max": 17.14,
     "epss_up_diff": 0.0,
     "percentile": 97.2,
     "jvn": {
@@ -5125,7 +5125,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2025-46337": {
     "cve_id": "CVE-2025-46337",
@@ -5214,15 +5214,15 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.36,
-    "epss_max": 1.36,
+    "epss": 1.6,
+    "epss_max": 1.6,
     "epss_up_diff": 0.0,
-    "percentile": 73.3,
+    "percentile": 77.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2024-38474": {
     "cve_id": "CVE-2024-38474",
@@ -5302,10 +5302,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 4.12,
-    "epss_max": 4.12,
+    "epss": 4.45,
+    "epss_max": 4.45,
     "epss_up_diff": 0.0,
-    "percentile": 91.3,
+    "percentile": 91.9,
     "jvn": {
       "id": "JVNDB-2024-006246",
       "title": "Apache Software Foundation の Apache HTTP Server 等複数ベンダの製品におけるエンコードおよびエスケープに関する脆弱性",
@@ -5324,7 +5324,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2024-25608": {
     "cve_id": "CVE-2024-25608",
@@ -5446,10 +5446,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.96,
-    "epss_max": 1.96,
+    "epss": 2.06,
+    "epss_max": 2.06,
     "epss_up_diff": 0.0,
-    "percentile": 81.4,
+    "percentile": 82.3,
     "jvn": {
       "id": "JVNDB-2024-014426",
       "title": "Liferay の Digital Experience Platform におけるオープンリダイレクトの脆弱性",
@@ -5459,7 +5459,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2024-37152": {
     "cve_id": "CVE-2024-37152",
@@ -5540,10 +5540,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 18.62,
-    "epss_max": 18.62,
+    "epss": 19.99,
+    "epss_max": 19.99,
     "epss_up_diff": 0.0,
-    "percentile": 97.4,
+    "percentile": 97.6,
     "jvn": {
       "id": "JVNDB-2024-008496",
       "title": "Argo Project Authors の Argo CD における重要な機能に対する認証の欠如に関する脆弱性",
@@ -5553,7 +5553,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2023-45648": {
     "cve_id": "CVE-2023-45648",
@@ -5717,10 +5717,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 25.19,
-    "epss_max": 25.19,
+    "epss": 27.81,
+    "epss_max": 27.81,
     "epss_up_diff": 0.0,
-    "percentile": 98.0,
+    "percentile": 98.2,
     "jvn": {
       "id": "JVNDB-2023-015290",
       "title": "Apache Software Foundation の Apache Tomcat 等複数ベンダの製品における入力確認に関する脆弱性",
@@ -5730,7 +5730,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2022-0342": {
     "cve_id": "CVE-2022-0342",
@@ -5829,7 +5829,7 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 99.93,
+    "epss": 99.83,
     "epss_max": 99.93,
     "epss_up_diff": 0.0,
     "percentile": 100.0,
@@ -5842,7 +5842,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-142383": {
     "cve_id": "CVE-2026-142383",
@@ -5926,10 +5926,10 @@
       ],
       "capec": {}
     },
-    "epss": 4.79,
-    "epss_max": 4.79,
-    "epss_up_diff": 0.0,
-    "percentile": 92.3,
+    "epss": 58.13,
+    "epss_max": 58.13,
+    "epss_up_diff": 53.34,
+    "percentile": 99.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -5967,7 +5967,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-131524": {
     "cve_id": "CVE-2026-131524",
@@ -6031,10 +6031,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 9.44,
-    "epss_max": 9.44,
+    "epss": 9.85,
+    "epss_max": 9.85,
     "epss_up_diff": 0.0,
-    "percentile": 95.6,
+    "percentile": 95.8,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -6056,7 +6056,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-145705": {
     "cve_id": "CVE-2026-145705",
@@ -6159,10 +6159,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 74.58,
-    "epss_max": 76.91,
+    "epss": 79.04,
+    "epss_max": 79.04,
     "epss_up_diff": 0.0,
-    "percentile": 99.5,
+    "percentile": 99.6,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -6240,7 +6240,7 @@
       }
     ],
     "first_seen": "2026-12-17T10:35:15+09:00",
-    "last_updated": "2026-12-18T16:09:05+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-151754": {
     "cve_id": "CVE-2026-151754",
@@ -6313,15 +6313,20 @@
         "CAPEC-88": "CAPEC-88 OS Command Injection"
       }
     },
-    "epss": 1.15,
-    "epss_max": 1.15,
+    "epss": 2.3,
+    "epss_max": 2.3,
     "epss_up_diff": 0.0,
-    "percentile": 68.4,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 84.2,
+    "jvn": {
+      "id": "JVNDB-2026-048705",
+      "title": "バラクーダネットワークスのemail security gateway 300 ファームウェア等の複数製品における複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048705.html",
+      "desc": "Barracuda Email Security Gatewayのバージョン9.4.0.033以前のビルドにおいて、メールログ関連のWebエンドポイントでOSコマンドに使用される特殊な要素が適切に無害化されていないため、認証されていないリモートの攻撃者が、このエンドポイントで処理されるログに細工されたメールメタデータを出現させることで、Webサービスの権限でオペレーティングシステムコマンドを実行できる可能性があります。悪用のためには、細工されたログエントリが受け入れられて処理される必要があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-18T08:51:15+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-154269": {
     "cve_id": "CVE-2026-154269",
@@ -6343,7 +6348,7 @@
     "cve_details": {
       "assigner": "drupal",
       "date_published": "2026-12-17T20:24:33.512Z",
-      "date_updated": "2026-12-17T20:58:23.888Z",
+      "date_updated": "2026-12-18T04:55:24.570Z",
       "vectors": [
         {
           "source": "adp",
@@ -6385,10 +6390,10 @@
         "CAPEC-87": "CAPEC-87 Forceful Browsing"
       }
     },
-    "epss": null,
-    "epss_max": null,
+    "epss": 0.6,
+    "epss_max": 0.6,
     "epss_up_diff": 0.0,
-    "percentile": null,
+    "percentile": 50.5,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -6402,7 +6407,7 @@
       }
     ],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-18T08:51:15+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   },
   "CVE-2026-133146": {
     "cve_id": "CVE-2026-133146",
@@ -6423,7 +6428,7 @@
     "cve_details": {
       "assigner": "Ping Identity",
       "date_published": "2026-12-17T16:05:59.261Z",
-      "date_updated": "2026-12-17T21:01:45.982Z",
+      "date_updated": "2026-12-18T04:55:38.333Z",
       "vectors": [
         {
           "source": "cna",
@@ -6469,14 +6474,14 @@
         "CAPEC-233": "CAPEC-233 Privilege Escalation"
       }
     },
-    "epss": null,
-    "epss_max": null,
+    "epss": 0.85,
+    "epss_max": 0.85,
     "epss_up_diff": 0.0,
-    "percentile": null,
+    "percentile": 60.0,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-18T08:51:15+09:00"
+    "last_updated": "2026-12-19T01:54:37+09:00"
   }
 }
