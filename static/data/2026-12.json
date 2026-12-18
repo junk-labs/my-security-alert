@@ -96,7 +96,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-03T23:20:54.796Z",
-      "date_updated": "2026-12-17T01:02:36.661Z",
+      "date_updated": "2026-12-17T22:32:32.589Z",
       "vectors": [
         {
           "source": "cna",
@@ -152,7 +152,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-18T16:09:05+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -173,7 +173,7 @@
     "cve_details": {
       "assigner": "Ping Identity",
       "date_published": "2026-12-02T20:46:50.669Z",
-      "date_updated": "2026-12-05T04:55:35.102Z",
+      "date_updated": "2026-12-18T04:55:21.131Z",
       "vectors": [
         {
           "source": "cna",
@@ -245,7 +245,7 @@
       }
     ],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-18T16:09:05+09:00"
   },
   "CVE-2026-80326": {
     "cve_id": "CVE-2026-80326",
@@ -266,7 +266,7 @@
     "cve_details": {
       "assigner": "Ping Identity",
       "date_published": "2026-12-02T20:48:10.053Z",
-      "date_updated": "2026-12-05T04:55:36.112Z",
+      "date_updated": "2026-12-18T04:55:22.584Z",
       "vectors": [
         {
           "source": "cna",
@@ -329,7 +329,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-18T16:09:05+09:00"
   },
   "CVE-2026-145693": {
     "cve_id": "CVE-2026-145693",
@@ -350,7 +350,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-07T18:51:33.669Z",
-      "date_updated": "2026-12-17T01:02:48.179Z",
+      "date_updated": "2026-12-17T22:32:47.316Z",
       "vectors": [
         {
           "source": "cna",
@@ -423,7 +423,7 @@
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-18T16:09:05+09:00"
   },
   "CVE-2026-23871": {
     "cve_id": "CVE-2026-23871",
@@ -726,7 +726,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:59:34.908Z",
-      "date_updated": "2026-12-17T10:28:31.417Z",
+      "date_updated": "2026-12-17T22:39:17.818Z",
       "vectors": [
         {
           "source": "cna",
@@ -807,7 +807,7 @@
         "name": "AabyssZG/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
         "stars": 325,
-        "forks": 140,
+        "forks": 142,
         "created_at": "2026-12-09",
         "desc": "NemesIIS-CVE-2026-142748-Exploit"
       },
@@ -822,7 +822,7 @@
       {
         "name": "ynsmroztas/IISniper",
         "url": "https://github.com/ynsmroztas/IISniper",
-        "stars": 198,
+        "stars": 199,
         "forks": 54,
         "created_at": "2026-12-09",
         "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
@@ -830,7 +830,7 @@
       {
         "name": "cssxn/CVE-2026-142748",
         "url": "https://github.com/cssxn/CVE-2026-142748",
-        "stars": 185,
+        "stars": 186,
         "forks": 63,
         "created_at": "2026-12-09",
         "desc": ""
@@ -846,15 +846,15 @@
       {
         "name": "offseq/nemesiis-check",
         "url": "https://github.com/offseq/nemesiis-check",
-        "stars": 96,
-        "forks": 26,
+        "stars": 99,
+        "forks": 27,
         "created_at": "2026-12-08",
         "desc": "NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries."
       },
       {
         "name": "dr34mhacks/NemesIIS-CVE-2026-142748-POC",
         "url": "https://github.com/dr34mhacks/NemesIIS-CVE-2026-142748-POC",
-        "stars": 75,
+        "stars": 76,
         "forks": 29,
         "created_at": "2026-12-11",
         "desc": "Working CVE-2026-142748 exploit - Pre-auth RCE in IIS/ASP.NET. WAF bypass, batch scanning, interactive shell. Drops you straight into IIS AppPool."
@@ -862,7 +862,7 @@
       {
         "name": "axoncs/IIS2heal",
         "url": "https://github.com/axoncs/IIS2heal",
-        "stars": 75,
+        "stars": 74,
         "forks": 18,
         "created_at": "2026-12-10",
         "desc": "Check and fix NemesIIS (CVE-2026-142748), IIS2Bleed (CVE-2026-145705) and the IIS access bypass (CVE-2026-105519) on Windows Server 2016-2025, then rotate ASP.NET machine keys"
@@ -900,6 +900,14 @@
         "desc": "Detection, hunting & triage kit for CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) the unauthenticated ASP.NET/IIS RCE and CVE-2026-105519. Suricata/ModSecurity, Sigma, Sentinel+Splunk, a stdlib IIS-log scanner, and a .NET patch checker"
       },
       {
+        "name": "valystrum/Valystrum-NemesIIS-Hunt",
+        "url": "https://github.com/valystrum/Valystrum-NemesIIS-Hunt",
+        "stars": 25,
+        "forks": 4,
+        "created_at": "2026-12-10",
+        "desc": "Read-only PowerShell hunt script for CVE-2026-142748 \"NemesIIS\", the pre-auth RCE in classic ASP.NET on IIS. It checks Windows servers for exploitation, persistence, web shells and stolen machine keys, and writes a CSV report."
+      },
+      {
         "name": "mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
         "url": "https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
         "stars": 25,
@@ -911,22 +919,14 @@
         "name": "YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
         "url": "https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
         "stars": 23,
-        "forks": 8,
+        "forks": 9,
         "created_at": "2026-12-10",
         "desc": "CVE-2026-142748 图形化利用工具 · Windows IIS + ASP.NET Framework 编译期注入 / GUI exploitation tool for CVE-2026-142748: Windows IIS + ASP.NET Framework compile-time injection"
       },
       {
-        "name": "valystrum/Valystrum-NemesIIS-Hunt",
-        "url": "https://github.com/valystrum/Valystrum-NemesIIS-Hunt",
-        "stars": 23,
-        "forks": 4,
-        "created_at": "2026-12-10",
-        "desc": "Read-only PowerShell hunt script for CVE-2026-142748 \"NemesIIS\", the pre-auth RCE in classic ASP.NET on IIS. It checks Windows servers for exploitation, persistence, web shells and stolen machine keys, and writes a CSV report."
-      },
-      {
         "name": "NCBrady/NemesIIS",
         "url": "https://github.com/NCBrady/NemesIIS",
-        "stars": 13,
+        "stars": 15,
         "forks": 4,
         "created_at": "2026-12-13",
         "desc": "Read-only PowerShell UI for NemesIIS CVE-2026-142748 evidence collection on SCCM primary servers and distribution points hosting IIS. By Niall Brady."
@@ -942,7 +942,7 @@
       {
         "name": "cuiwenyuan/DotNet.NemesIIS.Hot.Fix",
         "url": "https://github.com/cuiwenyuan/DotNet.NemesIIS.Hot.Fix",
-        "stars": 11,
+        "stars": 12,
         "forks": 1,
         "created_at": "2026-12-13",
         "desc": "针对 CVE-2026-142748（NemesIIS） 的 Windows 服务器免安装检测与修复工具。"
@@ -1020,6 +1020,14 @@
         "desc": "CVE-2026-142748 (NemesIIS): full lab-journey write-up, PoC chain analysis, and FortiGate/FortiWeb defensive signatures. Own-lab research."
       },
       {
+        "name": "luizviana/iis2shell",
+        "url": "https://github.com/luizviana/iis2shell",
+        "stars": 5,
+        "forks": 3,
+        "created_at": "2026-12-09",
+        "desc": "Pre-auth remote command execution in IIS + ASP.NET Framework (CVE-2026-142748, NemesIIS). Single Python script, no dependencies."
+      },
+      {
         "name": "AustinTechnology/nemesiis-fleet-check",
         "url": "https://github.com/AustinTechnology/nemesiis-fleet-check",
         "stars": 5,
@@ -1052,18 +1060,10 @@
         "desc": "PowerShell PoC for CVE-2026-142748 (NemesIIS) - pre-auth RCE on IIS/ASP.NET with 55 WinSxS payloads"
       },
       {
-        "name": "luizviana/iis2shell",
-        "url": "https://github.com/luizviana/iis2shell",
-        "stars": 4,
-        "forks": 3,
-        "created_at": "2026-12-09",
-        "desc": "Pre-auth remote command execution in IIS + ASP.NET Framework (CVE-2026-142748, NemesIIS). Single Python script, no dependencies."
-      },
-      {
         "name": "l3tchupkt/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748",
         "stars": 4,
-        "forks": 2,
+        "forks": 3,
         "created_at": "2026-12-12",
         "desc": "Exploit for CVE-2026-142748 (NemesIIS) — unauthenticated remote code execution in Microsoft IIS + ASP.NET Framework"
       },
@@ -1122,6 +1122,14 @@
         "forks": 2,
         "created_at": "2026-12-10",
         "desc": "Consolidated public indicators of compromise for NemesIIS (CVE-2026-142748), with source attribution"
+      },
+      {
+        "name": "mattm225/IIS_Security_Check",
+        "url": "https://github.com/mattm225/IIS_Security_Check",
+        "stars": 3,
+        "forks": 1,
+        "created_at": "2026-12-11",
+        "desc": "A single PowerShell script that checks Windows servers running Microsoft IIS for the December 2026 NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705) fixes, and scans IIS logs, the Windows temp folder and other indicators for signs of compromise. It produces one dynamic HTML report with two tabs (Patch status and Scanning), plus CSV files"
       },
       {
         "name": "peterschmidtdk/NemesIIS-Scan",
@@ -1186,14 +1194,6 @@
         "forks": 1,
         "created_at": "2026-12-11",
         "desc": "Checks IIS hosts for NemesIIS (CVE-2026-142748) and INSTALLS the Microsoft fix by default. Use -AuditOnly to check without installing. Follow-up to offseq/nemesiis-check."
-      },
-      {
-        "name": "mattm225/IIS_Security_Check",
-        "url": "https://github.com/mattm225/IIS_Security_Check",
-        "stars": 2,
-        "forks": 1,
-        "created_at": "2026-12-11",
-        "desc": "A single PowerShell script that checks Windows servers running Microsoft IIS for the December 2026 NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705) fixes, and scans IIS logs, the Windows temp folder and other indicators for signs of compromise. It produces one dynamic HTML report with two tabs (Patch status and Scanning), plus CSV files"
       },
       {
         "name": "godylockz/CVE-2026-142748",
@@ -1378,6 +1378,14 @@
         "forks": 0,
         "created_at": "2026-12-15",
         "desc": "Free, read-only PowerShell scanner and dashboard for NemesIIS (CVE-2026-142748), IIS2Bleed (CVE-2026-145705) and CVE-2026-105519"
+      },
+      {
+        "name": "navid-alizadeh-v/Velociraptor-NemesIIS-Inventory",
+        "url": "https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-15",
+        "desc": "A custom Velociraptor artifact for Windows IIS, ASP.NET and .NET Framework inventory and CVE-2026-142748 investigations."
       },
       {
         "name": "L33t33L/NemesIIS-CVE-2026-142748-Honeypot",
@@ -1693,7 +1701,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-18T16:09:05+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -2629,7 +2637,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-10T19:17:29.320Z",
-      "date_updated": "2026-12-17T10:28:30.174Z",
+      "date_updated": "2026-12-17T22:32:19.445Z",
       "vectors": [
         {
           "source": "cna",
@@ -2756,7 +2764,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-18T16:09:05+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -6069,7 +6077,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:52:34.031Z",
-      "date_updated": "2026-12-17T10:28:32.657Z",
+      "date_updated": "2026-12-17T22:32:17.991Z",
       "vectors": [
         {
           "source": "cna",
@@ -6232,7 +6240,7 @@
       }
     ],
     "first_seen": "2026-12-17T10:35:15+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-18T16:09:05+09:00"
   },
   "CVE-2026-151754": {
     "cve_id": "CVE-2026-151754",
