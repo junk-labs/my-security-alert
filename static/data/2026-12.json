@@ -3627,7 +3627,7 @@
     "epss": 1.3,
     "epss_max": 1.3,
     "epss_up_diff": 0.0,
-    "percentile": 72.0,
+    "percentile": 72.1,
     "jvn": {
       "id": "JVNDB-2026-048704",
       "title": "SAPのSAP Netweaver Application Server ABAPにおけるデジタル署名の検証に関する脆弱性",
@@ -3637,7 +3637,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2025-29927": {
     "cve_id": "CVE-2025-29927",
@@ -3747,10 +3747,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 99.48,
-    "epss_max": 99.48,
+    "epss": 99.7,
+    "epss_max": 99.7,
     "epss_up_diff": 0.0,
-    "percentile": 99.9,
+    "percentile": 100.0,
     "jvn": {
       "id": "JVNDB-2025-013743",
       "title": "Vercel, Inc. (旧 Zeit, Inc.) の Node.js 用 Next.js における不正な認証に関する脆弱性",
@@ -4329,7 +4329,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2026-86934": {
     "cve_id": "CVE-2026-86934",
@@ -4397,8 +4397,8 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 10.48,
-    "epss_max": 10.48,
+    "epss": 10.49,
+    "epss_max": 10.49,
     "epss_up_diff": 0.0,
     "percentile": 96.0,
     "jvn": {
@@ -4410,7 +4410,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2026-58072": {
     "cve_id": "CVE-2026-58072",
@@ -4560,7 +4560,7 @@
     "epss": 1.63,
     "epss_max": 1.63,
     "epss_up_diff": 0.0,
-    "percentile": 77.5,
+    "percentile": 77.6,
     "jvn": {
       "id": "JVNDB-2026-048701",
       "title": "VeeamのVeeam Service Provider Consoleにおける代替パスまたはチャネルを使用した認証回避に関する脆弱性",
@@ -4579,7 +4579,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T08:52:07+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2026-41225": {
     "cve_id": "CVE-2026-41225",
@@ -5120,7 +5120,7 @@
         "CAPEC-204": "CAPEC-204"
       }
     },
-    "epss": 98.7,
+    "epss": 98.81,
     "epss_max": 98.81,
     "epss_up_diff": 0.0,
     "percentile": 99.9,
@@ -5158,7 +5158,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2025-4388": {
     "cve_id": "CVE-2025-4388",
@@ -5336,7 +5336,7 @@
     "epss": 1.6,
     "epss_max": 1.6,
     "epss_up_diff": 0.0,
-    "percentile": 77.1,
+    "percentile": 77.2,
     "jvn": {
       "id": "JVNDB-2025-026302",
       "title": "The ADOdb Community等の複数ベンダの製品におけるSQL インジェクションの脆弱性",
@@ -5346,7 +5346,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T08:52:07+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2024-38474": {
     "cve_id": "CVE-2024-38474",
@@ -5953,7 +5953,7 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 99.78,
+    "epss": 99.84,
     "epss_max": 99.93,
     "epss_up_diff": 0.0,
     "percentile": 100.0,
@@ -5966,7 +5966,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2026-142383": {
     "cve_id": "CVE-2026-142383",
@@ -6463,7 +6463,7 @@
     "epss": 2.78,
     "epss_max": 2.78,
     "epss_up_diff": 0.0,
-    "percentile": 87.1,
+    "percentile": 87.2,
     "jvn": {
       "id": "JVNDB-2026-048705",
       "title": "バラクーダネットワークスのemail security gateway 300 ファームウェア等の複数製品における複数の脆弱性",
@@ -6473,7 +6473,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2026-154269": {
     "cve_id": "CVE-2026-154269",
@@ -6537,10 +6537,10 @@
         "CAPEC-87": "CAPEC-87 Forceful Browsing"
       }
     },
-    "epss": 1.57,
-    "epss_max": 1.57,
+    "epss": 1.69,
+    "epss_max": 1.69,
     "epss_up_diff": 0.0,
-    "percentile": 76.8,
+    "percentile": 78.3,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -6554,7 +6554,7 @@
       }
     ],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2026-133146": {
     "cve_id": "CVE-2026-133146",
@@ -6621,15 +6621,24 @@
         "CAPEC-233": "CAPEC-233 Privilege Escalation"
       }
     },
-    "epss": 2.39,
-    "epss_max": 2.39,
+    "epss": 2.71,
+    "epss_max": 2.71,
     "epss_up_diff": 0.0,
-    "percentile": 84.8,
+    "percentile": 86.8,
     "jvn": null,
     "jvn_just_added": false,
-    "pocs": [],
+    "pocs": [
+      {
+        "name": "foxcornlab/pingam-scanner",
+        "url": "https://github.com/foxcornlab/pingam-scanner",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-20",
+        "desc": "Detection-only triage for PingAM CVE-2026-133146 (CVSS 9.5, CISA KEV): reserved-identity self-service registration, version and top-level-realm precondition graded separately, 7.5.4 PingIDM trap named"
+      }
+    ],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2026-152070": {
     "cve_id": "CVE-2026-152070",
@@ -6695,12 +6704,12 @@
     "epss": 0.8,
     "epss_max": 0.8,
     "epss_up_diff": 0.0,
-    "percentile": 58.4,
+    "percentile": 58.5,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2026-152079": {
     "cve_id": "CVE-2026-152079",
@@ -6904,12 +6913,12 @@
     "epss": 1.57,
     "epss_max": 1.57,
     "epss_up_diff": 0.0,
-    "percentile": 76.7,
+    "percentile": 76.8,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2026-146868": {
     "cve_id": "CVE-2026-146868",
@@ -7185,12 +7194,12 @@
     "epss": 0.6,
     "epss_max": 0.6,
     "epss_up_diff": 0.0,
-    "percentile": 50.3,
+    "percentile": 50.4,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-21T01:18:04+09:00"
   },
   "CVE-2026-155111": {
     "cve_id": "CVE-2026-155111",
