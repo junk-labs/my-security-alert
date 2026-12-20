@@ -2137,6 +2137,14 @@
     "jvn_just_added": false,
     "pocs": [
       {
+        "name": "pr0metheusunbound/teamcity-agent-check",
+        "url": "https://github.com/pr0metheusunbound/teamcity-agent-check",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-20",
+        "desc": "Проверка CVE-2026-136858"
+      },
+      {
         "name": "foxcornlab/teamcity-scanner",
         "url": "https://github.com/foxcornlab/teamcity-scanner",
         "stars": 0,
@@ -2146,7 +2154,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-21T08:48:50+09:00"
   },
   "CVE-2026-147577": {
     "cve_id": "CVE-2026-147577",
@@ -3635,9 +3643,18 @@
       "desc": "SAP NetWeaver AS ABAPおよびABAPプラットフォームは、特定の設定下で受信した認証アサーションを十分に検証しません。認証されていない攻撃者が特別に細工されたデータを送信することで、認証を回避し、特権アカウントを含む任意のユーザーになりすます可能性があります。攻撃に成功するとシステム全体が完全に侵害され、その影響は対象システムを超えて接続されたコンポーネントやシステムにも及びます。これにより、アプリケーションの機密性、完全性、および可用性に対して高い影響を与えます。"
     },
     "jvn_just_added": false,
-    "pocs": [],
+    "pocs": [
+      {
+        "name": "helixml/sap-saml-ebpf-shield",
+        "url": "https://github.com/helixml/sap-saml-ebpf-shield",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-20",
+        "desc": "CVE-2026-120017 (SAP SAML 2.0) eBPF HTTP shield lab: observation, containment and telemetry on stock Linux"
+      }
+    ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-21T01:18:04+09:00"
+    "last_updated": "2026-12-21T08:48:50+09:00"
   },
   "CVE-2025-29927": {
     "cve_id": "CVE-2025-29927",
@@ -6707,9 +6724,18 @@
     "percentile": 58.5,
     "jvn": null,
     "jvn_just_added": false,
-    "pocs": [],
+    "pocs": [
+      {
+        "name": "Christbowel/CVE-2026-152070-152079-POC",
+        "url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-20",
+        "desc": "Local privilege escalation PoCs for the Acronis Backup plugin for cPanel & WHM (CVE-2026-152070, CVE-2026-152079)"
+      }
+    ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-21T01:18:04+09:00"
+    "last_updated": "2026-12-21T08:48:50+09:00"
   },
   "CVE-2026-152079": {
     "cve_id": "CVE-2026-152079",
@@ -6847,9 +6873,18 @@
     "percentile": 88.3,
     "jvn": null,
     "jvn_just_added": false,
-    "pocs": [],
+    "pocs": [
+      {
+        "name": "dinosn/CVE-2026-146888",
+        "url": "https://github.com/dinosn/CVE-2026-146888",
+        "stars": 3,
+        "forks": 0,
+        "created_at": "2026-12-20",
+        "desc": "CVE-2026-146888 — Mitel MiCollab AWV unauthenticated OS command injection (time-based sleep PoC). Requires a valid active conference call identifier (call_callid). For authorised testing only."
+      }
+    ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-21T08:48:50+09:00"
   },
   "CVE-2026-146879": {
     "cve_id": "CVE-2026-146879",
