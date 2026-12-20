@@ -806,16 +806,16 @@
       {
         "name": "AabyssZG/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-        "stars": 334,
-        "forks": 142,
+        "stars": 335,
+        "forks": 143,
         "created_at": "2026-12-09",
         "desc": "NemesIIS-CVE-2026-142748-Exploit"
       },
       {
         "name": "dinosn/CVE-2026-142748",
         "url": "https://github.com/dinosn/CVE-2026-142748",
-        "stars": 241,
-        "forks": 87,
+        "stars": 242,
+        "forks": 88,
         "created_at": "2026-12-09",
         "desc": "PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:<hostname>. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only."
       },
@@ -862,7 +862,7 @@
       {
         "name": "axoncs/IIS2heal",
         "url": "https://github.com/axoncs/IIS2heal",
-        "stars": 74,
+        "stars": 75,
         "forks": 18,
         "created_at": "2026-12-10",
         "desc": "Check and fix NemesIIS (CVE-2026-142748), IIS2Bleed (CVE-2026-145705) and the IIS access bypass (CVE-2026-105519) on Windows Server 2016-2025, then rotate ASP.NET machine keys"
@@ -895,7 +895,7 @@
         "name": "BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
         "url": "https://github.com/BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
         "stars": 29,
-        "forks": 12,
+        "forks": 13,
         "created_at": "2026-12-09",
         "desc": "Detection, hunting & triage kit for CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) the unauthenticated ASP.NET/IIS RCE and CVE-2026-105519. Suricata/ModSecurity, Sigma, Sentinel+Splunk, a stdlib IIS-log scanner, and a .NET patch checker"
       },
@@ -903,7 +903,7 @@
         "name": "YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
         "url": "https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
         "stars": 28,
-        "forks": 9,
+        "forks": 10,
         "created_at": "2026-12-10",
         "desc": "CVE-2026-142748 图形化利用工具 · Windows IIS + ASP.NET Framework 编译期注入 / GUI exploitation tool for CVE-2026-142748: Windows IIS + ASP.NET Framework compile-time injection"
       },
@@ -926,7 +926,7 @@
       {
         "name": "NCBrady/NemesIIS",
         "url": "https://github.com/NCBrady/NemesIIS",
-        "stars": 19,
+        "stars": 20,
         "forks": 4,
         "created_at": "2026-12-13",
         "desc": "Read-only PowerShell UI for NemesIIS CVE-2026-142748 evidence collection on SCCM primary servers and distribution points hosting IIS. By Niall Brady."
@@ -954,6 +954,14 @@
         "forks": 0,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-142748 | NemesIIS Pwn - IIS + ASP.NET Framework Pre-Auth RCE Scanner & Exploit | CVSS 9.8 | Shodan/Censys Recon"
+      },
+      {
+        "name": "pseudosu/nemesiis-iocs",
+        "url": "https://github.com/pseudosu/nemesiis-iocs",
+        "stars": 10,
+        "forks": 3,
+        "created_at": "2026-12-13",
+        "desc": "Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated."
       },
       {
         "name": "Hann1bl3L3ct3r/NemesIIS",
@@ -1002,14 +1010,6 @@
         "forks": 3,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-142748 (NemesIIS) | ASP.NET runtime compilation RCE via URL path injection."
-      },
-      {
-        "name": "pseudosu/nemesiis-iocs",
-        "url": "https://github.com/pseudosu/nemesiis-iocs",
-        "stars": 7,
-        "forks": 1,
-        "created_at": "2026-12-13",
-        "desc": "Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated."
       },
       {
         "name": "r0otsec/nemesiis-poc",
@@ -1156,6 +1156,14 @@
         "desc": "Consolidated public indicators of compromise for NemesIIS (CVE-2026-142748), with source attribution"
       },
       {
+        "name": "JustDanz/CVE-2026-142748",
+        "url": "https://github.com/JustDanz/CVE-2026-142748",
+        "stars": 3,
+        "forks": 1,
+        "created_at": "2026-12-19",
+        "desc": "This repository contains technical documentation and security research related to CVE-2026-142748, also known as NemesIIS, a Remote Code Execution (RCE) vulnerability affecting Microsoft IIS environments running vulnerable ASP.NET .NET Framework configurations."
+      },
+      {
         "name": "peterschmidtdk/NemesIIS-Scan",
         "url": "https://github.com/peterschmidtdk/NemesIIS-Scan",
         "stars": 3,
@@ -1210,14 +1218,6 @@
         "forks": 2,
         "created_at": "2026-12-08",
         "desc": "FortiGate custom IPS signatures and deployment guide for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (iis2bleed)"
-      },
-      {
-        "name": "JustDanz/CVE-2026-142748",
-        "url": "https://github.com/JustDanz/CVE-2026-142748",
-        "stars": 2,
-        "forks": 1,
-        "created_at": "2026-12-19",
-        "desc": "This repository contains technical documentation and security research related to CVE-2026-142748, also known as NemesIIS, a Remote Code Execution (RCE) vulnerability affecting Microsoft IIS environments running vulnerable ASP.NET .NET Framework configurations."
       },
       {
         "name": "BlackArrowsDev/Security-Nemesiis-remediate",
@@ -1428,6 +1428,14 @@
         "desc": "A custom Velociraptor artifact for Windows IIS, ASP.NET and .NET Framework inventory and CVE-2026-142748 investigations."
       },
       {
+        "name": "lidrissiwalid/NemesIIS-CVE-2026-142748",
+        "url": "https://github.com/lidrissiwalid/NemesIIS-CVE-2026-142748",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-14",
+        "desc": ""
+      },
+      {
         "name": "Nancy521926/IISHotFixer",
         "url": "https://github.com/Nancy521926/IISHotFixer",
         "stars": 1,
@@ -1484,6 +1492,14 @@
         "desc": ""
       },
       {
+        "name": "araizcorp/CVE-2026-142748-ORPHEUS-IIS",
+        "url": "https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-12",
+        "desc": "ORPHEUS-IIS: Practical CVE-2026-142748 (NemesIIS) unauthenticated classic ASP.NET RCE utility for authorized labs"
+      },
+      {
         "name": "kediadz/IIS-Shield",
         "url": "https://github.com/kediadz/IIS-Shield",
         "stars": 1,
@@ -1514,6 +1530,14 @@
         "forks": 0,
         "created_at": "2026-12-11",
         "desc": "Detection, hunting and architecture pack for NemesIIS (CVE-2026-142748), the pre-auth RCE in IIS/ASP.NET. Attack steps mapped onto Microsoft's IIS architecture, scan vs. attempt vs. success triage, defensive reference architecture, KQL, SPL, CrowdStrike, SentinelOne, Sigma, IOCs."
+      },
+      {
+        "name": "Iaramsri/NemesIIS-CVE-2026-142748",
+        "url": "https://github.com/Iaramsri/NemesIIS-CVE-2026-142748",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-11",
+        "desc": "Working exploit for an unauthenticated RCE in Microsoft IIS + ASP.NET Framework. For authorized security testing only."
       },
       {
         "name": "cloud-secure-ai/nemesiis-machine-key-rotation",
@@ -1765,7 +1789,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-20T16:02:51+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -2209,7 +2233,7 @@
     },
     "epss": 10.61,
     "epss_max": 10.61,
-    "epss_up_diff": 6.61,
+    "epss_up_diff": 0.0,
     "percentile": 96.0,
     "jvn": {
       "id": "JVNDB-2026-047861",
@@ -6028,7 +6052,7 @@
     },
     "epss": 75.92,
     "epss_max": 75.92,
-    "epss_up_diff": 17.79,
+    "epss_up_diff": 0.0,
     "percentile": 99.5,
     "jvn": {
       "id": "JVNDB-2026-048703",
@@ -6284,16 +6308,16 @@
       {
         "name": "YOLOP0wn/iis2bleed-exploit",
         "url": "https://github.com/YOLOP0wn/iis2bleed-exploit",
-        "stars": 48,
-        "forks": 10,
+        "stars": 49,
+        "forks": 11,
         "created_at": "2026-12-11",
         "desc": "Exploit for CVE-2026-145705 aka iis2bleed"
       },
       {
         "name": "caveeroo/IIS2BLEED",
         "url": "https://github.com/caveeroo/IIS2BLEED",
-        "stars": 42,
-        "forks": 14,
+        "stars": 43,
+        "forks": 15,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-145705 PoC. Authorized testing only."
       },
@@ -6308,7 +6332,7 @@
       {
         "name": "shamo0/CVE-2026-145705-iis2bleed-Scanner",
         "url": "https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner",
-        "stars": 7,
+        "stars": 8,
         "forks": 2,
         "created_at": "2026-12-09",
         "desc": "Detects the http.sys out-of-bounds read primitive behind CVE-2026-145705 (iis2bleed) over HTTP/2. It confirms the vulnerability fingerprint only"
@@ -6346,6 +6370,14 @@
         "desc": "Windows GUI tool for SCCM/Software Center updates, IIS detection, and restarts over WinRM with per-server concurrent jobs — ideal for quickly patching IIS2Bleed (CVE-2026-145705) & NemesIIS (CVE-2026-142748). Open-source (MIT; attribution to JW-0042 required for forks)."
       },
       {
+        "name": "ionsec/iis2bleed-detector",
+        "url": "https://github.com/ionsec/iis2bleed-detector",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-12-10",
+        "desc": "Detector for iis2bleed (CVE-2026-145705): HTTP/2 range-over-read probe, Windows posture, IIS log hunt, plus Sigma/Suricata/SIEM content (AGPL-3.0)"
+      },
+      {
         "name": "achrafzaryouh/CVE-2026-145705",
         "url": "https://github.com/achrafzaryouh/CVE-2026-145705",
         "stars": 0,
@@ -6355,7 +6387,7 @@
       }
     ],
     "first_seen": "2026-12-17T10:35:15+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-20T16:02:51+09:00"
   },
   "CVE-2026-151754": {
     "cve_id": "CVE-2026-151754",
