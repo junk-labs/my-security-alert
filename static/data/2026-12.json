@@ -3606,7 +3606,7 @@
     "epss": 1.89,
     "epss_max": 1.89,
     "epss_up_diff": 0.0,
-    "percentile": 80.7,
+    "percentile": 80.8,
     "jvn": {
       "id": "JVNDB-2024-015257",
       "title": "Google の Google Chrome 等複数ベンダの製品における境界外書き込みに関する脆弱性",
@@ -3616,7 +3616,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-120017": {
     "cve_id": "CVE-2026-120017",
@@ -6709,10 +6709,10 @@
         "CAPEC-233": "CAPEC-233 Privilege Escalation"
       }
     },
-    "epss": 2.71,
-    "epss_max": 2.71,
+    "epss": 2.87,
+    "epss_max": 2.87,
     "epss_up_diff": 0.0,
-    "percentile": 86.8,
+    "percentile": 87.6,
     "jvn": {
       "id": "JVNDB-2026-049017",
       "title": "Ping IdentityのPingAMにおける不完全なブラックリストに関する脆弱性",
@@ -6731,7 +6731,7 @@
       }
     ],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-152070": {
     "cve_id": "CVE-2026-152070",
@@ -6794,17 +6794,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.12,
+    "epss": 1.0,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 68.0,
+    "percentile": 64.6,
     "jvn": {
       "id": "JVNDB-2026-049175",
       "title": "Acronis International GmbHのAcronis Backupにおける不正な認証に関する脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049175.html",
       "desc": "システムログ収集における不適切な認証のため、ローカル権限昇格の脆弱性が発生します。影響を受ける製品は以下のとおりです：ビルド1.9.3.1039以前のAcronis Backupプラグイン for cPanel & WHM（Linux）です。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "Christbowel/CVE-2026-152070-152079-POC",
@@ -6816,7 +6816,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-152079": {
     "cve_id": "CVE-2026-152079",
@@ -6879,20 +6879,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 3.5,
+    "epss": 3.46,
     "epss_max": 3.5,
     "epss_up_diff": 0.0,
-    "percentile": 89.8,
+    "percentile": 89.7,
     "jvn": {
       "id": "JVNDB-2026-049174",
       "title": "Acronis International GmbHのAcronis BackupにおけるOS コマンドインジェクションの脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049174.html",
       "desc": "OSコマンドインジェクションの脆弱性により、ローカル権限昇格が発生します。影響を受ける製品は以下の通りです。ビルド1.9.3.1039以前のAcronis Backupプラグイン for cPanel＆WHM（Linux）が対象です。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-146888": {
     "cve_id": "CVE-2026-146888",
@@ -6953,17 +6953,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 4.08,
+    "epss": 3.84,
     "epss_max": 4.08,
     "epss_up_diff": 0.0,
-    "percentile": 91.2,
+    "percentile": 90.7,
     "jvn": {
       "id": "JVNDB-2026-049231",
       "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049231.html",
       "desc": "Mitel MiCollabのバージョン10.3（10.3.0.18）までのAudio、Web、およびVideo（AWV）会議コンポーネントに存在するコマンドインジェクションの脆弱性により、アクティブな会議通話識別子を事前に知っている認証されていないリモート攻撃者が、パラメータの不十分なサニタイズのためにシステムのコンテキスト内で任意のコマンドを実行できる可能性があります。この脆弱性を悪用されると、攻撃者はリモートコード実行を達成でき、システムの機密性、完全性、および可用性に影響を及ぼす可能性があります。2026年12月に実際に攻撃が確認されました。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "dinosn/CVE-2026-146888",
@@ -6975,7 +6975,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-146879": {
     "cve_id": "CVE-2026-146879",
@@ -7036,20 +7036,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.57,
+    "epss": 1.38,
     "epss_max": 1.57,
     "epss_up_diff": 0.0,
-    "percentile": 76.8,
+    "percentile": 73.6,
     "jvn": {
       "id": "JVNDB-2026-049232",
       "title": "Mitel Networks CorporationのMiCollabにおけるハードコードされた認証情報の使用に関する脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049232.html",
       "desc": "Mitel MiCollabのオーディオ、ウェブおよびビデオ会議（AWV）コンポーネントのバージョン10.3（10.3.0.18）までに含まれるハードコーディングされた認証情報の脆弱性により、認証されていないリモート攻撃者が埋め込まれたサービスアカウントの認証情報を悪用し、会議機能に不正アクセスする可能性があります。攻撃が成功すると、攻撃者は会議を作成およびスケジュールすることが可能となり、その結果、会議リソースの不正利用や会議メタデータへのアクセスが発生する恐れがあります。この脆弱性は2026年12月に実際の攻撃で悪用されました。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-146868": {
     "cve_id": "CVE-2026-146868",
@@ -7111,17 +7111,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.1,
-    "epss_max": 2.1,
+    "epss": 2.45,
+    "epss_max": 2.45,
     "epss_up_diff": 0.0,
-    "percentile": 82.7,
+    "percentile": 85.3,
     "jvn": {
       "id": "JVNDB-2026-049233",
       "title": "Mitel Networks CorporationのMiCollab等の複数製品における危険なタイプのファイルの無制限アップロードに関する脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049233.html",
       "desc": "Mitel MiCollabおよびMiVoice Business Solution Virtual Instance（MiVB SVI）のMiCollab Client Serviceコンポーネントには任意のファイルをアップロードできる脆弱性が存在します。この脆弱性により、認証済みの攻撃者がアップロードされたコンテンツの検証不足を突いて細工されたファイルをアップロードできる可能性があります。攻撃が成功すると、攻撃者はウェブサーバーのコンテキスト内で任意のコードを実行できるため、機密情報へのアクセス、システム構成およびアプリケーションデータの改ざん、サービスの妨害を引き起こし、システムの機密性、完全性および可用性に重大な影響を与えます。この脆弱性はMiCollab 10.3（10.3.0.18）までおよびMiVoice Business Solution Virtual Instance（MiVB SVI）2.1（2.1.0.9）までのバージョンに影響し、2026年12月に実際の攻撃で悪用された事例があります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "foxcornlab/mitel-micollab-scanner",
@@ -7133,7 +7133,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-146859": {
     "cve_id": "CVE-2026-146859",
@@ -7196,20 +7196,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 3.4,
+    "epss": 3.16,
     "epss_max": 3.4,
     "epss_up_diff": 0.0,
-    "percentile": 89.5,
+    "percentile": 88.7,
     "jvn": {
       "id": "JVNDB-2026-049234",
       "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049234.html",
       "desc": "Mitel MiCollabのAudio、Web、およびVideo Conferencing（AWV）コンポーネント（バージョン10.3（10.3.0.18）まで）におけるコマンドインジェクションの脆弱性により、管理者権限を持つ認証済み攻撃者が、ユーザー制御の入力が適切に処理されないために、システムのコンテキスト内で任意のコマンドを実行できる可能性があります。この脆弱性を悪用した場合、攻撃者はリモートコードを実行でき、システムの機密性、完全性、および可用性に影響を及ぼします。2026年12月には実際の攻撃で悪用されました。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-146857": {
     "cve_id": "CVE-2026-146857",
@@ -7270,20 +7270,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.65,
+    "epss": 1.49,
     "epss_max": 1.65,
     "epss_up_diff": 0.0,
-    "percentile": 77.8,
+    "percentile": 75.5,
     "jvn": {
       "id": "JVNDB-2026-049235",
       "title": "Mitel Networks CorporationのMiCollabにおけるSQL インジェクションの脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049235.html",
       "desc": "Mitel MiCollabのAudio、Webおよびビデオ会議（AWV）コンポーネント（バージョン10.3（10.3.0.18）まで）には、管理者権限を持つ認証済み攻撃者が不十分な入力検証を悪用してSQLインジェクション攻撃を実行できる脆弱性があります。攻撃に成功すると、攻撃者は任意のOSコマンドを実行可能となり、システムの機密性、完全性、および可用性に影響を与える恐れがあります。この脆弱性は2026年12月に野生環境で悪用されたことが確認されています。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-155117": {
     "cve_id": "CVE-2026-155117",
@@ -7346,20 +7346,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.64,
+    "epss": 0.57,
     "epss_max": 0.64,
     "epss_up_diff": 0.0,
-    "percentile": 52.4,
+    "percentile": 48.6,
     "jvn": {
       "id": "JVNDB-2026-049129",
       "title": "Mitel Networks CorporationのMiCollabにおける信頼できない検索パスに関する脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049129.html",
       "desc": "Mitel MiCollabのNuPoint Unified Messaging (NPM)コンポーネントのバージョン10.3（10.3.0.18まで）には、外部から提供された設定ファイルの不適切な検証により、ローカルアクセス権を持つ認証済み攻撃者が特権昇格した状態で任意のコマンドを実行できる脆弱性があります。この脆弱性を悪用されると、攻撃者は機密情報にアクセスしたり、システム設定およびアプリケーションデータを改ざんしたり、サービスを妨害したりする可能性があり、システムの機密性、完全性、可用性に影響を与えます。本脆弱性は2026年12月に実際に攻撃で悪用されました。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-155111": {
     "cve_id": "CVE-2026-155111",
@@ -7422,20 +7422,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.77,
+    "epss": 1.74,
     "epss_max": 1.77,
     "epss_up_diff": 0.0,
-    "percentile": 79.4,
+    "percentile": 79.0,
     "jvn": {
       "id": "JVNDB-2026-049131",
       "title": "Mitel Networks CorporationのMiCollabにおけるリソースの安全ではないデフォルト値への初期化に関する脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049131.html",
       "desc": "Mitel MiCollabのオーディオ、ウェブ、およびビデオ会議（AWV）コンポーネント（バージョン10.3（10.3.0.18）まで）に存在する脆弱性により、不正認証を行う攻撃者が不適切なウェブサーバーの構成を悪用して事前に配置された悪意のあるコンテンツを実行する可能性があります。攻撃に成功すると、攻撃者はウェブサーバーのコンテキスト内で任意のコードを実行できるため、機密情報へのアクセス、システム構成やアプリケーションデータの変更、サービスの妨害が発生し、システムの機密性、完全性、および可用性に影響を与える可能性があります。この脆弱性は2026年12月に実際の攻撃で悪用されました。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-155112": {
     "cve_id": "CVE-2026-155112",
@@ -7498,19 +7498,157 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 3.29,
+    "epss": 3.13,
     "epss_max": 3.29,
     "epss_up_diff": 0.0,
-    "percentile": 89.1,
+    "percentile": 88.6,
     "jvn": {
       "id": "JVNDB-2026-049130",
       "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049130.html",
       "desc": "Mitel MiCollabのAudio、Webおよびビデオ会議（AWV）コンポーネントのバージョン10.3（10.3.0.18）までに、コマンドインジェクションの脆弱性が存在します。この脆弱性により認証済みの攻撃者は、パラメータの不十分なサニタイズを悪用してシステムのコンテキスト内で任意のコマンドを実行できる可能性があります。攻撃が成功すると、攻撃者はリモートコード実行を行い、システムの機密性、完全性、および可用性に悪影響を及ぼす恐れがあります。この脆弱性は2026年12月に実際の攻撃で悪用されていることが確認されています。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
+  },
+  "CVE-2026-138442": {
+    "cve_id": "CVE-2026-138442",
+    "vendor": "ServiceNow",
+    "product": "ServiceNow AI Platform",
+    "vulnerability_name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "date_added": "2026-12-22",
+    "due_date": "2026-12-25",
+    "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+    "cvss_score": 9.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-470"
+    ],
+    "cve_details": {
+      "assigner": "SN",
+      "date_published": "2026-12-17T19:46:43.482Z",
+      "date_updated": "2026-12-22T18:43:11.684Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "score": 9.3
+        }
+      ],
+      "affected": [
+        "ServiceNow ServiceNow AI Platform (`0 〜 < Yokohama Patch 13 Hot Fix 5a, 0 〜 < Zurich Patch 10 Hot Fix 4b, 0 〜 < Zurich Patch 12, 0 〜 < Zurich Patch 12a, 0 〜 < Zurich Patch 13, 0 〜 < Australia Patch 5, 0 〜 < Australia Patch 5a, 0 〜 < Australia Patch 6, 0 〜 < Australia Patch 7, 0 〜 < Australia Patch 8, 0 〜 < Brazil Patch 1, 0 〜 < Brazil Patch 2`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-470": "Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+      },
+      "references": [
+        {
+          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-138442",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.58,
+    "epss_max": 1.58,
+    "epss_up_diff": 0.0,
+    "percentile": 76.9,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-23T06:00:27+09:00",
+    "last_updated": "2026-12-23T06:00:27+09:00"
+  },
+  "CVE-2026-145459": {
+    "cve_id": "CVE-2026-145459",
+    "vendor": "Apple",
+    "product": "iOS and iPadOS",
+    "vulnerability_name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+    "date_added": "2026-12-22",
+    "due_date": "2026-12-25",
+    "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://support.apple.com/en-us/150281 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+    "cvss_score": 7,
+    "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-89"
+    ],
+    "cve_details": {
+      "assigner": "apple",
+      "date_published": "2026-12-21T20:46:03.450Z",
+      "date_updated": "2026-12-22T18:43:11.841Z",
+      "vectors": [
+        {
+          "source": "adp",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "score": 7
+        }
+      ],
+      "affected": [
+        "Apple iOS and iPadOS (`0 〜 < 27.3.1`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-89": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+      },
+      "references": [
+        {
+          "url": "https://support.apple.com/en-us/150281",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.36,
+    "epss_max": 0.36,
+    "epss_up_diff": 0.0,
+    "percentile": 30.9,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-23T06:00:27+09:00",
+    "last_updated": "2026-12-23T06:00:27+09:00"
   }
 }

@@ -3868,7 +3868,7 @@
     "epss": 33.32,
     "epss_max": 33.32,
     "epss_up_diff": 0.0,
-    "percentile": 98.4,
+    "percentile": 98.5,
     "jvn": {
       "id": "JVNDB-2026-045356",
       "title": "Xen Orchestraの(VATES) Xen Orchestra等の複数製品における複数の脆弱性",
@@ -3887,7 +3887,7 @@
       }
     ],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-16T00:06:23+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2025-41450": {
     "cve_id": "CVE-2025-41450",
@@ -4234,7 +4234,7 @@
     "epss": 0.97,
     "epss_max": 0.97,
     "epss_up_diff": 0.0,
-    "percentile": 63.8,
+    "percentile": 63.9,
     "jvn": {
       "id": "JVNDB-2026-045249",
       "title": "Mitel Networks CorporationのMiCollabにおける安全でない失敗処理に関する脆弱性",
@@ -4244,7 +4244,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-133275": {
     "cve_id": "CVE-2026-133275",
@@ -4684,10 +4684,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 39.69,
-    "epss_max": 40.19,
-    "epss_up_diff": 0.0,
-    "percentile": 98.7,
+    "epss": 71.81,
+    "epss_max": 71.81,
+    "epss_up_diff": 32.12,
+    "percentile": 99.4,
     "jvn": {
       "id": "JVNDB-2026-045619",
       "title": "Open Source Geospatial Foundationのgeoserver等の複数製品におけるブラインド XPath インジェクションの脆弱性",
@@ -4706,7 +4706,7 @@
       }
     ],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-23T06:00:27+09:00"
   },
   "CVE-2026-129243": {
     "cve_id": "CVE-2026-129243",
