@@ -806,7 +806,7 @@
       {
         "name": "cicinauramaya/NemesIIS-Mitigation",
         "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-        "stars": 394,
+        "stars": 469,
         "forks": 0,
         "created_at": "2026-12-20",
         "desc": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability."
@@ -815,14 +815,14 @@
         "name": "AabyssZG/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
         "stars": 336,
-        "forks": 144,
+        "forks": 145,
         "created_at": "2026-12-09",
         "desc": "NemesIIS-CVE-2026-142748-Exploit"
       },
       {
         "name": "dinosn/CVE-2026-142748",
         "url": "https://github.com/dinosn/CVE-2026-142748",
-        "stars": 250,
+        "stars": 252,
         "forks": 88,
         "created_at": "2026-12-09",
         "desc": "PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:<hostname>. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only."
@@ -830,7 +830,7 @@
       {
         "name": "ynsmroztas/IISniper",
         "url": "https://github.com/ynsmroztas/IISniper",
-        "stars": 201,
+        "stars": 202,
         "forks": 55,
         "created_at": "2026-12-09",
         "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
@@ -894,8 +894,8 @@
       {
         "name": "cleverg0d/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/cleverg0d/NemesIIS-CVE-2026-142748",
-        "stars": 34,
-        "forks": 11,
+        "stars": 35,
+        "forks": 12,
         "created_at": "2026-12-09",
         "desc": "Interactive PoC for IIS (CVE-2026-142748)"
       },
@@ -918,7 +918,7 @@
       {
         "name": "valystrum/Valystrum-NemesIIS-Hunt",
         "url": "https://github.com/valystrum/Valystrum-NemesIIS-Hunt",
-        "stars": 28,
+        "stars": 29,
         "forks": 4,
         "created_at": "2026-12-10",
         "desc": "Read-only PowerShell hunt script for CVE-2026-142748 \"NemesIIS\", the pre-auth RCE in classic ASP.NET on IIS. It checks Windows servers for exploitation, persistence, web shells and stolen machine keys, and writes a CSV report."
@@ -942,7 +942,7 @@
       {
         "name": "dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025",
         "url": "https://github.com/dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025",
-        "stars": 15,
+        "stars": 16,
         "forks": 0,
         "created_at": "2026-12-11",
         "desc": "Windows Server 2012 でも利用可能な 暫定緊急パッチ「NemesIIS Guard」Windows IIS CVE-2026-142748 (NemesIIS) 脆弱性研究・対処"
@@ -1100,6 +1100,14 @@
         "desc": "NemesllS CVE-2026-142748 利用工具"
       },
       {
+        "name": "hazartaspinar/IIS-Exploit-Pack",
+        "url": "https://github.com/hazartaspinar/IIS-Exploit-Pack",
+        "stars": 4,
+        "forks": 2,
+        "created_at": "2026-12-11",
+        "desc": "Multi-CVE IIS/ASP.NET exploit toolkit — CVE-2026-142748 (NemesIIS), CVE-2026-105519 (IIS Bypass), CVE-2026-145705 (IIS2Bleed)"
+      },
+      {
         "name": "DesireSec/CVE-2026-142748-NemesIIS",
         "url": "https://github.com/DesireSec/CVE-2026-142748-NemesIIS",
         "stars": 4,
@@ -1148,18 +1156,10 @@
         "desc": "PowerShell log hunter for NemesIIS (CVE-2026-142748), iis2bleed (CVE-2026-145705) and the IIS Forms-auth bypass (CVE-2026-105519). Point it at any IIS, WAF, proxy or firewall logs to find exploit attempts."
       },
       {
-        "name": "hazartaspinar/IIS-Exploit-Pack",
-        "url": "https://github.com/hazartaspinar/IIS-Exploit-Pack",
-        "stars": 3,
-        "forks": 2,
-        "created_at": "2026-12-11",
-        "desc": "Multi-CVE IIS/ASP.NET exploit toolkit — CVE-2026-142748 (NemesIIS), CVE-2026-105519 (IIS Bypass), CVE-2026-145705 (IIS2Bleed)"
-      },
-      {
         "name": "q99266/nemesiis-poc",
         "url": "https://github.com/q99266/nemesiis-poc",
         "stars": 3,
-        "forks": 2,
+        "forks": 3,
         "created_at": "2026-12-10",
         "desc": "NemesIIS CVE-2026-142748 ultimate exploit — 集成 dinosn/AabyssZG/bdziyi/cssxn/stevenyu/mainaamos/iis2shell/capyplivl 优点"
       },
@@ -1308,6 +1308,14 @@
         "desc": "CVE-2026-142748"
       },
       {
+        "name": "cloud-secure-ai/nemesiis-machine-key-rotation",
+        "url": "https://github.com/cloud-secure-ai/nemesiis-machine-key-rotation",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-11",
+        "desc": "PowerShell script to inventory and rotate ASP.NET machine keys on IIS after NemesIIS (CVE-2026-142748). Report-only by default."
+      },
+      {
         "name": "Cobrastrike62/CVE-2026-142748-NemesIIS",
         "url": "https://github.com/Cobrastrike62/CVE-2026-142748-NemesIIS",
         "stars": 2,
@@ -1372,6 +1380,14 @@
         "desc": "ORPHEUS-IIS: Practical CVE-2026-142748 (NemesIIS) unauthenticated classic ASP.NET RCE utility for authorized labs"
       },
       {
+        "name": "CaptainAI-Labs/CVE-2026-142748-public",
+        "url": "https://github.com/CaptainAI-Labs/CVE-2026-142748-public",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-12-10",
+        "desc": ""
+      },
+      {
         "name": "OrnisLab/iis-advisories",
         "url": "https://github.com/OrnisLab/iis-advisories",
         "stars": 1,
@@ -1386,6 +1402,14 @@
         "forks": 1,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-142748 (NemesIIS) IIS+ASP.NET RCE (CVSS 9.8) — single-file Python PoC client, payload generator ported from Searchlight reference. Isolated lab use only."
+      },
+      {
+        "name": "nemesiis-cve/nemesiis-cve-2026-142748-Patch",
+        "url": "https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-22",
+        "desc": "nemesiis-cve-2026-142748-Patch defensive IIS and .NET Framework patch verifier checking fixed System.Web.dll build numbers, pending reboot states, and w3wp.exe to vbc.exe Sigma telemetry."
       },
       {
         "name": "K3ysTr0K3R/NemesIIS-Scanner",
@@ -1548,14 +1572,6 @@
         "desc": "Working exploit for an unauthenticated RCE in Microsoft IIS + ASP.NET Framework. For authorized security testing only."
       },
       {
-        "name": "cloud-secure-ai/nemesiis-machine-key-rotation",
-        "url": "https://github.com/cloud-secure-ai/nemesiis-machine-key-rotation",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-12-11",
-        "desc": "PowerShell script to inventory and rotate ASP.NET machine keys on IIS after NemesIIS (CVE-2026-142748). Report-only by default."
-      },
-      {
         "name": "zglozman/nemesiis-check",
         "url": "https://github.com/zglozman/nemesiis-check",
         "stars": 1,
@@ -1570,14 +1586,6 @@
         "forks": 0,
         "created_at": "2026-12-10",
         "desc": "Single-target callback probe for CVE-2026-142748 (NemesIIS)"
-      },
-      {
-        "name": "CaptainAI-Labs/CVE-2026-142748-public",
-        "url": "https://github.com/CaptainAI-Labs/CVE-2026-142748-public",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-12-10",
-        "desc": ""
       },
       {
         "name": "ukmihiran/CVE-2026-142748-NemesIIS-PoC",
@@ -1821,7 +1829,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -2781,7 +2789,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-10T19:17:29.320Z",
-      "date_updated": "2026-12-18T23:25:42.850Z",
+      "date_updated": "2026-12-21T20:33:12.562Z",
       "vectors": [
         {
           "source": "cna",
@@ -2908,7 +2916,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-19T08:52:07+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -3402,9 +3410,18 @@
       "desc": "アップルの iPadOS 他複数ベンダの製品には、境界外書き込みに関する脆弱性が存在します。"
     },
     "jvn_just_added": false,
-    "pocs": [],
+    "pocs": [
+      {
+        "name": "0x45dd/CVE-2022-32793",
+        "url": "https://github.com/0x45dd/CVE-2022-32793",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-22",
+        "desc": "CVE-2022-32793 - analysis and detection. CVE-2022-32793 is a high-severity security vulnerability in Apple macOS, carrying a CVSS score of 7.5."
+      }
+    ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2022-26771": {
     "cve_id": "CVE-2022-26771",
@@ -5393,9 +5410,18 @@
       "desc": "ADOdbは、クエリの実行やデータベース管理を抽象化するPHPのデータベースクラスライブラリです。バージョン5.22.9より前のバージョンでは、クエリパラメータの不適切なエスケープにより、ADOdbを使用してPostgreSQLデータベースに接続し、ユーザー提供データを用いてpg_insert_id()を呼び出すコードにおいて、攻撃者が任意のSQL文を実行できる可能性がありました。この問題はバージョン5.22.9で修正されています。"
     },
     "jvn_just_added": false,
-    "pocs": [],
+    "pocs": [
+      {
+        "name": "mahdirakizadeh/CVE-2025-46337",
+        "url": "https://github.com/mahdirakizadeh/CVE-2025-46337",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-22",
+        "desc": "Proof of Concept for CVE-2025-46337 - ADOdb PostgreSQL SQL Injection"
+      }
+    ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2024-38474": {
     "cve_id": "CVE-2024-38474",
@@ -5488,6 +5514,14 @@
     "jvn_just_added": false,
     "pocs": [
       {
+        "name": "0x45dd/CVE-2024-38474",
+        "url": "https://github.com/0x45dd/CVE-2024-38474",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-22",
+        "desc": "CVE-2024-38474 - analysis and detection. CVE-2024-38474 is a high-severity security vulnerability in Apache Software Foundation Apache HTTP Server, carrying a CV"
+      },
+      {
         "name": "d13-l1t3/cve-2024-38474",
         "url": "https://github.com/d13-l1t3/cve-2024-38474",
         "stars": 0,
@@ -5497,7 +5531,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2024-25608": {
     "cve_id": "CVE-2024-25608",
@@ -6260,7 +6294,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:52:34.031Z",
-      "date_updated": "2026-12-21T16:57:56.114Z",
+      "date_updated": "2026-12-21T20:33:27.141Z",
       "vectors": [
         {
           "source": "cna",
@@ -6436,7 +6470,7 @@
       }
     ],
     "first_seen": "2026-12-17T10:35:15+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-151754": {
     "cve_id": "CVE-2026-151754",
@@ -6596,7 +6630,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-048912.html",
       "desc": "Drupalコアにおける不適切な認可の脆弱性により、強制的なブラウジングが可能になります。この問題は以下のDrupalコアのバージョンに影響します：0.0.0から10.6.24まで、11.0.0から11.4.15まで、11.5.0から11.5.1まで、12.0.0から12.0.1までです。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "dinosn/CVE-2026-154269",
@@ -6685,7 +6719,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049017.html",
       "desc": "PingAMのデフォルト設定で強化されていないセルフホスト型プラットフォーム展開（ユーザー管理にPingIDMが設定されている展開やForgeOps展開を含む）において、セルフサービス登録のプロセスがトップレベルのレルムで公開されている場合、不適切な検証による脆弱性が存在します。この状況下では、攻撃者が予約済みのIDと衝突するユーザー名を登録することで、一時的かつ意図しない権限昇格を得ることが可能となります。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "foxcornlab/pingam-scanner",
@@ -6764,8 +6798,13 @@
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
     "percentile": 68.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049175",
+      "title": "Acronis International GmbHのAcronis Backupにおける不正な認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049175.html",
+      "desc": "システムログ収集における不適切な認証のため、ローカル権限昇格の脆弱性が発生します。影響を受ける製品は以下のとおりです：ビルド1.9.3.1039以前のAcronis Backupプラグイン for cPanel & WHM（Linux）です。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "Christbowel/CVE-2026-152070-152079-POC",
@@ -6777,7 +6816,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-152079": {
     "cve_id": "CVE-2026-152079",
@@ -6844,11 +6883,16 @@
     "epss_max": 3.5,
     "epss_up_diff": 0.0,
     "percentile": 89.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049174",
+      "title": "Acronis International GmbHのAcronis BackupにおけるOS コマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049174.html",
+      "desc": "OSコマンドインジェクションの脆弱性により、ローカル権限昇格が発生します。影響を受ける製品は以下の通りです。ビルド1.9.3.1039以前のAcronis Backupプラグイン for cPanel＆WHM（Linux）が対象です。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-146888": {
     "cve_id": "CVE-2026-146888",
@@ -6913,8 +6957,13 @@
     "epss_max": 4.08,
     "epss_up_diff": 0.0,
     "percentile": 91.2,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049231",
+      "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049231.html",
+      "desc": "Mitel MiCollabのバージョン10.3（10.3.0.18）までのAudio、Web、およびVideo（AWV）会議コンポーネントに存在するコマンドインジェクションの脆弱性により、アクティブな会議通話識別子を事前に知っている認証されていないリモート攻撃者が、パラメータの不十分なサニタイズのためにシステムのコンテキスト内で任意のコマンドを実行できる可能性があります。この脆弱性を悪用されると、攻撃者はリモートコード実行を達成でき、システムの機密性、完全性、および可用性に影響を及ぼす可能性があります。2026年12月に実際に攻撃が確認されました。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "dinosn/CVE-2026-146888",
@@ -6926,7 +6975,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-146879": {
     "cve_id": "CVE-2026-146879",
@@ -6991,11 +7040,16 @@
     "epss_max": 1.57,
     "epss_up_diff": 0.0,
     "percentile": 76.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049232",
+      "title": "Mitel Networks CorporationのMiCollabにおけるハードコードされた認証情報の使用に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049232.html",
+      "desc": "Mitel MiCollabのオーディオ、ウェブおよびビデオ会議（AWV）コンポーネントのバージョン10.3（10.3.0.18）までに含まれるハードコーディングされた認証情報の脆弱性により、認証されていないリモート攻撃者が埋め込まれたサービスアカウントの認証情報を悪用し、会議機能に不正アクセスする可能性があります。攻撃が成功すると、攻撃者は会議を作成およびスケジュールすることが可能となり、その結果、会議リソースの不正利用や会議メタデータへのアクセスが発生する恐れがあります。この脆弱性は2026年12月に実際の攻撃で悪用されました。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-21T01:18:04+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-146868": {
     "cve_id": "CVE-2026-146868",
@@ -7061,8 +7115,13 @@
     "epss_max": 2.1,
     "epss_up_diff": 0.0,
     "percentile": 82.7,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049233",
+      "title": "Mitel Networks CorporationのMiCollab等の複数製品における危険なタイプのファイルの無制限アップロードに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049233.html",
+      "desc": "Mitel MiCollabおよびMiVoice Business Solution Virtual Instance（MiVB SVI）のMiCollab Client Serviceコンポーネントには任意のファイルをアップロードできる脆弱性が存在します。この脆弱性により、認証済みの攻撃者がアップロードされたコンテンツの検証不足を突いて細工されたファイルをアップロードできる可能性があります。攻撃が成功すると、攻撃者はウェブサーバーのコンテキスト内で任意のコードを実行できるため、機密情報へのアクセス、システム構成およびアプリケーションデータの改ざん、サービスの妨害を引き起こし、システムの機密性、完全性および可用性に重大な影響を与えます。この脆弱性はMiCollab 10.3（10.3.0.18）までおよびMiVoice Business Solution Virtual Instance（MiVB SVI）2.1（2.1.0.9）までのバージョンに影響し、2026年12月に実際の攻撃で悪用された事例があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "foxcornlab/mitel-micollab-scanner",
@@ -7074,7 +7133,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-146859": {
     "cve_id": "CVE-2026-146859",
@@ -7141,11 +7200,16 @@
     "epss_max": 3.4,
     "epss_up_diff": 0.0,
     "percentile": 89.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049234",
+      "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049234.html",
+      "desc": "Mitel MiCollabのAudio、Web、およびVideo Conferencing（AWV）コンポーネント（バージョン10.3（10.3.0.18）まで）におけるコマンドインジェクションの脆弱性により、管理者権限を持つ認証済み攻撃者が、ユーザー制御の入力が適切に処理されないために、システムのコンテキスト内で任意のコマンドを実行できる可能性があります。この脆弱性を悪用した場合、攻撃者はリモートコードを実行でき、システムの機密性、完全性、および可用性に影響を及ぼします。2026年12月には実際の攻撃で悪用されました。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-146857": {
     "cve_id": "CVE-2026-146857",
@@ -7210,11 +7274,16 @@
     "epss_max": 1.65,
     "epss_up_diff": 0.0,
     "percentile": 77.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049235",
+      "title": "Mitel Networks CorporationのMiCollabにおけるSQL インジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049235.html",
+      "desc": "Mitel MiCollabのAudio、Webおよびビデオ会議（AWV）コンポーネント（バージョン10.3（10.3.0.18）まで）には、管理者権限を持つ認証済み攻撃者が不十分な入力検証を悪用してSQLインジェクション攻撃を実行できる脆弱性があります。攻撃に成功すると、攻撃者は任意のOSコマンドを実行可能となり、システムの機密性、完全性、および可用性に影響を与える恐れがあります。この脆弱性は2026年12月に野生環境で悪用されたことが確認されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-155117": {
     "cve_id": "CVE-2026-155117",
@@ -7281,11 +7350,16 @@
     "epss_max": 0.64,
     "epss_up_diff": 0.0,
     "percentile": 52.4,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049129",
+      "title": "Mitel Networks CorporationのMiCollabにおける信頼できない検索パスに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049129.html",
+      "desc": "Mitel MiCollabのNuPoint Unified Messaging (NPM)コンポーネントのバージョン10.3（10.3.0.18まで）には、外部から提供された設定ファイルの不適切な検証により、ローカルアクセス権を持つ認証済み攻撃者が特権昇格した状態で任意のコマンドを実行できる脆弱性があります。この脆弱性を悪用されると、攻撃者は機密情報にアクセスしたり、システム設定およびアプリケーションデータを改ざんしたり、サービスを妨害したりする可能性があり、システムの機密性、完全性、可用性に影響を与えます。本脆弱性は2026年12月に実際に攻撃で悪用されました。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-155111": {
     "cve_id": "CVE-2026-155111",
@@ -7352,11 +7426,16 @@
     "epss_max": 1.77,
     "epss_up_diff": 0.0,
     "percentile": 79.4,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049131",
+      "title": "Mitel Networks CorporationのMiCollabにおけるリソースの安全ではないデフォルト値への初期化に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049131.html",
+      "desc": "Mitel MiCollabのオーディオ、ウェブ、およびビデオ会議（AWV）コンポーネント（バージョン10.3（10.3.0.18）まで）に存在する脆弱性により、不正認証を行う攻撃者が不適切なウェブサーバーの構成を悪用して事前に配置された悪意のあるコンテンツを実行する可能性があります。攻撃に成功すると、攻撃者はウェブサーバーのコンテキスト内で任意のコードを実行できるため、機密情報へのアクセス、システム構成やアプリケーションデータの変更、サービスの妨害が発生し、システムの機密性、完全性、および可用性に影響を与える可能性があります。この脆弱性は2026年12月に実際の攻撃で悪用されました。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   },
   "CVE-2026-155112": {
     "cve_id": "CVE-2026-155112",
@@ -7423,10 +7502,15 @@
     "epss_max": 3.29,
     "epss_up_diff": 0.0,
     "percentile": 89.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049130",
+      "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049130.html",
+      "desc": "Mitel MiCollabのAudio、Webおよびビデオ会議（AWV）コンポーネントのバージョン10.3（10.3.0.18）までに、コマンドインジェクションの脆弱性が存在します。この脆弱性により認証済みの攻撃者は、パラメータの不十分なサニタイズを悪用してシステムのコンテキスト内で任意のコマンドを実行できる可能性があります。攻撃が成功すると、攻撃者はリモートコード実行を行い、システムの機密性、完全性、および可用性に悪影響を及ぼす恐れがあります。この脆弱性は2026年12月に実際の攻撃で悪用されていることが確認されています。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-22T23:33:30+09:00"
   }
 }
