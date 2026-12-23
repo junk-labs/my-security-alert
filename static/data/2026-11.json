@@ -101,7 +101,7 @@
     "epss": 1.12,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 67.9,
+    "percentile": 68.0,
     "jvn": {
       "id": "JVNDB-2026-044941",
       "title": "optimizelyのWeb Experimentationにおける重要な状態データの外部制御に関する脆弱性",
@@ -111,7 +111,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-131914": {
     "cve_id": "CVE-2026-131914",
@@ -185,7 +185,7 @@
     "epss": 4.24,
     "epss_max": 4.29,
     "epss_up_diff": 0.0,
-    "percentile": 91.5,
+    "percentile": 91.6,
     "jvn": {
       "id": "JVNDB-2026-044981",
       "title": "blowdartのAntiCsrfにおける信頼できないデータのデシリアライゼーションに関する脆弱性",
@@ -204,7 +204,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-132165": {
     "cve_id": "CVE-2026-132165",
@@ -471,7 +471,7 @@
     "epss": 1.86,
     "epss_max": 1.86,
     "epss_up_diff": 0.0,
-    "percentile": 80.4,
+    "percentile": 80.5,
     "jvn": {
       "id": "JVNDB-2026-044980",
       "title": "n-ableのMailAssureにおけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -490,7 +490,7 @@
       }
     ],
     "first_seen": "2026-11-25T18:09:50+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-129448": {
     "cve_id": "CVE-2026-129448",
@@ -4234,7 +4234,7 @@
     "epss": 0.97,
     "epss_max": 0.97,
     "epss_up_diff": 0.0,
-    "percentile": 63.9,
+    "percentile": 64.0,
     "jvn": {
       "id": "JVNDB-2026-045249",
       "title": "Mitel Networks CorporationのMiCollabにおける安全でない失敗処理に関する脆弱性",
@@ -4244,7 +4244,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-133275": {
     "cve_id": "CVE-2026-133275",
@@ -4316,7 +4316,7 @@
     "epss": 0.9,
     "epss_max": 0.9,
     "epss_up_diff": 0.0,
-    "percentile": 61.6,
+    "percentile": 61.7,
     "jvn": {
       "id": "JVNDB-2026-045253",
       "title": "Mitel Networks CorporationのMiCollabにおける危険なタイプのファイルの無制限アップロードに関する脆弱性",
@@ -4326,7 +4326,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-21T01:18:04+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-133311": {
     "cve_id": "CVE-2026-133311",
@@ -4396,7 +4396,7 @@
     "epss": 1.13,
     "epss_max": 1.13,
     "epss_up_diff": 0.0,
-    "percentile": 68.1,
+    "percentile": 68.2,
     "jvn": {
       "id": "JVNDB-2026-045251",
       "title": "Mitel Networks CorporationのMiCollabにおける弱い認証に関する脆弱性",
@@ -4406,7 +4406,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-21T01:18:04+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-133303": {
     "cve_id": "CVE-2026-133303",
@@ -4476,7 +4476,7 @@
     "epss": 1.55,
     "epss_max": 1.55,
     "epss_up_diff": 0.0,
-    "percentile": 76.5,
+    "percentile": 76.6,
     "jvn": {
       "id": "JVNDB-2026-045252",
       "title": "Mitel Networks CorporationのMiCollabにおけるブラインド XPath インジェクションの脆弱性",
@@ -4486,7 +4486,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-11-26T05:38:15+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-133323": {
     "cve_id": "CVE-2026-133323",
@@ -4686,7 +4686,7 @@
     },
     "epss": 71.81,
     "epss_max": 71.81,
-    "epss_up_diff": 32.12,
+    "epss_up_diff": 0.0,
     "percentile": 99.4,
     "jvn": {
       "id": "JVNDB-2026-045619",
@@ -4975,7 +4975,7 @@
     "epss": 0.92,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 62.1,
+    "percentile": 62.2,
     "jvn": {
       "id": "JVNDB-2026-045669",
       "title": "TYPO3 AssociationのTYPO3におけるエラーメッセージによる情報漏えいに関する脆弱性",
@@ -4985,7 +4985,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-61500": {
     "cve_id": "CVE-2026-61500",

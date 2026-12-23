@@ -497,7 +497,7 @@
     "epss": 2.66,
     "epss_max": 2.66,
     "epss_up_diff": 0.0,
-    "percentile": 86.5,
+    "percentile": 86.6,
     "jvn": {
       "id": "JVNDB-2026-047326",
       "title": "whatsappのwhatsapp等の複数製品におけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -516,7 +516,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-52910": {
     "cve_id": "CVE-2026-52910",
@@ -678,7 +678,7 @@
     "epss": 0.67,
     "epss_max": 0.67,
     "epss_up_diff": 0.0,
-    "percentile": 53.6,
+    "percentile": 53.7,
     "jvn": {
       "id": "JVNDB-2026-023098",
       "title": "LinuxのLinux Kernelにおける複数の脆弱性",
@@ -705,7 +705,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-142748": {
     "cve_id": "CVE-2026-142748",
@@ -3519,7 +3519,7 @@
     "epss": 2.8,
     "epss_max": 2.8,
     "epss_up_diff": 0.0,
-    "percentile": 87.2,
+    "percentile": 87.3,
     "jvn": {
       "id": "JVNDB-2022-011250",
       "title": "複数の Apple 製品における境界外書き込みに関する脆弱性",
@@ -3529,7 +3529,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2024-3157": {
     "cve_id": "CVE-2024-3157",
@@ -3692,7 +3692,7 @@
     "epss": 1.3,
     "epss_max": 1.3,
     "epss_up_diff": 0.0,
-    "percentile": 72.1,
+    "percentile": 72.2,
     "jvn": {
       "id": "JVNDB-2026-048704",
       "title": "SAPのSAP Netweaver Application Server ABAPにおけるデジタル署名の検証に関する脆弱性",
@@ -3711,7 +3711,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2025-29927": {
     "cve_id": "CVE-2025-29927",
@@ -4554,7 +4554,7 @@
     "epss": 1.44,
     "epss_max": 1.44,
     "epss_up_diff": 0.0,
-    "percentile": 74.7,
+    "percentile": 74.8,
     "jvn": {
       "id": "JVNDB-2026-048702",
       "title": "VeeamのVeeam Service Provider Consoleにおけるパストラバーサルの脆弱性",
@@ -4564,7 +4564,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-58073": {
     "cve_id": "CVE-2026-58073",
@@ -4823,7 +4823,7 @@
     "epss": 0.86,
     "epss_max": 0.86,
     "epss_up_diff": 0.0,
-    "percentile": 60.3,
+    "percentile": 60.4,
     "jvn": {
       "id": "JVNDB-2026-020785",
       "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)等の複数製品における特権 API の不適切な使用に関する脆弱性",
@@ -4833,7 +4833,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2025-54249": {
     "cve_id": "CVE-2025-54249",
@@ -5308,7 +5308,7 @@
     "epss": 17.14,
     "epss_max": 17.14,
     "epss_up_diff": 0.0,
-    "percentile": 97.2,
+    "percentile": 97.3,
     "jvn": {
       "id": "JVNDB-2025-022303",
       "title": "Liferay の Digital Experience Platform および Liferay Portal におけるクロスサイトスクリプティングの脆弱性",
@@ -5318,7 +5318,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2025-46337": {
     "cve_id": "CVE-2025-46337",
@@ -5410,7 +5410,7 @@
     "epss": 1.6,
     "epss_max": 1.6,
     "epss_up_diff": 0.0,
-    "percentile": 77.2,
+    "percentile": 77.3,
     "jvn": {
       "id": "JVNDB-2025-026302",
       "title": "The ADOdb Community等の複数ベンダの製品におけるSQL インジェクションの脆弱性",
@@ -5429,7 +5429,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2024-38474": {
     "cve_id": "CVE-2024-38474",
@@ -6631,7 +6631,7 @@
     "epss": 1.69,
     "epss_max": 1.69,
     "epss_up_diff": 0.0,
-    "percentile": 78.3,
+    "percentile": 78.4,
     "jvn": {
       "id": "JVNDB-2026-048912",
       "title": "Drupalにおける不正な認証に関する脆弱性",
@@ -6650,7 +6650,7 @@
       }
     ],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-133146": {
     "cve_id": "CVE-2026-133146",
@@ -6805,7 +6805,7 @@
     "epss": 1.0,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 64.6,
+    "percentile": 64.7,
     "jvn": {
       "id": "JVNDB-2026-049175",
       "title": "Acronis International GmbHのAcronis Backupにおける不正な認証に関する脆弱性",
@@ -6824,7 +6824,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-152079": {
     "cve_id": "CVE-2026-152079",
@@ -7047,7 +7047,7 @@
     "epss": 1.38,
     "epss_max": 1.57,
     "epss_up_diff": 0.0,
-    "percentile": 73.6,
+    "percentile": 73.7,
     "jvn": {
       "id": "JVNDB-2026-049232",
       "title": "Mitel Networks CorporationのMiCollabにおけるハードコードされた認証情報の使用に関する脆弱性",
@@ -7057,7 +7057,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-146868": {
     "cve_id": "CVE-2026-146868",
@@ -7281,7 +7281,7 @@
     "epss": 1.49,
     "epss_max": 1.65,
     "epss_up_diff": 0.0,
-    "percentile": 75.5,
+    "percentile": 75.6,
     "jvn": {
       "id": "JVNDB-2026-049235",
       "title": "Mitel Networks CorporationのMiCollabにおけるSQL インジェクションの脆弱性",
@@ -7291,7 +7291,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-155117": {
     "cve_id": "CVE-2026-155117",
@@ -7357,7 +7357,7 @@
     "epss": 0.57,
     "epss_max": 0.64,
     "epss_up_diff": 0.0,
-    "percentile": 48.6,
+    "percentile": 48.7,
     "jvn": {
       "id": "JVNDB-2026-049129",
       "title": "Mitel Networks CorporationのMiCollabにおける信頼できない検索パスに関する脆弱性",
@@ -7367,7 +7367,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-155111": {
     "cve_id": "CVE-2026-155111",
@@ -7433,7 +7433,7 @@
     "epss": 1.74,
     "epss_max": 1.77,
     "epss_up_diff": 0.0,
-    "percentile": 79.0,
+    "percentile": 79.1,
     "jvn": {
       "id": "JVNDB-2026-049131",
       "title": "Mitel Networks CorporationのMiCollabにおけるリソースの安全ではないデフォルト値への初期化に関する脆弱性",
@@ -7443,7 +7443,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-155112": {
     "cve_id": "CVE-2026-155112",
@@ -7540,7 +7540,7 @@
     "cve_details": {
       "assigner": "SN",
       "date_published": "2026-12-17T19:46:43.482Z",
-      "date_updated": "2026-12-22T18:43:11.684Z",
+      "date_updated": "2026-12-23T04:55:15.591Z",
       "vectors": [
         {
           "source": "cna",
@@ -7580,15 +7580,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.58,
-    "epss_max": 1.58,
+    "epss": 2.84,
+    "epss_max": 2.84,
     "epss_up_diff": 0.0,
-    "percentile": 76.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 87.4,
+    "jvn": {
+      "id": "JVNDB-2026-049359",
+      "title": "ServiceNowにおけるクラスまたはコードを選択する外部から制御された入力の使用に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049359.html",
+      "desc": "ServiceNowは、ServiceNow AIプラットフォームで特定されたサンドボックス脱出のセキュリティ問題を修正しました。この問題により、認証されていないユーザーがスクリプトサンドボックスの制限を回避し、影響を受けるインスタンス上で任意のコードを実行できる可能性がありました。ServiceNowはホスティングされたインスタンスにアップデートを展開し、パートナーおよびセルフホストのお客様にもアップデートを提供しています。ServiceNowは修正前にこの脆弱性の限定的な悪用を検出しており、影響を受けると特定されたお客様には直接通知を行っています。お客様には、まだアップデートが適用されていない場合は、速やかに適切なアップデートを適用するか、修正されたリリースにアップグレードすることを推奨します。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-23T06:00:27+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   },
   "CVE-2026-145459": {
     "cve_id": "CVE-2026-145459",
@@ -7609,7 +7614,7 @@
     "cve_details": {
       "assigner": "apple",
       "date_published": "2026-12-21T20:46:03.450Z",
-      "date_updated": "2026-12-22T18:43:11.841Z",
+      "date_updated": "2026-12-23T04:55:14.467Z",
       "vectors": [
         {
           "source": "adp",
@@ -7649,14 +7654,28 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.36,
-    "epss_max": 0.36,
+    "epss": 0.57,
+    "epss_max": 0.57,
     "epss_up_diff": 0.0,
-    "percentile": 30.9,
-    "jvn": null,
-    "jvn_just_added": false,
-    "pocs": [],
+    "percentile": 49.0,
+    "jvn": {
+      "id": "JVNDB-2026-049351",
+      "title": "アップルのiPadOS等の複数製品におけるSQL インジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049351.html",
+      "desc": "この問題は、バックアップ中にSQLiteデータベースが処理されるフォルダを制限することで対処されました。この問題はiOS 27.3.1およびiPadOS 27.3.1で修正されています。悪意を持って細工されたSQLiteデータベースを処理すると、任意のコードが実行される可能性があります。Appleは、この問題がiOS 27.3以前のバージョンにおいて特定のターゲット個人を狙った非常に高度な攻撃で悪用された可能性があることを認識しています。"
+    },
+    "jvn_just_added": true,
+    "pocs": [
+      {
+        "name": "iCrazeiOS/MobileBackupFix",
+        "url": "https://github.com/iCrazeiOS/MobileBackupFix",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-23",
+        "desc": "Backport of the CVE-2026-145459 MobileBackup malicious SQLite database fix to older iOS versions"
+      }
+    ],
     "first_seen": "2026-12-23T06:00:27+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-24T03:10:58+09:00"
   }
 }
