@@ -26,6 +26,7 @@
   "CWE-184": "Incomplete list of disallowed inputs",
   "CWE-190": "整数オーバーフロー",
   "CWE-200": "機密情報の漏えい",
+  "CWE-203": "Observable discrepancy",
   "CWE-209": "Generation of Error Message Containing Sensitive Information",
   "CWE-252": "戻り値の未チェック",
   "CWE-269": "不適切な権限管理",

@@ -806,7 +806,7 @@
       {
         "name": "cicinauramaya/NemesIIS-Mitigation",
         "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-        "stars": 490,
+        "stars": 544,
         "forks": 0,
         "created_at": "2026-12-20",
         "desc": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability."
@@ -814,23 +814,47 @@
       {
         "name": "AabyssZG/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-        "stars": 337,
+        "stars": 338,
         "forks": 145,
         "created_at": "2026-12-09",
         "desc": "NemesIIS-CVE-2026-142748-Exploit"
       },
       {
+        "name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+        "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
+        "stars": 258,
+        "forks": 0,
+        "created_at": "2026-12-23",
+        "desc": "Automated hardening, machineKey rotation, and compromise assessment toolkit for  ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519)."
+      },
+      {
+        "name": "owencherry/CVE-2026-142748-Defender",
+        "url": "https://github.com/owencherry/CVE-2026-142748-Defender",
+        "stars": 258,
+        "forks": 0,
+        "created_at": "2026-12-23",
+        "desc": "Active threat detection, virtual patching, and automated defense toolkit for NemesIIS (CVE-2026-142748 / CVE-2026-105519) in Microsoft IIS &  ASP.NET environments."
+      },
+      {
         "name": "dinosn/CVE-2026-142748",
         "url": "https://github.com/dinosn/CVE-2026-142748",
-        "stars": 252,
-        "forks": 89,
+        "stars": 255,
+        "forks": 90,
         "created_at": "2026-12-09",
         "desc": "PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:<hostname>. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only."
       },
       {
+        "name": "owencherry/NemesIIS-Shield",
+        "url": "https://github.com/owencherry/NemesIIS-Shield",
+        "stars": 212,
+        "forks": 0,
+        "created_at": "2026-12-23",
+        "desc": "Enterprise-grade audit, compromise assessment, and automated remediation toolkit for the NemesIIS vulnerability (CVE-2026-142748 & CVE-2026-105519) in Microsoft IIS /ASP.NET"
+      },
+      {
         "name": "ynsmroztas/IISniper",
         "url": "https://github.com/ynsmroztas/IISniper",
-        "stars": 202,
+        "stars": 203,
         "forks": 55,
         "created_at": "2026-12-09",
         "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
@@ -854,7 +878,7 @@
       {
         "name": "offseq/nemesiis-check",
         "url": "https://github.com/offseq/nemesiis-check",
-        "stars": 103,
+        "stars": 104,
         "forks": 28,
         "created_at": "2026-12-08",
         "desc": "NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries."
@@ -862,7 +886,7 @@
       {
         "name": "dr34mhacks/NemesIIS-CVE-2026-142748-POC",
         "url": "https://github.com/dr34mhacks/NemesIIS-CVE-2026-142748-POC",
-        "stars": 78,
+        "stars": 79,
         "forks": 32,
         "created_at": "2026-12-11",
         "desc": "Working CVE-2026-142748 exploit - Pre-auth RCE in IIS/ASP.NET. WAF bypass, batch scanning, interactive shell. Drops you straight into IIS AppPool."
@@ -902,7 +926,7 @@
       {
         "name": "YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
         "url": "https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
-        "stars": 30,
+        "stars": 31,
         "forks": 10,
         "created_at": "2026-12-10",
         "desc": "CVE-2026-142748 图形化利用工具 · Windows IIS + ASP.NET Framework 编译期注入 / GUI exploitation tool for CVE-2026-142748: Windows IIS + ASP.NET Framework compile-time injection"
@@ -964,6 +988,14 @@
         "desc": "Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated."
       },
       {
+        "name": "dinosn/CVE-2026-142748-htb-lab",
+        "url": "https://github.com/dinosn/CVE-2026-142748-htb-lab",
+        "stars": 11,
+        "forks": 2,
+        "created_at": "2026-12-09",
+        "desc": "CVE-2026-142748 (NemesIIS): reverse shell variant of the PoC, made for a Hack The Box lab machine that runs Windows Server 2025. Private, lab use only."
+      },
+      {
         "name": "SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
         "url": "https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
         "stars": 11,
@@ -978,14 +1010,6 @@
         "forks": 3,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-142748 (NemesIIS) proof of concept."
-      },
-      {
-        "name": "dinosn/CVE-2026-142748-htb-lab",
-        "url": "https://github.com/dinosn/CVE-2026-142748-htb-lab",
-        "stars": 10,
-        "forks": 2,
-        "created_at": "2026-12-09",
-        "desc": "CVE-2026-142748 (NemesIIS): reverse shell variant of the PoC, made for a Hack The Box lab machine that runs Windows Server 2025. Private, lab use only."
       },
       {
         "name": "Ta0ing/EMN_NemesIIS",
@@ -1060,6 +1084,14 @@
         "desc": "CVE-2026-142748 (NemesIIS) full EXP - unauthenticated RCE in IIS/ASP.NET: command execution, pseudo-shell, batch scanner"
       },
       {
+        "name": "mattm225/IIS_Security_Check",
+        "url": "https://github.com/mattm225/IIS_Security_Check",
+        "stars": 5,
+        "forks": 1,
+        "created_at": "2026-12-11",
+        "desc": "A single PowerShell script that checks Windows servers running Microsoft IIS for the December 2026 NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705) fixes, and scans IIS logs, the Windows temp folder and other indicators for signs of compromise. It produces one dynamic HTML report with two tabs (Patch status and Scanning), plus CSV files"
+      },
+      {
         "name": "ikow/nemesiis-poc",
         "url": "https://github.com/ikow/nemesiis-poc",
         "stars": 5,
@@ -1106,14 +1138,6 @@
         "forks": 2,
         "created_at": "2026-12-10",
         "desc": "Unauthenticated RCE in IIS + ASP.NET Framework (CVE-2026-142748, CVSS 9.8). PoC with check / exec modes and a WinSxS path candidate list. Authorized testing only."
-      },
-      {
-        "name": "mattm225/IIS_Security_Check",
-        "url": "https://github.com/mattm225/IIS_Security_Check",
-        "stars": 4,
-        "forks": 1,
-        "created_at": "2026-12-11",
-        "desc": "A single PowerShell script that checks Windows servers running Microsoft IIS for the December 2026 NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705) fixes, and scans IIS logs, the Windows temp folder and other indicators for signs of compromise. It produces one dynamic HTML report with two tabs (Patch status and Scanning), plus CSV files"
       },
       {
         "name": "mr-r3b00t/CVE-2026-142748",
@@ -1172,6 +1196,14 @@
         "desc": "Consolidated public indicators of compromise for NemesIIS (CVE-2026-142748), with source attribution"
       },
       {
+        "name": "Scorp10N/nemesiis-iis2bleed",
+        "url": "https://github.com/Scorp10N/nemesiis-iis2bleed",
+        "stars": 3,
+        "forks": 2,
+        "created_at": "2026-12-08",
+        "desc": "FortiGate custom IPS signatures and deployment guide for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (iis2bleed)"
+      },
+      {
         "name": "JustDanz/CVE-2026-142748",
         "url": "https://github.com/JustDanz/CVE-2026-142748",
         "stars": 3,
@@ -1226,14 +1258,6 @@
         "forks": 2,
         "created_at": "2026-12-09",
         "desc": "Quick checker for NemesIIS CVE-2026-142748 - Microsoft IIS ASP.NET Remote Code Execution"
-      },
-      {
-        "name": "Scorp10N/nemesiis-iis2bleed",
-        "url": "https://github.com/Scorp10N/nemesiis-iis2bleed",
-        "stars": 2,
-        "forks": 2,
-        "created_at": "2026-12-08",
-        "desc": "FortiGate custom IPS signatures and deployment guide for CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (iis2bleed)"
       },
       {
         "name": "BlackArrowsDev/Security-Nemesiis-remediate",
@@ -1306,6 +1330,14 @@
         "forks": 0,
         "created_at": "2026-12-12",
         "desc": "Reproduced using https://www.orcarouter.ai/pod by OrcaCyber team"
+      },
+      {
+        "name": "hazartaspinar/IIS-Exploit-Pack",
+        "url": "https://github.com/hazartaspinar/IIS-Exploit-Pack",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-11",
+        "desc": "Multi-CVE IIS/ASP.NET exploit toolkit — CVE-2026-142748 (NemesIIS), CVE-2026-105519 (IIS Bypass), CVE-2026-145705 (IIS2Bleed)"
       },
       {
         "name": "Jacked-cpu/NemesIIS",
@@ -1532,6 +1564,14 @@
         "desc": ""
       },
       {
+        "name": "ParsaSmahmoudi/BAHMAN",
+        "url": "https://github.com/ParsaSmahmoudi/BAHMAN",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-12",
+        "desc": "بهمن | BAHMAN — defender-first authorized security-testing toolkit for CVE-2026-142748 (IIS/ASP.NET): exposure validation, offline dry-run, batch scan + JSON, local mock lab, hardening & detection guide"
+      },
+      {
         "name": "kediadz/IIS-Shield",
         "url": "https://github.com/kediadz/IIS-Shield",
         "stars": 1,
@@ -1546,14 +1586,6 @@
         "forks": 0,
         "created_at": "2026-12-11",
         "desc": "Datto RMM PowerShell check: is this Windows/IIS server vulnerable to NemesIIS (CVE-2026-142748) or patched?"
-      },
-      {
-        "name": "hazartaspinar/IIS-Exploit-Pack",
-        "url": "https://github.com/hazartaspinar/IIS-Exploit-Pack",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-12-11",
-        "desc": "Multi-CVE IIS/ASP.NET exploit toolkit — CVE-2026-142748 (NemesIIS), CVE-2026-105519 (IIS Bypass), CVE-2026-145705 (IIS2Bleed)"
       },
       {
         "name": "hashgraph-online/cve-2026-142748-nemesiis-iis-rce",
@@ -1837,7 +1869,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-23T16:48:11+09:00"
+    "last_updated": "2026-12-24T09:45:07+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -2185,6 +2217,14 @@
     "jvn_just_added": false,
     "pocs": [
       {
+        "name": "Fl0sec/CVE-2026-136858",
+        "url": "https://github.com/Fl0sec/CVE-2026-136858",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-23",
+        "desc": "TeamCity agent takeover POC"
+      },
+      {
         "name": "pr0metheusunbound/teamcity-agent-check",
         "url": "https://github.com/pr0metheusunbound/teamcity-agent-check",
         "stars": 0,
@@ -2202,7 +2242,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-21T08:48:50+09:00"
+    "last_updated": "2026-12-24T09:45:07+09:00"
   },
   "CVE-2026-147577": {
     "cve_id": "CVE-2026-147577",
@@ -6671,7 +6711,7 @@
     "cve_details": {
       "assigner": "Ping Identity",
       "date_published": "2026-12-17T16:05:59.261Z",
-      "date_updated": "2026-12-18T17:50:33.304Z",
+      "date_updated": "2026-12-23T15:48:47.423Z",
       "vectors": [
         {
           "source": "cna",
@@ -6739,7 +6779,7 @@
       }
     ],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-24T09:45:07+09:00"
   },
   "CVE-2026-152070": {
     "cve_id": "CVE-2026-152070",
@@ -6760,7 +6800,7 @@
     "cve_details": {
       "assigner": "Acronis",
       "date_published": "2026-12-17T14:59:32.537Z",
-      "date_updated": "2026-12-19T04:55:26.190Z",
+      "date_updated": "2026-12-23T15:47:28.687Z",
       "vectors": [
         {
           "source": "cna",
@@ -6824,7 +6864,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2026-12-24T09:45:07+09:00"
   },
   "CVE-2026-152079": {
     "cve_id": "CVE-2026-152079",
@@ -6845,7 +6885,7 @@
     "cve_details": {
       "assigner": "Acronis",
       "date_published": "2026-12-17T14:56:53.480Z",
-      "date_updated": "2026-12-19T04:55:26.848Z",
+      "date_updated": "2026-12-23T15:47:16.407Z",
       "vectors": [
         {
           "source": "cna",
@@ -6900,7 +6940,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-24T09:45:07+09:00"
   },
   "CVE-2026-146888": {
     "cve_id": "CVE-2026-146888",
@@ -7590,7 +7630,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049359.html",
       "desc": "ServiceNowは、ServiceNow AIプラットフォームで特定されたサンドボックス脱出のセキュリティ問題を修正しました。この問題により、認証されていないユーザーがスクリプトサンドボックスの制限を回避し、影響を受けるインスタンス上で任意のコードを実行できる可能性がありました。ServiceNowはホスティングされたインスタンスにアップデートを展開し、パートナーおよびセルフホストのお客様にもアップデートを提供しています。ServiceNowは修正前にこの脆弱性の限定的な悪用を検出しており、影響を受けると特定されたお客様には直接通知を行っています。お客様には、まだアップデートが適用されていない場合は、速やかに適切なアップデートを適用するか、修正されたリリースにアップグレードすることを推奨します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-23T06:00:27+09:00",
     "last_updated": "2026-12-24T03:10:58+09:00"
@@ -7664,7 +7704,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049351.html",
       "desc": "この問題は、バックアップ中にSQLiteデータベースが処理されるフォルダを制限することで対処されました。この問題はiOS 27.3.1およびiPadOS 27.3.1で修正されています。悪意を持って細工されたSQLiteデータベースを処理すると、任意のコードが実行される可能性があります。Appleは、この問題がiOS 27.3以前のバージョンにおいて特定のターゲット個人を狙った非常に高度な攻撃で悪用された可能性があることを認識しています。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "iCrazeiOS/MobileBackupFix",
@@ -7677,5 +7717,382 @@
     ],
     "first_seen": "2026-12-23T06:00:27+09:00",
     "last_updated": "2026-12-24T03:10:58+09:00"
+  },
+  "CVE-2026-156442": {
+    "cve_id": "CVE-2026-156442",
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "vulnerability_name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "desc": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+    "cvss_score": 7.7,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-89"
+    ],
+    "cve_details": {
+      "assigner": "mitre",
+      "date_published": "2026-12-21T01:54:01.954Z",
+      "date_updated": "2026-12-23T20:58:23.664Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+          "score": 7.7
+        }
+      ],
+      "affected": [
+        "Quantum CatDV (`0 〜 < 10.8.1`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-89": "Improper Neutralization of Special Elements used in an SQL Command"
+      },
+      "references": [
+        {
+          "url": "https://www.quantum.com/en/service-support/security-bulletins/",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [
+        "Upgrade to CatDV Server 10.8.1 or later."
+      ],
+      "capec": {}
+    },
+    "epss": 0.46,
+    "epss_max": 0.46,
+    "epss_up_diff": 0.0,
+    "percentile": 41.3,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-24T09:45:07+09:00",
+    "last_updated": "2026-12-24T09:45:07+09:00"
+  },
+  "CVE-2026-156441": {
+    "cve_id": "CVE-2026-156441",
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "vulnerability_name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "desc": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+    "cvss_score": 9.1,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-306"
+    ],
+    "cve_details": {
+      "assigner": "mitre",
+      "date_published": "2026-12-21T01:45:39.178Z",
+      "date_updated": "2026-12-23T20:58:23.985Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "score": 9.1
+        }
+      ],
+      "affected": [
+        "Quantum CatDV (`0 〜 < 10.8.1`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-306": "Missing Authentication for Critical Function"
+      },
+      "references": [
+        {
+          "url": "https://www.quantum.com/en/service-support/security-bulletins/",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [
+        "Upgrade to CatDV Server 10.8.1 or later."
+      ],
+      "capec": {}
+    },
+    "epss": 0.82,
+    "epss_max": 0.82,
+    "epss_up_diff": 0.0,
+    "percentile": 59.1,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "foxcornlab/catdv-scanner",
+        "url": "https://github.com/foxcornlab/catdv-scanner",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-22",
+        "desc": "Detection-only triage for Quantum CatDV Server CVE-2026-156441 (9.1 unauthenticated admin account creation) and CVE-2026-156442 (7.7 SQL injection), both exploited Dec 2026, fixed 10.8.1"
+      }
+    ],
+    "first_seen": "2026-12-24T09:45:07+09:00",
+    "last_updated": "2026-12-24T09:45:07+09:00"
+  },
+  "CVE-2026-125615": {
+    "cve_id": "CVE-2026-125615",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "vulnerability_name": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-78"
+    ],
+    "cve_details": {
+      "assigner": "jpcert",
+      "date_published": "2026-12-01T07:37:36.603Z",
+      "date_updated": "2026-12-23T20:58:24.339Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 9.8
+        },
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "score": 9.3
+        }
+      ],
+      "affected": [
+        "Six Apart Ltd. Movable Type",
+        "Six Apart Ltd. Movable Type Advanced",
+        "Six Apart Ltd. Movable Type Premium (`2.20`)",
+        "Six Apart Ltd. Movable Type Premium Advanced Edition (`2.20`)",
+        "Alfasado Inc. PowerCMS (`7.00 〜 <= 7.2, 6.00 〜 <= 6.84, 5.00 〜 <= 5.44`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-78": "Improper neutralization of special elements used in an OS command ('OS Command Injection')"
+      },
+      "references": [
+        {
+          "url": "https://movabletype.org/news/2026/12/mt-932-released.html",
+          "tags": []
+        },
+        {
+          "url": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html",
+          "tags": []
+        },
+        {
+          "url": "https://www.powercms.jp/news/cve-2026-125615.html",
+          "tags": []
+        },
+        {
+          "url": "https://www.powercms.jp/news/release-fix-202612.html",
+          "tags": []
+        },
+        {
+          "url": "https://jvn.jp/en/jp/JVN73624238/",
+          "tags": []
+        },
+        {
+          "url": "https://jvn.jp/en/jp/JVN47533099/",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 26.41,
+    "epss_max": 26.41,
+    "epss_up_diff": 0.0,
+    "percentile": 98.1,
+    "jvn": {
+      "id": "JVNDB-2026-000184",
+      "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000184.html",
+      "desc": "シックス・アパート株式会社が提供するMovable Typeには、次の脆弱性が存在します。<ul><li>mt-wizard.cgiにおけるOSコマンドインジェクション（CWE-78）- CVE-2026-125615</li></ul>開発者によると、本脆弱性を悪用した攻撃が既に確認されているとのことです。\r\n\r\nこの脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。"
+    },
+    "jvn_just_added": true,
+    "pocs": [
+      {
+        "name": "Augmaster/POC-CVE-2026-125615",
+        "url": "https://github.com/Augmaster/POC-CVE-2026-125615",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-05",
+        "desc": "PoC and local lab for CVE-2026-125615 — Movable Type Configuration Wizard unauthenticated RCE"
+      },
+      {
+        "name": "foxcornlab/movabletype-scanner",
+        "url": "https://github.com/foxcornlab/movabletype-scanner",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-02",
+        "desc": "Detection-only triage for Movable Type CVE-2026-125615 (CVSS 9.8, unauthenticated RCE in mt-wizard.cgi, exploited in the wild): version grading, wizard-presence probe, local install check, access-log hunt."
+      }
+    ],
+    "first_seen": "2026-12-24T09:45:07+09:00",
+    "last_updated": "2026-12-24T09:45:07+09:00"
+  },
+  "CVE-2026-144980": {
+    "cve_id": "CVE-2026-144980",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "vulnerability_name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "desc": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+    "cvss_score": 8.7,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-203"
+    ],
+    "cve_details": {
+      "assigner": "jpcert",
+      "date_published": "2026-12-23T05:51:56.575Z",
+      "date_updated": "2026-12-23T20:58:24.649Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "score": 7.5
+        },
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+          "score": 8.7
+        }
+      ],
+      "affected": [
+        "Six Apart Ltd. Movable Type",
+        "Six Apart Ltd. Movable Type Advanced",
+        "Six Apart Ltd. Movable Type Premium (`2.21`)",
+        "Six Apart Ltd. Movable Type Premium Advanced Edition (`2.21`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-203": "Observable discrepancy"
+      },
+      "references": [
+        {
+          "url": "https://movabletype.org/news/2026/12/mt-933-released.html",
+          "tags": []
+        },
+        {
+          "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+          "tags": []
+        },
+        {
+          "url": "https://jvn.jp/en/jp/JVN87281170/",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.76,
+    "epss_max": 0.76,
+    "epss_up_diff": 0.0,
+    "percentile": 57.2,
+    "jvn": {
+      "id": "JVNDB-2026-000205",
+      "title": "Movable Typeにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000205.html",
+      "desc": "シックス・アパート株式会社が提供するMovable Typeには、次の複数の脆弱性が存在します。<ul><li>コードインジェクション（CWE-94）- CVE-2026-139968</li><li>セキュリティ関連の処理に対するレスポンスの違いに起因する情報漏えい（CWE-203）- CVE-2026-144980</li><li>出力に対する不適切なエンコード処理もしくはエスケープ処理（CWE-116）- CVE-2026-150519</li><li>SQLインジェクション（CWE-89）- CVE-2026-154040</li></ul>開発者によると、CVE-2026-144980を悪用した攻撃が既に確認されているとのことです。\r\n\r\nCVE-2026-139968、CVE-2026-150519\r\nこの脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。\r\n\r\nCVE-2026-144980\r\nこの脆弱性情報は、下記の方が製品開発者に直接報告し、製品開発者との調整を経て、製品利用者への周知を目的にJVNでの公表に至りました。\r\n報告者：kta1kri 氏\r\n\r\nCVE-2026-154040\r\nこの脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。\r\n報告者：ツェン・チンイェン 氏"
+    },
+    "jvn_just_added": true,
+    "pocs": [],
+    "first_seen": "2026-12-24T09:45:07+09:00",
+    "last_updated": "2026-12-24T09:45:07+09:00"
   }
 }
