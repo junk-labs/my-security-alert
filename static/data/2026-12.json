@@ -696,6 +696,14 @@
         "desc": "CVE-2026-52910 kernel crash PoC. screen goes off."
       },
       {
+        "name": "FuckYourAndroid/CVE-2026-52910",
+        "url": "https://github.com/FuckYourAndroid/CVE-2026-52910",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-12-24",
+        "desc": "CVE-2026-52910 - arm64 Linux kernel local privilege escalation"
+      },
+      {
         "name": "yolkfull/cve-2026-52910-poc",
         "url": "https://github.com/yolkfull/cve-2026-52910-poc",
         "stars": 1,
@@ -705,7 +713,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2026-12-25T02:55:02+09:00"
   },
   "CVE-2026-142748": {
     "cve_id": "CVE-2026-142748",
@@ -1952,16 +1960,24 @@
     "jvn_just_added": false,
     "pocs": [
       {
-        "name": "Sable-Research/CVE-2026-145717",
-        "url": "https://github.com/Sable-Research/CVE-2026-145717",
-        "stars": 2,
-        "forks": 0,
-        "created_at": "2026-12-10",
-        "desc": "Threat Intelligence Advisory: F5 BIG-IP APM VDI Remote Code Execution (CVE-2026-145717 / K000163963). Published by Sable Research"
+        "name": "CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717",
+        "url": "https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717",
+        "stars": 4,
+        "forks": 2,
+        "created_at": "2026-12-24",
+        "desc": "CVE-2026-145717 full-chain exploit: unauthenticated BIG-IP APM VDI TMM Tcl injection to root reverse shell. Detailed analysis: https://captainai.xin"
+      },
+      {
+        "name": "dinosn/CVE-2026-145717",
+        "url": "https://github.com/dinosn/CVE-2026-145717",
+        "stars": 4,
+        "forks": 2,
+        "created_at": "2026-12-17",
+        "desc": "CVE-2026-145717: unauthenticated Tcl eval injection in F5 BIG-IP APM VDI profile - injected Tcl runs in TMM. Authorised testing only."
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-25T02:55:02+09:00"
   },
   "CVE-2026-144435": {
     "cve_id": "CVE-2026-144435",
@@ -4863,7 +4879,7 @@
     "epss": 0.86,
     "epss_max": 0.86,
     "epss_up_diff": 0.0,
-    "percentile": 60.4,
+    "percentile": 60.5,
     "jvn": {
       "id": "JVNDB-2026-020785",
       "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)等の複数製品における特権 API の不適切な使用に関する脆弱性",
@@ -4873,7 +4889,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2026-12-25T02:55:02+09:00"
   },
   "CVE-2025-54249": {
     "cve_id": "CVE-2025-54249",
@@ -5125,7 +5141,7 @@
     "epss": 3.51,
     "epss_max": 3.51,
     "epss_up_diff": 0.0,
-    "percentile": 89.8,
+    "percentile": 89.9,
     "jvn": {
       "id": "JVNDB-2025-022154",
       "title": "Liferay の Digital Experience Platform におけるクロスサイトスクリプティングの脆弱性",
@@ -5135,7 +5151,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-25T02:55:02+09:00"
   },
   "CVE-2025-4123": {
     "cve_id": "CVE-2025-4123",
@@ -6711,7 +6727,7 @@
     "cve_details": {
       "assigner": "Ping Identity",
       "date_published": "2026-12-17T16:05:59.261Z",
-      "date_updated": "2026-12-23T15:48:47.423Z",
+      "date_updated": "2026-12-24T04:55:47.477Z",
       "vectors": [
         {
           "source": "cna",
@@ -6779,7 +6795,7 @@
       }
     ],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-24T09:45:07+09:00"
+    "last_updated": "2026-12-25T02:55:02+09:00"
   },
   "CVE-2026-152070": {
     "cve_id": "CVE-2026-152070",
@@ -7397,7 +7413,7 @@
     "epss": 0.57,
     "epss_max": 0.64,
     "epss_up_diff": 0.0,
-    "percentile": 48.7,
+    "percentile": 48.8,
     "jvn": {
       "id": "JVNDB-2026-049129",
       "title": "Mitel Networks CorporationのMiCollabにおける信頼できない検索パスに関する脆弱性",
@@ -7407,7 +7423,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2026-12-25T02:55:02+09:00"
   },
   "CVE-2026-155111": {
     "cve_id": "CVE-2026-155111",
@@ -7753,7 +7769,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-12-21T01:54:01.954Z",
-      "date_updated": "2026-12-23T20:58:23.664Z",
+      "date_updated": "2026-12-24T04:55:48.516Z",
       "vectors": [
         {
           "source": "cna",
@@ -7807,11 +7823,16 @@
     "epss_max": 0.46,
     "epss_up_diff": 0.0,
     "percentile": 41.3,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-049699",
+      "title": "クアンタムのCatDV ServerにおけるSQL インジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049699.html",
+      "desc": "Quantum CatDV Server バージョン10.8.1以前には、認証済みユーザーがネットワーク経由で機密性と完全性を低下させることが可能な脆弱性が存在し、2026年12月に実際の攻撃で悪用されました。本製品は以前、Square Box（別名 Squarebox）が開発していたCatDVとして知られていました。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-24T09:45:07+09:00"
+    "last_updated": "2026-12-25T02:55:02+09:00"
   },
   "CVE-2026-156441": {
     "cve_id": "CVE-2026-156441",
@@ -7832,7 +7853,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-12-21T01:45:39.178Z",
-      "date_updated": "2026-12-23T20:58:23.985Z",
+      "date_updated": "2026-12-24T04:55:49.113Z",
       "vectors": [
         {
           "source": "cna",
@@ -7882,12 +7903,17 @@
       ],
       "capec": {}
     },
-    "epss": 0.82,
-    "epss_max": 0.82,
+    "epss": 1.4,
+    "epss_max": 1.4,
     "epss_up_diff": 0.0,
-    "percentile": 59.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 74.2,
+    "jvn": {
+      "id": "JVNDB-2026-049700",
+      "title": "クアンタムのCatDV Serverにおける重要な機能に対する認証の欠如に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049700.html",
+      "desc": "Quantum CatDV Serverのバージョン10.8.1以前では、ユーザーアカウントの作成が適切に制限されていません。リモートの攻撃者はアカウント（例：管理者ユーザーアカウント）を作成し、それを使用してアプリケーションに認証済みでアクセスすることが可能です。この脆弱性は2026年12月に実際に悪用されました。この製品は以前、Square Box（別名Squarebox）CatDVという名称で提供されていました。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "foxcornlab/catdv-scanner",
@@ -7899,7 +7925,7 @@
       }
     ],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-24T09:45:07+09:00"
+    "last_updated": "2026-12-25T02:55:02+09:00"
   },
   "CVE-2026-125615": {
     "cve_id": "CVE-2026-125615",
@@ -7920,7 +7946,7 @@
     "cve_details": {
       "assigner": "jpcert",
       "date_published": "2026-12-01T07:37:36.603Z",
-      "date_updated": "2026-12-23T20:58:24.339Z",
+      "date_updated": "2026-12-24T04:55:50.395Z",
       "vectors": [
         {
           "source": "cna",
@@ -8019,7 +8045,7 @@
       }
     ],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-24T09:45:07+09:00"
+    "last_updated": "2026-12-25T02:55:02+09:00"
   },
   "CVE-2026-144980": {
     "cve_id": "CVE-2026-144980",
@@ -8040,7 +8066,7 @@
     "cve_details": {
       "assigner": "jpcert",
       "date_published": "2026-12-23T05:51:56.575Z",
-      "date_updated": "2026-12-23T20:58:24.649Z",
+      "date_updated": "2026-12-24T04:55:49.675Z",
       "vectors": [
         {
           "source": "cna",
@@ -8109,6 +8135,6 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-24T09:45:07+09:00"
+    "last_updated": "2026-12-25T02:55:02+09:00"
   }
 }
