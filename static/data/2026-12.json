@@ -678,7 +678,7 @@
     "epss": 0.67,
     "epss_max": 0.67,
     "epss_up_diff": 0.0,
-    "percentile": 53.7,
+    "percentile": 53.6,
     "jvn": {
       "id": "JVNDB-2026-023098",
       "title": "LinuxのLinux Kernelにおける複数の脆弱性",
@@ -713,7 +713,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-25T02:55:02+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-142748": {
     "cve_id": "CVE-2026-142748",
@@ -2228,8 +2228,8 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 68.5,
-    "epss_max": 68.5,
+    "epss": 69.53,
+    "epss_max": 69.53,
     "epss_up_diff": 0.0,
     "percentile": 99.4,
     "jvn": {
@@ -2266,7 +2266,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-24T09:45:07+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-147577": {
     "cve_id": "CVE-2026-147577",
@@ -3335,7 +3335,7 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 86.05,
+    "epss": 83.59,
     "epss_max": 86.05,
     "epss_up_diff": 0.0,
     "percentile": 99.7,
@@ -3365,7 +3365,7 @@
       }
     ],
     "first_seen": "2026-12-16T16:27:33+09:00",
-    "last_updated": "2026-12-25T17:03:06+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2022-32793": {
     "cve_id": "CVE-2022-32793",
@@ -3753,10 +3753,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.3,
+    "epss": 1.29,
     "epss_max": 1.3,
     "epss_up_diff": 0.0,
-    "percentile": 72.2,
+    "percentile": 71.9,
     "jvn": {
       "id": "JVNDB-2026-048704",
       "title": "SAPのSAP Netweaver Application Server ABAPにおけるデジタル署名の検証に関する脆弱性",
@@ -3775,7 +3775,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2025-29927": {
     "cve_id": "CVE-2025-29927",
@@ -4887,7 +4887,7 @@
     "epss": 0.86,
     "epss_max": 0.86,
     "epss_up_diff": 0.0,
-    "percentile": 60.5,
+    "percentile": 60.4,
     "jvn": {
       "id": "JVNDB-2026-020785",
       "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)等の複数製品における特権 API の不適切な使用に関する脆弱性",
@@ -4897,7 +4897,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-25T17:03:06+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2025-54249": {
     "cve_id": "CVE-2025-54249",
@@ -6205,7 +6205,7 @@
       ],
       "capec": {}
     },
-    "epss": 75.92,
+    "epss": 71.91,
     "epss_max": 75.92,
     "epss_up_diff": 0.0,
     "percentile": 99.5,
@@ -6251,7 +6251,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-131524": {
     "cve_id": "CVE-2026-131524",
@@ -6315,10 +6315,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 9.85,
-    "epss_max": 9.85,
-    "epss_up_diff": 0.0,
-    "percentile": 95.8,
+    "epss": 15.47,
+    "epss_max": 15.47,
+    "epss_up_diff": 5.62,
+    "percentile": 97.0,
     "jvn": {
       "id": "JVNDB-2026-048817",
       "title": "シスコシステムズのAdaptive Security Appliance (ASA) Software等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
@@ -6345,7 +6345,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T08:52:07+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-145705": {
     "cve_id": "CVE-2026-145705",
@@ -6615,10 +6615,10 @@
         "CAPEC-88": "CAPEC-88 OS Command Injection"
       }
     },
-    "epss": 2.78,
-    "epss_max": 2.78,
+    "epss": 7.26,
+    "epss_max": 7.26,
     "epss_up_diff": 0.0,
-    "percentile": 87.2,
+    "percentile": 94.7,
     "jvn": {
       "id": "JVNDB-2026-048705",
       "title": "バラクーダネットワークスのemail security gateway 300 ファームウェア等の複数製品における複数の脆弱性",
@@ -6628,7 +6628,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-21T01:18:04+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-154269": {
     "cve_id": "CVE-2026-154269",
@@ -7271,7 +7271,7 @@
     "epss": 3.16,
     "epss_max": 3.4,
     "epss_up_diff": 0.0,
-    "percentile": 88.7,
+    "percentile": 88.8,
     "jvn": {
       "id": "JVNDB-2026-049234",
       "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
@@ -7281,7 +7281,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-146857": {
     "cve_id": "CVE-2026-146857",
@@ -7421,7 +7421,7 @@
     "epss": 0.57,
     "epss_max": 0.64,
     "epss_up_diff": 0.0,
-    "percentile": 48.8,
+    "percentile": 48.7,
     "jvn": {
       "id": "JVNDB-2026-049129",
       "title": "Mitel Networks CorporationのMiCollabにおける信頼できない検索パスに関する脆弱性",
@@ -7431,7 +7431,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-25T02:55:02+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-155111": {
     "cve_id": "CVE-2026-155111",
@@ -7644,10 +7644,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.84,
-    "epss_max": 2.84,
+    "epss": 3.13,
+    "epss_max": 3.13,
     "epss_up_diff": 0.0,
-    "percentile": 87.4,
+    "percentile": 88.6,
     "jvn": {
       "id": "JVNDB-2026-049359",
       "title": "ServiceNowにおけるクラスまたはコードを選択する外部から制御された入力の使用に関する脆弱性",
@@ -7655,9 +7655,18 @@
       "desc": "ServiceNowは、ServiceNow AIプラットフォームで特定されたサンドボックス脱出のセキュリティ問題を修正しました。この問題により、認証されていないユーザーがスクリプトサンドボックスの制限を回避し、影響を受けるインスタンス上で任意のコードを実行できる可能性がありました。ServiceNowはホスティングされたインスタンスにアップデートを展開し、パートナーおよびセルフホストのお客様にもアップデートを提供しています。ServiceNowは修正前にこの脆弱性の限定的な悪用を検出しており、影響を受けると特定されたお客様には直接通知を行っています。お客様には、まだアップデートが適用されていない場合は、速やかに適切なアップデートを適用するか、修正されたリリースにアップグレードすることを推奨します。"
     },
     "jvn_just_added": false,
-    "pocs": [],
+    "pocs": [
+      {
+        "name": "foxcornlab/servicenow-scanner",
+        "url": "https://github.com/foxcornlab/servicenow-scanner",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-25",
+        "desc": "Detection-only per-CVE triage for ServiceNow CVE-2026-138442 sandbox escape (KEV, exploited): KB3241765 build grading across Yokohama/Zurich/Australia/Brazil, W-week trap, hosting posture"
+      }
+    ],
     "first_seen": "2026-12-23T06:00:27+09:00",
-    "last_updated": "2026-12-25T17:03:06+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-145459": {
     "cve_id": "CVE-2026-145459",
@@ -7718,10 +7727,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.57,
-    "epss_max": 0.57,
+    "epss": 1.84,
+    "epss_max": 1.84,
     "epss_up_diff": 0.0,
-    "percentile": 49.0,
+    "percentile": 80.2,
     "jvn": {
       "id": "JVNDB-2026-049351",
       "title": "アップルのiPadOS等の複数製品におけるSQL インジェクションの脆弱性",
@@ -7756,7 +7765,7 @@
       }
     ],
     "first_seen": "2026-12-23T06:00:27+09:00",
-    "last_updated": "2026-12-24T16:50:35+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-156442": {
     "cve_id": "CVE-2026-156442",
@@ -7827,10 +7836,10 @@
       ],
       "capec": {}
     },
-    "epss": 0.87,
-    "epss_max": 0.87,
+    "epss": 1.14,
+    "epss_max": 1.14,
     "epss_up_diff": 0.0,
-    "percentile": 60.7,
+    "percentile": 68.5,
     "jvn": {
       "id": "JVNDB-2026-049699",
       "title": "クアンタムのCatDV ServerにおけるSQL インジェクションの脆弱性",
@@ -7840,7 +7849,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-25T09:40:15+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-156441": {
     "cve_id": "CVE-2026-156441",
@@ -7911,10 +7920,10 @@
       ],
       "capec": {}
     },
-    "epss": 1.4,
-    "epss_max": 1.4,
+    "epss": 1.62,
+    "epss_max": 1.62,
     "epss_up_diff": 0.0,
-    "percentile": 74.2,
+    "percentile": 77.6,
     "jvn": {
       "id": "JVNDB-2026-049700",
       "title": "クアンタムのCatDV Serverにおける重要な機能に対する認証の欠如に関する脆弱性",
@@ -7933,7 +7942,7 @@
       }
     ],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-25T02:55:02+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-125615": {
     "cve_id": "CVE-2026-125615",
@@ -8023,10 +8032,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 26.41,
-    "epss_max": 26.41,
-    "epss_up_diff": 0.0,
-    "percentile": 98.1,
+    "epss": 82.46,
+    "epss_max": 82.46,
+    "epss_up_diff": 56.05,
+    "percentile": 99.7,
     "jvn": {
       "id": "JVNDB-2026-000184",
       "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性",
@@ -8053,7 +8062,7 @@
       }
     ],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-25T02:55:02+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   },
   "CVE-2026-144980": {
     "cve_id": "CVE-2026-144980",
@@ -8130,10 +8139,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.17,
-    "epss_max": 1.17,
+    "epss": 1.3,
+    "epss_max": 1.3,
     "epss_up_diff": 0.0,
-    "percentile": 69.3,
+    "percentile": 72.1,
     "jvn": {
       "id": "JVNDB-2026-000205",
       "title": "Movable Typeにおける複数の脆弱性",
@@ -8143,6 +8152,6 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-25T17:03:06+09:00"
+    "last_updated": "2026-12-26T02:55:09+09:00"
   }
 }
