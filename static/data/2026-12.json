@@ -393,10 +393,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 30.28,
-    "epss_max": 30.28,
-    "epss_up_diff": 0.0,
-    "percentile": 98.3,
+    "epss": 37.38,
+    "epss_max": 37.38,
+    "epss_up_diff": 7.1,
+    "percentile": 98.6,
     "jvn": {
       "id": "JVNDB-2026-046786",
       "title": "マイクロソフトのMicrosoft Exchange Server等の複数製品におけるクロスサイトスクリプティングの脆弱性",
@@ -423,7 +423,7 @@
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-23T16:48:11+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-23871": {
     "cve_id": "CVE-2026-23871",
@@ -678,7 +678,7 @@
     "epss": 0.67,
     "epss_max": 0.67,
     "epss_up_diff": 0.0,
-    "percentile": 53.6,
+    "percentile": 53.4,
     "jvn": {
       "id": "JVNDB-2026-023098",
       "title": "LinuxのLinux Kernelにおける複数の脆弱性",
@@ -713,7 +713,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-142748": {
     "cve_id": "CVE-2026-142748",
@@ -814,31 +814,31 @@
       {
         "name": "cicinauramaya/NemesIIS-Mitigation",
         "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-        "stars": 590,
-        "forks": 20,
+        "stars": 633,
+        "forks": 98,
         "created_at": "2026-12-20",
         "desc": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability."
       },
       {
         "name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
         "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
-        "stars": 461,
-        "forks": 8,
+        "stars": 524,
+        "forks": 53,
         "created_at": "2026-12-23",
         "desc": "Automated hardening, machineKey rotation, and compromise assessment toolkit for  ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519)."
       },
       {
         "name": "owencherry/CVE-2026-142748-Defender",
         "url": "https://github.com/owencherry/CVE-2026-142748-Defender",
-        "stars": 456,
-        "forks": 18,
+        "stars": 511,
+        "forks": 98,
         "created_at": "2026-12-23",
         "desc": "Active threat detection, virtual patching, and automated defense toolkit for NemesIIS (CVE-2026-142748 / CVE-2026-105519) in Microsoft IIS &  ASP.NET environments."
       },
       {
         "name": "owencherry/NemesIIS-Shield",
         "url": "https://github.com/owencherry/NemesIIS-Shield",
-        "stars": 358,
+        "stars": 475,
         "forks": 0,
         "created_at": "2026-12-23",
         "desc": "Enterprise-grade audit, compromise assessment, and automated remediation toolkit for the NemesIIS vulnerability (CVE-2026-142748 & CVE-2026-105519) in Microsoft IIS /ASP.NET"
@@ -846,15 +846,15 @@
       {
         "name": "AabyssZG/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-        "stars": 340,
-        "forks": 145,
+        "stars": 343,
+        "forks": 146,
         "created_at": "2026-12-09",
         "desc": "NemesIIS-CVE-2026-142748-Exploit"
       },
       {
         "name": "dinosn/CVE-2026-142748",
         "url": "https://github.com/dinosn/CVE-2026-142748",
-        "stars": 257,
+        "stars": 258,
         "forks": 91,
         "created_at": "2026-12-09",
         "desc": "PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:<hostname>. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only."
@@ -862,7 +862,7 @@
       {
         "name": "ynsmroztas/IISniper",
         "url": "https://github.com/ynsmroztas/IISniper",
-        "stars": 205,
+        "stars": 206,
         "forks": 55,
         "created_at": "2026-12-09",
         "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
@@ -1004,6 +1004,14 @@
         "desc": "CVE-2026-142748 (NemesIIS): reverse shell variant of the PoC, made for a Hack The Box lab machine that runs Windows Server 2025. Private, lab use only."
       },
       {
+        "name": "Ta0ing/EMN_NemesIIS",
+        "url": "https://github.com/Ta0ing/EMN_NemesIIS",
+        "stars": 11,
+        "forks": 1,
+        "created_at": "2026-12-10",
+        "desc": "易网管智能检测：NemesII(CVE-2026-142748)"
+      },
+      {
         "name": "SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
         "url": "https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
         "stars": 11,
@@ -1018,14 +1026,6 @@
         "forks": 3,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-142748 (NemesIIS) proof of concept."
-      },
-      {
-        "name": "Ta0ing/EMN_NemesIIS",
-        "url": "https://github.com/Ta0ing/EMN_NemesIIS",
-        "stars": 10,
-        "forks": 1,
-        "created_at": "2026-12-10",
-        "desc": "易网管智能检测：NemesII(CVE-2026-142748)"
       },
       {
         "name": "materaj2/CVE-2026-142748-scanner",
@@ -1236,6 +1236,14 @@
         "desc": "PowerShell to check a server or scan all servers in AD for if they have IIS or have been patched for the NemesIIS vulnerbility (CVE-2026-142748)."
       },
       {
+        "name": "BlackHatExploitation/Sploitus-CVE-2026-142748",
+        "url": "https://github.com/BlackHatExploitation/Sploitus-CVE-2026-142748",
+        "stars": 3,
+        "forks": 0,
+        "created_at": "2026-12-09",
+        "desc": "Sploitus.agency - CVE-2026-142748 NemesIIS Pre-Auth RCE Exploit"
+      },
+      {
         "name": "RainbowDynamix/nemesiis_poc",
         "url": "https://github.com/RainbowDynamix/nemesiis_poc",
         "stars": 3,
@@ -1274,6 +1282,14 @@
         "forks": 1,
         "created_at": "2026-12-11",
         "desc": "Checks IIS hosts for NemesIIS (CVE-2026-142748) and INSTALLS the Microsoft fix by default. Use -AuditOnly to check without installing. Follow-up to offseq/nemesiis-check."
+      },
+      {
+        "name": "CaptainAI-Labs/CVE-2026-142748-public",
+        "url": "https://github.com/CaptainAI-Labs/CVE-2026-142748-public",
+        "stars": 2,
+        "forks": 1,
+        "created_at": "2026-12-10",
+        "desc": ""
       },
       {
         "name": "HackSpeak/CVE-2026-142748",
@@ -1372,14 +1388,6 @@
         "desc": "Single-file PoC for CVE-2026-142748 (NemesIIS), an unauthenticated RCE in Microsoft IIS + ASP.NET Framework"
       },
       {
-        "name": "BlackHatExploitation/Sploitus-CVE-2026-142748",
-        "url": "https://github.com/BlackHatExploitation/Sploitus-CVE-2026-142748",
-        "stars": 2,
-        "forks": 0,
-        "created_at": "2026-12-09",
-        "desc": "Sploitus.agency - CVE-2026-142748 NemesIIS Pre-Auth RCE Exploit"
-      },
-      {
         "name": "lxdwnpiper/CVE-2026-142748-IIS-RCE",
         "url": "https://github.com/lxdwnpiper/CVE-2026-142748-IIS-RCE",
         "stars": 2,
@@ -1436,11 +1444,19 @@
         "desc": "ORPHEUS-IIS: Practical CVE-2026-142748 (NemesIIS) unauthenticated classic ASP.NET RCE utility for authorized labs"
       },
       {
-        "name": "CaptainAI-Labs/CVE-2026-142748-public",
-        "url": "https://github.com/CaptainAI-Labs/CVE-2026-142748-public",
+        "name": "ParsaSmahmoudi/BAHMAN",
+        "url": "https://github.com/ParsaSmahmoudi/BAHMAN",
         "stars": 1,
         "forks": 1,
-        "created_at": "2026-12-10",
+        "created_at": "2026-12-12",
+        "desc": "بهمن | BAHMAN — defender-first authorized security-testing toolkit for CVE-2026-142748 (IIS/ASP.NET): exposure validation, offline dry-run, batch scan + JSON, local mock lab, hardening & detection guide"
+      },
+      {
+        "name": "markmini1234/CVE-2026-142748-EXP",
+        "url": "https://github.com/markmini1234/CVE-2026-142748-EXP",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-12-11",
         "desc": ""
       },
       {
@@ -1458,6 +1474,14 @@
         "forks": 1,
         "created_at": "2026-12-09",
         "desc": "CVE-2026-142748 (NemesIIS) IIS+ASP.NET RCE (CVSS 9.8) — single-file Python PoC client, payload generator ported from Searchlight reference. Isolated lab use only."
+      },
+      {
+        "name": "gncnpk/nemesiis-honeypot",
+        "url": "https://github.com/gncnpk/nemesiis-honeypot",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-12-09",
+        "desc": "Low-interaction Windows IIS honeypot that logs NemesIIS CVE-2026-142748 probes"
       },
       {
         "name": "nemesiis-cve/nemesiis-cve-2026-142748-Patch",
@@ -1524,6 +1548,14 @@
         "desc": "CVE-2026-142748（IIS+ASP.NET WinSxS 载体注入）检测与修复工具：本机检测/一键修复/批量主机检测/修复脚本生成，零第三方依赖"
       },
       {
+        "name": "tangxiaofeng7/CVE-2026-142748-NemesIIS",
+        "url": "https://github.com/tangxiaofeng7/CVE-2026-142748-NemesIIS",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-14",
+        "desc": "CVE-2026-142748 IIS/ASP.NET RCE 漏洞检测与利用工具 | all-in-one detect & exploit tool (poc/exp): check / cmd / shell / rev"
+      },
+      {
         "name": "L33t33L/NemesIIS-CVE-2026-142748-Honeypot",
         "url": "https://github.com/L33t33L/NemesIIS-CVE-2026-142748-Honeypot",
         "stars": 1,
@@ -1570,14 +1602,6 @@
         "forks": 0,
         "created_at": "2026-12-12",
         "desc": ""
-      },
-      {
-        "name": "ParsaSmahmoudi/BAHMAN",
-        "url": "https://github.com/ParsaSmahmoudi/BAHMAN",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-12-12",
-        "desc": "بهمن | BAHMAN — defender-first authorized security-testing toolkit for CVE-2026-142748 (IIS/ASP.NET): exposure validation, offline dry-run, batch scan + JSON, local mock lab, hardening & detection guide"
       },
       {
         "name": "kediadz/IIS-Shield",
@@ -1796,14 +1820,6 @@
         "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
       },
       {
-        "name": "markmini1234/CVE-2026-142748-EXP",
-        "url": "https://github.com/markmini1234/CVE-2026-142748-EXP",
-        "stars": 0,
-        "forks": 1,
-        "created_at": "2026-12-11",
-        "desc": ""
-      },
-      {
         "name": "Hari-prasaanth/iis-sentinel",
         "url": "https://github.com/Hari-prasaanth/iis-sentinel",
         "stars": 0,
@@ -1874,18 +1890,10 @@
         "forks": 1,
         "created_at": "2026-12-09",
         "desc": "My own PoC for CVE-2026-142748"
-      },
-      {
-        "name": "gncnpk/nemesiis-honeypot",
-        "url": "https://github.com/gncnpk/nemesiis-honeypot",
-        "stars": 0,
-        "forks": 1,
-        "created_at": "2026-12-09",
-        "desc": "Low-interaction Windows IIS honeypot that logs NemesIIS CVE-2026-142748 probes"
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-25T17:03:06+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -1955,10 +1963,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 13.87,
-    "epss_max": 13.87,
-    "epss_up_diff": 0.0,
-    "percentile": 96.7,
+    "epss": 21.49,
+    "epss_max": 21.49,
+    "epss_up_diff": 7.62,
+    "percentile": 97.7,
     "jvn": {
       "id": "JVNDB-2026-047339",
       "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)におけるEval インジェクションに関する脆弱性",
@@ -1985,7 +1993,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-25T02:55:02+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-144435": {
     "cve_id": "CVE-2026-144435",
@@ -2131,10 +2139,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 10.18,
-    "epss_max": 10.18,
+    "epss": 11.92,
+    "epss_max": 11.92,
     "epss_up_diff": 0.0,
-    "percentile": 95.9,
+    "percentile": 96.3,
     "jvn": {
       "id": "JVNDB-2026-047371",
       "title": "シスコシステムズのAsyncOSにおけるEval インジェクションに関する脆弱性",
@@ -2161,7 +2169,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-136858": {
     "cve_id": "CVE-2026-136858",
@@ -2351,10 +2359,10 @@
       ],
       "capec": {}
     },
-    "epss": 10.61,
-    "epss_max": 10.61,
+    "epss": 12.42,
+    "epss_max": 12.42,
     "epss_up_diff": 0.0,
-    "percentile": 96.0,
+    "percentile": 96.4,
     "jvn": {
       "id": "JVNDB-2026-047861",
       "title": "フォーティネットのFortiAnalyzer等の複数製品における認証に関する脆弱性",
@@ -2389,7 +2397,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-0342": {
     "cve_id": "CVE-2026-0342",
@@ -2818,10 +2826,10 @@
         "CAPEC-153": "CAPEC-153 Input Data Manipulation"
       }
     },
-    "epss": 4.34,
-    "epss_max": 4.34,
+    "epss": 5.1,
+    "epss_max": 5.1,
     "epss_up_diff": 0.0,
-    "percentile": 91.7,
+    "percentile": 92.8,
     "jvn": {
       "id": "JVNDB-2026-047570",
       "title": "Palo Alto NetworksのPAN-OS等の複数製品におけるデジタル署名の検証に関する脆弱性",
@@ -2840,7 +2848,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-105519": {
     "cve_id": "CVE-2026-105519",
@@ -2918,10 +2926,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 99.18,
-    "epss_max": 99.18,
+    "epss": 99.91,
+    "epss_max": 99.91,
     "epss_up_diff": 0.0,
-    "percentile": 99.9,
+    "percentile": 100.0,
     "jvn": {
       "id": "JVNDB-2026-047925",
       "title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるパスの等価性の不適切な解決に関する脆弱性",
@@ -2988,7 +2996,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-23T16:48:11+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -3335,7 +3343,7 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 83.59,
+    "epss": 83.14,
     "epss_max": 86.05,
     "epss_up_diff": 0.0,
     "percentile": 99.7,
@@ -3365,7 +3373,7 @@
       }
     ],
     "first_seen": "2026-12-16T16:27:33+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2022-32793": {
     "cve_id": "CVE-2022-32793",
@@ -3756,7 +3764,7 @@
     "epss": 1.29,
     "epss_max": 1.3,
     "epss_up_diff": 0.0,
-    "percentile": 71.9,
+    "percentile": 71.8,
     "jvn": {
       "id": "JVNDB-2026-048704",
       "title": "SAPのSAP Netweaver Application Server ABAPにおけるデジタル署名の検証に関する脆弱性",
@@ -3775,7 +3783,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2025-29927": {
     "cve_id": "CVE-2025-29927",
@@ -3885,10 +3893,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 99.7,
+    "epss": 99.03,
     "epss_max": 99.7,
     "epss_up_diff": 0.0,
-    "percentile": 100.0,
+    "percentile": 99.9,
     "jvn": {
       "id": "JVNDB-2025-013743",
       "title": "Vercel, Inc. (旧 Zeit, Inc.) の Node.js 用 Next.js における不正な認証に関する脆弱性",
@@ -4467,7 +4475,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-21T01:18:04+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-86934": {
     "cve_id": "CVE-2026-86934",
@@ -4887,7 +4895,7 @@
     "epss": 0.86,
     "epss_max": 0.86,
     "epss_up_diff": 0.0,
-    "percentile": 60.4,
+    "percentile": 60.3,
     "jvn": {
       "id": "JVNDB-2026-020785",
       "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)等の複数製品における特権 API の不適切な使用に関する脆弱性",
@@ -4897,7 +4905,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2025-54249": {
     "cve_id": "CVE-2025-54249",
@@ -4971,10 +4979,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 25.79,
-    "epss_max": 25.79,
+    "epss": 28.87,
+    "epss_max": 28.87,
     "epss_up_diff": 0.0,
-    "percentile": 98.1,
+    "percentile": 98.2,
     "jvn": {
       "id": "JVNDB-2025-013951",
       "title": "アドビの Adobe Experience Manager におけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -4984,7 +4992,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2025-4576": {
     "cve_id": "CVE-2025-4576",
@@ -5149,7 +5157,7 @@
     "epss": 3.51,
     "epss_max": 3.51,
     "epss_up_diff": 0.0,
-    "percentile": 89.9,
+    "percentile": 89.8,
     "jvn": {
       "id": "JVNDB-2025-022154",
       "title": "Liferay の Digital Experience Platform におけるクロスサイトスクリプティングの脆弱性",
@@ -5159,7 +5167,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-25T17:03:06+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2025-4123": {
     "cve_id": "CVE-2025-4123",
@@ -5573,10 +5581,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 4.45,
-    "epss_max": 4.45,
+    "epss": 5.02,
+    "epss_max": 5.02,
     "epss_up_diff": 0.0,
-    "percentile": 91.9,
+    "percentile": 92.7,
     "jvn": {
       "id": "JVNDB-2024-006246",
       "title": "Apache Software Foundation の Apache HTTP Server 等複数ベンダの製品におけるエンコードおよびエスケープに関する脆弱性",
@@ -5603,7 +5611,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2024-25608": {
     "cve_id": "CVE-2024-25608",
@@ -5819,10 +5827,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 20.01,
-    "epss_max": 20.01,
-    "epss_up_diff": 0.0,
-    "percentile": 97.6,
+    "epss": 80.11,
+    "epss_max": 80.11,
+    "epss_up_diff": 60.1,
+    "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2024-008496",
       "title": "Argo Project Authors の Argo CD における重要な機能に対する認証の欠如に関する脆弱性",
@@ -5832,7 +5840,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-20T01:01:59+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2023-45648": {
     "cve_id": "CVE-2023-45648",
@@ -5996,10 +6004,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 27.81,
-    "epss_max": 27.81,
-    "epss_up_diff": 0.0,
-    "percentile": 98.2,
+    "epss": 35.46,
+    "epss_max": 35.46,
+    "epss_up_diff": 7.65,
+    "percentile": 98.5,
     "jvn": {
       "id": "JVNDB-2023-015290",
       "title": "Apache Software Foundation の Apache Tomcat 等複数ベンダの製品における入力確認に関する脆弱性",
@@ -6009,7 +6017,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-19T01:54:37+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2022-0342": {
     "cve_id": "CVE-2022-0342",
@@ -6205,10 +6213,10 @@
       ],
       "capec": {}
     },
-    "epss": 71.91,
-    "epss_max": 75.92,
-    "epss_up_diff": 0.0,
-    "percentile": 99.5,
+    "epss": 78.19,
+    "epss_max": 78.19,
+    "epss_up_diff": 6.28,
+    "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2026-048703",
       "title": "フォーティネットのFortiwebにおけるパストラバーサルの脆弱性",
@@ -6251,7 +6259,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-131524": {
     "cve_id": "CVE-2026-131524",
@@ -6317,7 +6325,7 @@
     },
     "epss": 15.47,
     "epss_max": 15.47,
-    "epss_up_diff": 5.62,
+    "epss_up_diff": 0.0,
     "percentile": 97.0,
     "jvn": {
       "id": "JVNDB-2026-048817",
@@ -6692,10 +6700,10 @@
         "CAPEC-87": "CAPEC-87 Forceful Browsing"
       }
     },
-    "epss": 11.3,
-    "epss_max": 11.3,
-    "epss_up_diff": 0.0,
-    "percentile": 96.2,
+    "epss": 23.96,
+    "epss_max": 23.96,
+    "epss_up_diff": 12.66,
+    "percentile": 98.0,
     "jvn": {
       "id": "JVNDB-2026-048912",
       "title": "Drupalにおける不正な認証に関する脆弱性",
@@ -6714,7 +6722,7 @@
       }
     ],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-25T09:40:15+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-133146": {
     "cve_id": "CVE-2026-133146",
@@ -6866,10 +6874,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.0,
+    "epss": 0.92,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 64.7,
+    "percentile": 62.0,
     "jvn": {
       "id": "JVNDB-2026-049175",
       "title": "Acronis International GmbHのAcronis Backupにおける不正な認証に関する脆弱性",
@@ -6888,7 +6896,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-24T09:45:07+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-152079": {
     "cve_id": "CVE-2026-152079",
@@ -6951,10 +6959,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 3.46,
+    "epss": 3.17,
     "epss_max": 3.5,
     "epss_up_diff": 0.0,
-    "percentile": 89.7,
+    "percentile": 88.8,
     "jvn": {
       "id": "JVNDB-2026-049174",
       "title": "Acronis International GmbHのAcronis BackupにおけるOS コマンドインジェクションの脆弱性",
@@ -6964,7 +6972,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-24T09:45:07+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-146888": {
     "cve_id": "CVE-2026-146888",
@@ -7268,10 +7276,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 3.16,
-    "epss_max": 3.4,
+    "epss": 5.56,
+    "epss_max": 5.56,
     "epss_up_diff": 0.0,
-    "percentile": 88.8,
+    "percentile": 93.3,
     "jvn": {
       "id": "JVNDB-2026-049234",
       "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
@@ -7281,7 +7289,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-146857": {
     "cve_id": "CVE-2026-146857",
@@ -7342,10 +7350,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.49,
+    "epss": 1.63,
     "epss_max": 1.65,
     "epss_up_diff": 0.0,
-    "percentile": 75.6,
+    "percentile": 77.7,
     "jvn": {
       "id": "JVNDB-2026-049235",
       "title": "Mitel Networks CorporationのMiCollabにおけるSQL インジェクションの脆弱性",
@@ -7355,7 +7363,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-155117": {
     "cve_id": "CVE-2026-155117",
@@ -7421,7 +7429,7 @@
     "epss": 0.57,
     "epss_max": 0.64,
     "epss_up_diff": 0.0,
-    "percentile": 48.7,
+    "percentile": 48.4,
     "jvn": {
       "id": "JVNDB-2026-049129",
       "title": "Mitel Networks CorporationのMiCollabにおける信頼できない検索パスに関する脆弱性",
@@ -7431,7 +7439,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-155111": {
     "cve_id": "CVE-2026-155111",
@@ -7644,10 +7652,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 3.13,
-    "epss_max": 3.13,
+    "epss": 3.33,
+    "epss_max": 3.33,
     "epss_up_diff": 0.0,
-    "percentile": 88.6,
+    "percentile": 89.3,
     "jvn": {
       "id": "JVNDB-2026-049359",
       "title": "ServiceNowにおけるクラスまたはコードを選択する外部から制御された入力の使用に関する脆弱性",
@@ -7666,7 +7674,7 @@
       }
     ],
     "first_seen": "2026-12-23T06:00:27+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-145459": {
     "cve_id": "CVE-2026-145459",
@@ -8034,7 +8042,7 @@
     },
     "epss": 82.46,
     "epss_max": 82.46,
-    "epss_up_diff": 56.05,
+    "epss_up_diff": 0.0,
     "percentile": 99.7,
     "jvn": {
       "id": "JVNDB-2026-000184",

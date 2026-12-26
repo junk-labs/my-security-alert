@@ -4687,7 +4687,7 @@
     "epss": 71.81,
     "epss_max": 71.81,
     "epss_up_diff": 0.0,
-    "percentile": 99.5,
+    "percentile": 99.4,
     "jvn": {
       "id": "JVNDB-2026-045619",
       "title": "Open Source Geospatial Foundationのgeoserver等の複数製品におけるブラインド XPath インジェクションの脆弱性",
@@ -4706,7 +4706,7 @@
       }
     ],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-25T09:40:15+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-129243": {
     "cve_id": "CVE-2026-129243",
@@ -4869,10 +4869,10 @@
         "CAPEC-87": "CAPEC-87 Forceful Browsing"
       }
     },
-    "epss": 55.34,
-    "epss_max": 55.34,
-    "epss_up_diff": 0.0,
-    "percentile": 99.1,
+    "epss": 65.11,
+    "epss_max": 65.11,
+    "epss_up_diff": 9.77,
+    "percentile": 99.3,
     "jvn": {
       "id": "JVNDB-2026-045377",
       "title": "Drupalにおける例外的な状態のチェックに関する脆弱性",
@@ -4891,7 +4891,7 @@
       }
     ],
     "first_seen": "2026-11-28T11:56:26+09:00",
-    "last_updated": "2026-12-10T14:55:38+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-125160": {
     "cve_id": "CVE-2026-125160",
@@ -4972,10 +4972,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.92,
+    "epss": 0.91,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 62.2,
+    "percentile": 61.9,
     "jvn": {
       "id": "JVNDB-2026-045669",
       "title": "TYPO3 AssociationのTYPO3におけるエラーメッセージによる情報漏えいに関する脆弱性",
@@ -4985,7 +4985,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   },
   "CVE-2026-61500": {
     "cve_id": "CVE-2026-61500",
@@ -5066,10 +5066,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 55.59,
-    "epss_max": 55.59,
-    "epss_up_diff": 0.0,
-    "percentile": 99.1,
+    "epss": 64.28,
+    "epss_max": 64.28,
+    "epss_up_diff": 8.69,
+    "percentile": 99.3,
     "jvn": {
       "id": "JVNDB-2026-045770",
       "title": "RejettoのHttp File Serverにおける暗号の脆弱な PRNG の使用に関する脆弱性",
@@ -5096,6 +5096,6 @@
       }
     ],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-17T05:25:04+09:00"
+    "last_updated": "2026-12-27T01:58:47+09:00"
   }
 }
