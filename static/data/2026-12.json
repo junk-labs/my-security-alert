@@ -395,7 +395,7 @@
     },
     "epss": 37.38,
     "epss_max": 37.38,
-    "epss_up_diff": 7.1,
+    "epss_up_diff": 0.0,
     "percentile": 98.6,
     "jvn": {
       "id": "JVNDB-2026-046786",
@@ -812,17 +812,17 @@
     "jvn_just_added": false,
     "pocs": [
       {
-        "name": "cicinauramaya/NemesIIS-Mitigation",
-        "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-        "stars": 633,
-        "forks": 98,
+        "name": "IroncladSec/NemesIIS-Mitigation",
+        "url": "https://github.com/IroncladSec/NemesIIS-Mitigation",
+        "stars": 644,
+        "forks": 99,
         "created_at": "2026-12-20",
         "desc": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability."
       },
       {
         "name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
         "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
-        "stars": 524,
+        "stars": 546,
         "forks": 53,
         "created_at": "2026-12-23",
         "desc": "Automated hardening, machineKey rotation, and compromise assessment toolkit for  ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519)."
@@ -830,16 +830,16 @@
       {
         "name": "owencherry/CVE-2026-142748-Defender",
         "url": "https://github.com/owencherry/CVE-2026-142748-Defender",
-        "stars": 511,
-        "forks": 98,
+        "stars": 529,
+        "forks": 99,
         "created_at": "2026-12-23",
         "desc": "Active threat detection, virtual patching, and automated defense toolkit for NemesIIS (CVE-2026-142748 / CVE-2026-105519) in Microsoft IIS &  ASP.NET environments."
       },
       {
         "name": "owencherry/NemesIIS-Shield",
         "url": "https://github.com/owencherry/NemesIIS-Shield",
-        "stars": 475,
-        "forks": 0,
+        "stars": 508,
+        "forks": 1,
         "created_at": "2026-12-23",
         "desc": "Enterprise-grade audit, compromise assessment, and automated remediation toolkit for the NemesIIS vulnerability (CVE-2026-142748 & CVE-2026-105519) in Microsoft IIS /ASP.NET"
       },
@@ -863,7 +863,7 @@
         "name": "ynsmroztas/IISniper",
         "url": "https://github.com/ynsmroztas/IISniper",
         "stars": 206,
-        "forks": 55,
+        "forks": 56,
         "created_at": "2026-12-09",
         "desc": "IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework"
       },
@@ -886,7 +886,7 @@
       {
         "name": "offseq/nemesiis-check",
         "url": "https://github.com/offseq/nemesiis-check",
-        "stars": 107,
+        "stars": 108,
         "forks": 28,
         "created_at": "2026-12-08",
         "desc": "NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries."
@@ -1484,6 +1484,14 @@
         "desc": "Low-interaction Windows IIS honeypot that logs NemesIIS CVE-2026-142748 probes"
       },
       {
+        "name": "shakiba-cp/CVE-2026-142748",
+        "url": "https://github.com/shakiba-cp/CVE-2026-142748",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-26",
+        "desc": "PoC for CVE-2026-142748 — unauthenticated RCE in IIS / ASP.NET Framework via long-path WinSxS compilation injection"
+      },
+      {
         "name": "nemesiis-cve/nemesiis-cve-2026-142748-Patch",
         "url": "https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch",
         "stars": 1,
@@ -1893,7 +1901,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-27T16:44:51+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -1965,7 +1973,7 @@
     },
     "epss": 21.49,
     "epss_max": 21.49,
-    "epss_up_diff": 7.62,
+    "epss_up_diff": 0.0,
     "percentile": 97.7,
     "jvn": {
       "id": "JVNDB-2026-047339",
@@ -5829,7 +5837,7 @@
     },
     "epss": 80.11,
     "epss_max": 80.11,
-    "epss_up_diff": 60.1,
+    "epss_up_diff": 0.0,
     "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2024-008496",
@@ -6006,7 +6014,7 @@
     },
     "epss": 35.46,
     "epss_max": 35.46,
-    "epss_up_diff": 7.65,
+    "epss_up_diff": 0.0,
     "percentile": 98.5,
     "jvn": {
       "id": "JVNDB-2023-015290",
@@ -6215,7 +6223,7 @@
     },
     "epss": 78.19,
     "epss_max": 78.19,
-    "epss_up_diff": 6.28,
+    "epss_up_diff": 0.0,
     "percentile": 99.6,
     "jvn": {
       "id": "JVNDB-2026-048703",
@@ -6702,7 +6710,7 @@
     },
     "epss": 23.96,
     "epss_max": 23.96,
-    "epss_up_diff": 12.66,
+    "epss_up_diff": 0.0,
     "percentile": 98.0,
     "jvn": {
       "id": "JVNDB-2026-048912",
