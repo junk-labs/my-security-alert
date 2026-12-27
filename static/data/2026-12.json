@@ -6012,10 +6012,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 35.46,
-    "epss_max": 35.46,
+    "epss": 36.56,
+    "epss_max": 36.56,
     "epss_up_diff": 0.0,
-    "percentile": 98.5,
+    "percentile": 98.6,
     "jvn": {
       "id": "JVNDB-2023-015290",
       "title": "Apache Software Foundation の Apache Tomcat 等複数ベンダの製品における入力確認に関する脆弱性",
@@ -6025,7 +6025,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-28T02:29:36+09:00"
   },
   "CVE-2022-0342": {
     "cve_id": "CVE-2022-0342",
