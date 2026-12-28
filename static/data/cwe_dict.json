@@ -57,6 +57,7 @@
   "CWE-426": "Untrusted Search Path",
   "CWE-427": "制御されていない検索パス要素",
   "CWE-434": "危険なファイルタイプの無制限アップロード",
+  "CWE-441": "Unintended Proxy or Intermediary ('Confused Deputy')",
   "CWE-456": "変数の初期化漏れ",
   "CWE-470": "外部入力による任意の処理の実行 (安全でないリフレクション)",
   "CWE-476": "NULLポインタ参照",

@@ -96,7 +96,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-03T23:20:54.796Z",
-      "date_updated": "2026-12-22T15:48:27.090Z",
+      "date_updated": "2026-12-28T15:57:44.077Z",
       "vectors": [
         {
           "source": "cna",
@@ -152,7 +152,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-23T16:48:11+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -350,7 +350,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-07T18:51:33.669Z",
-      "date_updated": "2026-12-22T15:48:40.663Z",
+      "date_updated": "2026-12-28T15:57:57.474Z",
       "vectors": [
         {
           "source": "cna",
@@ -423,7 +423,7 @@
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2026-23871": {
     "cve_id": "CVE-2026-23871",
@@ -678,7 +678,7 @@
     "epss": 0.67,
     "epss_max": 0.67,
     "epss_up_diff": 0.0,
-    "percentile": 53.4,
+    "percentile": 53.5,
     "jvn": {
       "id": "JVNDB-2026-023098",
       "title": "LinuxのLinux Kernelにおける複数の脆弱性",
@@ -713,7 +713,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2026-142748": {
     "cve_id": "CVE-2026-142748",
@@ -734,7 +734,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:59:34.908Z",
-      "date_updated": "2026-12-22T15:55:09.870Z",
+      "date_updated": "2026-12-28T16:04:31.468Z",
       "vectors": [
         {
           "source": "cna",
@@ -814,31 +814,31 @@
       {
         "name": "IroncladSec/NemesIIS-Mitigation",
         "url": "https://github.com/IroncladSec/NemesIIS-Mitigation",
-        "stars": 644,
-        "forks": 99,
+        "stars": 670,
+        "forks": 97,
         "created_at": "2026-12-20",
         "desc": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability."
       },
       {
         "name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
         "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
-        "stars": 546,
-        "forks": 53,
+        "stars": 611,
+        "forks": 51,
         "created_at": "2026-12-23",
         "desc": "Automated hardening, machineKey rotation, and compromise assessment toolkit for  ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519)."
       },
       {
         "name": "owencherry/CVE-2026-142748-Defender",
         "url": "https://github.com/owencherry/CVE-2026-142748-Defender",
-        "stars": 529,
-        "forks": 99,
+        "stars": 594,
+        "forks": 98,
         "created_at": "2026-12-23",
         "desc": "Active threat detection, virtual patching, and automated defense toolkit for NemesIIS (CVE-2026-142748 / CVE-2026-105519) in Microsoft IIS &  ASP.NET environments."
       },
       {
         "name": "owencherry/NemesIIS-Shield",
         "url": "https://github.com/owencherry/NemesIIS-Shield",
-        "stars": 508,
+        "stars": 545,
         "forks": 1,
         "created_at": "2026-12-23",
         "desc": "Enterprise-grade audit, compromise assessment, and automated remediation toolkit for the NemesIIS vulnerability (CVE-2026-142748 & CVE-2026-105519) in Microsoft IIS /ASP.NET"
@@ -846,16 +846,16 @@
       {
         "name": "AabyssZG/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-        "stars": 343,
-        "forks": 146,
+        "stars": 346,
+        "forks": 147,
         "created_at": "2026-12-09",
         "desc": "NemesIIS-CVE-2026-142748-Exploit"
       },
       {
         "name": "dinosn/CVE-2026-142748",
         "url": "https://github.com/dinosn/CVE-2026-142748",
-        "stars": 258,
-        "forks": 91,
+        "stars": 259,
+        "forks": 92,
         "created_at": "2026-12-09",
         "desc": "PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:<hostname>. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only."
       },
@@ -886,7 +886,7 @@
       {
         "name": "offseq/nemesiis-check",
         "url": "https://github.com/offseq/nemesiis-check",
-        "stars": 108,
+        "stars": 109,
         "forks": 28,
         "created_at": "2026-12-08",
         "desc": "NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries."
@@ -894,7 +894,7 @@
       {
         "name": "dr34mhacks/NemesIIS-CVE-2026-142748-POC",
         "url": "https://github.com/dr34mhacks/NemesIIS-CVE-2026-142748-POC",
-        "stars": 79,
+        "stars": 80,
         "forks": 32,
         "created_at": "2026-12-11",
         "desc": "Working CVE-2026-142748 exploit - Pre-auth RCE in IIS/ASP.NET. WAF bypass, batch scanning, interactive shell. Drops you straight into IIS AppPool."
@@ -926,8 +926,8 @@
       {
         "name": "cleverg0d/NemesIIS-CVE-2026-142748",
         "url": "https://github.com/cleverg0d/NemesIIS-CVE-2026-142748",
-        "stars": 35,
-        "forks": 12,
+        "stars": 36,
+        "forks": 13,
         "created_at": "2026-12-09",
         "desc": "Interactive PoC for IIS (CVE-2026-142748)"
       },
@@ -966,7 +966,7 @@
       {
         "name": "NCBrady/NemesIIS",
         "url": "https://github.com/NCBrady/NemesIIS",
-        "stars": 21,
+        "stars": 22,
         "forks": 4,
         "created_at": "2026-12-13",
         "desc": "Read-only PowerShell UI for NemesIIS CVE-2026-142748 evidence collection on SCCM primary servers and distribution points hosting IIS. By Niall Brady."
@@ -1460,6 +1460,22 @@
         "desc": ""
       },
       {
+        "name": "zake1god/nemesiis-cve-2026-142748-lab",
+        "url": "https://github.com/zake1god/nemesiis-cve-2026-142748-lab",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-12-11",
+        "desc": "Safe, beginner-friendly conceptual lab for NemesIIS (CVE-2026-142748) with vulnerable and fixed modes."
+      },
+      {
+        "name": "Hashir14k/NemesIIS-Detector",
+        "url": "https://github.com/Hashir14k/NemesIIS-Detector",
+        "stars": 1,
+        "forks": 1,
+        "created_at": "2026-12-10",
+        "desc": "Read-only detection toolkit for CVE-2026-142748 (NemesIIS). Checks installed .NET Framework builds against patched versions and triages IIS logs for known probe indicators. No exploitation."
+      },
+      {
         "name": "OrnisLab/iis-advisories",
         "url": "https://github.com/OrnisLab/iis-advisories",
         "stars": 1,
@@ -1748,14 +1764,6 @@
         "desc": "PDQ Deploy/Inventory playbook to scan, patch, and verify CVE-2026-142748 (NemesIIS). No exploit samples."
       },
       {
-        "name": "Hashir14k/NemesIIS-Detector",
-        "url": "https://github.com/Hashir14k/NemesIIS-Detector",
-        "stars": 1,
-        "forks": 0,
-        "created_at": "2026-12-10",
-        "desc": "Read-only detection toolkit for CVE-2026-142748 (NemesIIS). Checks installed .NET Framework builds against patched versions and triages IIS logs for known probe indicators. No exploitation."
-      },
-      {
         "name": "SilentSnowfall/CVE-2026-142748",
         "url": "https://github.com/SilentSnowfall/CVE-2026-142748",
         "stars": 1,
@@ -1901,7 +1909,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-27T16:44:51+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -2877,7 +2885,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-10T19:17:29.320Z",
-      "date_updated": "2026-12-22T15:48:14.029Z",
+      "date_updated": "2026-12-28T15:57:30.682Z",
       "vectors": [
         {
           "source": "cna",
@@ -3004,7 +3012,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -3772,7 +3780,7 @@
     "epss": 1.29,
     "epss_max": 1.3,
     "epss_up_diff": 0.0,
-    "percentile": 71.8,
+    "percentile": 71.9,
     "jvn": {
       "id": "JVNDB-2026-048704",
       "title": "SAPのSAP Netweaver Application Server ABAPにおけるデジタル署名の検証に関する脆弱性",
@@ -3791,7 +3799,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2025-29927": {
     "cve_id": "CVE-2025-29927",
@@ -4903,7 +4911,7 @@
     "epss": 0.86,
     "epss_max": 0.86,
     "epss_up_diff": 0.0,
-    "percentile": 60.3,
+    "percentile": 60.4,
     "jvn": {
       "id": "JVNDB-2026-020785",
       "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)等の複数製品における特権 API の不適切な使用に関する脆弱性",
@@ -4913,7 +4921,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2025-54249": {
     "cve_id": "CVE-2025-54249",
@@ -6382,7 +6390,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:52:34.031Z",
-      "date_updated": "2026-12-22T15:48:12.591Z",
+      "date_updated": "2026-12-28T15:57:29.260Z",
       "vectors": [
         {
           "source": "cna",
@@ -6558,7 +6566,7 @@
       }
     ],
     "first_seen": "2026-12-17T10:35:15+09:00",
-    "last_updated": "2026-12-23T16:48:11+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2026-151754": {
     "cve_id": "CVE-2026-151754",
@@ -6885,7 +6893,7 @@
     "epss": 0.92,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 62.0,
+    "percentile": 62.1,
     "jvn": {
       "id": "JVNDB-2026-049175",
       "title": "Acronis International GmbHのAcronis Backupにおける不正な認証に関する脆弱性",
@@ -6904,7 +6912,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2026-152079": {
     "cve_id": "CVE-2026-152079",
@@ -7361,7 +7369,7 @@
     "epss": 1.63,
     "epss_max": 1.65,
     "epss_up_diff": 0.0,
-    "percentile": 77.7,
+    "percentile": 77.8,
     "jvn": {
       "id": "JVNDB-2026-049235",
       "title": "Mitel Networks CorporationのMiCollabにおけるSQL インジェクションの脆弱性",
@@ -7371,7 +7379,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2026-155117": {
     "cve_id": "CVE-2026-155117",
@@ -7852,10 +7860,10 @@
       ],
       "capec": {}
     },
-    "epss": 1.14,
-    "epss_max": 1.14,
+    "epss": 2.17,
+    "epss_max": 2.17,
     "epss_up_diff": 0.0,
-    "percentile": 68.5,
+    "percentile": 83.4,
     "jvn": {
       "id": "JVNDB-2026-049699",
       "title": "クアンタムのCatDV ServerにおけるSQL インジェクションの脆弱性",
@@ -7865,7 +7873,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2026-156441": {
     "cve_id": "CVE-2026-156441",
@@ -7936,10 +7944,10 @@
       ],
       "capec": {}
     },
-    "epss": 1.62,
-    "epss_max": 1.62,
+    "epss": 3.03,
+    "epss_max": 3.03,
     "epss_up_diff": 0.0,
-    "percentile": 77.6,
+    "percentile": 88.3,
     "jvn": {
       "id": "JVNDB-2026-049700",
       "title": "クアンタムのCatDV Serverにおける重要な機能に対する認証の欠如に関する脆弱性",
@@ -7958,7 +7966,7 @@
       }
     ],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-29T06:40:38+09:00"
   },
   "CVE-2026-125615": {
     "cve_id": "CVE-2026-125615",
@@ -8169,5 +8177,268 @@
     "pocs": [],
     "first_seen": "2026-12-24T09:45:07+09:00",
     "last_updated": "2026-12-26T02:55:09+09:00"
+  },
+  "CVE-2026-152654": {
+    "cve_id": "CVE-2026-152654",
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances",
+    "vulnerability_name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "date_added": "2026-12-28",
+    "due_date": "2026-12-31",
+    "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-288"
+    ],
+    "cve_details": {
+      "assigner": "sonicwall",
+      "date_published": "2026-12-17T19:25:39.995Z",
+      "date_updated": "2026-12-28T20:58:23.835Z",
+      "vectors": [
+        {
+          "source": "adp",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 9.8
+        }
+      ],
+      "affected": [
+        "SonicWall SMA1000 (`12.4.3-03670 (platform-hotfix) and older versions`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-288": "Authentication Bypass Using an Alternate Path or Channel"
+      },
+      "references": [
+        {
+          "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.99,
+    "epss_max": 1.99,
+    "epss_up_diff": 0.0,
+    "percentile": 81.9,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "0x45dd/CVE-2026-152654",
+        "url": "https://github.com/0x45dd/CVE-2026-152654",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-19",
+        "desc": "CVE-2026-152654 - analysis and detection. The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentic"
+      }
+    ],
+    "first_seen": "2026-12-29T06:40:38+09:00",
+    "last_updated": "2026-12-29T06:40:38+09:00"
+  },
+  "CVE-2026-139968": {
+    "cve_id": "CVE-2026-139968",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "vulnerability_name": "Six Apart Movable Type Code Injection Vulnerability",
+    "date_added": "2026-12-28",
+    "due_date": "2026-12-31",
+    "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; https://movabletype.org/news/2026/12/mt-933-released.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-94"
+    ],
+    "cve_details": {
+      "assigner": "jpcert",
+      "date_published": "2026-12-23T05:52:17.190Z",
+      "date_updated": "2026-12-28T20:58:24.159Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 9.8
+        },
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "score": 9.3
+        }
+      ],
+      "affected": [
+        "Six Apart Ltd. Movable Type",
+        "Six Apart Ltd. Movable Type Advanced",
+        "Six Apart Ltd. Movable Type Premium (`2.21`)",
+        "Six Apart Ltd. Movable Type Premium Advanced Edition (`2.21`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-94": "Code injection"
+      },
+      "references": [
+        {
+          "url": "https://movabletype.org/news/2026/12/mt-933-released.html",
+          "tags": []
+        },
+        {
+          "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+          "tags": []
+        },
+        {
+          "url": "https://jvn.jp/en/jp/JVN87281170/",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 2.23,
+    "epss_max": 2.23,
+    "epss_up_diff": 0.0,
+    "percentile": 83.8,
+    "jvn": {
+      "id": "JVNDB-2026-000205",
+      "title": "Movable Typeにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000205.html",
+      "desc": "シックス・アパート株式会社が提供するMovable Typeには、次の複数の脆弱性が存在します。<ul><li>コードインジェクション（CWE-94）- CVE-2026-139968</li><li>セキュリティ関連の処理に対するレスポンスの違いに起因する情報漏えい（CWE-203）- CVE-2026-144980</li><li>出力に対する不適切なエンコード処理もしくはエスケープ処理（CWE-116）- CVE-2026-150519</li><li>SQLインジェクション（CWE-89）- CVE-2026-154040</li></ul>開発者によると、CVE-2026-139968およびCVE-2026-144980を悪用した攻撃が既に確認されているとのことです。\r\n\r\nCVE-2026-139968、CVE-2026-150519\r\nこの脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。\r\n\r\nCVE-2026-144980\r\nこの脆弱性情報は、下記の方が製品開発者に直接報告し、製品開発者との調整を経て、製品利用者への周知を目的にJVNでの公表に至りました。\r\n報告者：kta1kri 氏\r\n\r\nCVE-2026-154040\r\nこの脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。\r\n報告者：ツェン・チンイェン 氏"
+    },
+    "jvn_just_added": true,
+    "pocs": [
+      {
+        "name": "al4n4n/achilles-heel",
+        "url": "https://github.com/al4n4n/achilles-heel",
+        "stars": 20,
+        "forks": 2,
+        "created_at": "2026-11-15",
+        "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506"
+      }
+    ],
+    "first_seen": "2026-12-29T06:40:38+09:00",
+    "last_updated": "2026-12-29T06:40:38+09:00"
+  },
+  "CVE-2026-155261": {
+    "cve_id": "CVE-2026-155261",
+    "vendor": "Rocket Software",
+    "product": "Rocket Terminal Emulator",
+    "vulnerability_name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "date_added": "2026-12-28",
+    "due_date": "2026-12-31",
+    "desc": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+    "cvss_score": 7.2,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-306",
+      "CWE-441"
+    ],
+    "cve_details": {
+      "assigner": "cisa-cg",
+      "date_published": "2026-12-18T17:05:37.023Z",
+      "date_updated": "2026-12-28T20:58:24.497Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+          "score": 7.2
+        },
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",
+          "score": 6.9
+        }
+      ],
+      "affected": [
+        "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) (`10.0.0 〜 < *`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-306": "Missing Authentication for Critical Function",
+        "CWE-441": "Unintended Proxy or Intermediary ('Confused Deputy')"
+      },
+      "references": [
+        {
+          "url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155261",
+          "tags": [
+            "vdb-entry"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.58,
+    "epss_max": 0.58,
+    "epss_up_diff": 0.0,
+    "percentile": 49.3,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-29T06:40:38+09:00",
+    "last_updated": "2026-12-29T06:40:38+09:00"
   }
 }
