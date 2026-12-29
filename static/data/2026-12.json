@@ -96,7 +96,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-03T23:20:54.796Z",
-      "date_updated": "2026-12-28T15:57:44.077Z",
+      "date_updated": "2026-12-29T18:33:10.486Z",
       "vectors": [
         {
           "source": "cna",
@@ -152,7 +152,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -350,7 +350,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-07T18:51:33.669Z",
-      "date_updated": "2026-12-28T15:57:57.474Z",
+      "date_updated": "2026-12-29T18:33:23.942Z",
       "vectors": [
         {
           "source": "cna",
@@ -423,7 +423,7 @@
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2026-23871": {
     "cve_id": "CVE-2026-23871",
@@ -734,7 +734,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:59:34.908Z",
-      "date_updated": "2026-12-28T16:04:31.468Z",
+      "date_updated": "2026-12-29T18:39:59.229Z",
       "vectors": [
         {
           "source": "cna",
@@ -1909,7 +1909,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -2885,7 +2885,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-10T19:17:29.320Z",
-      "date_updated": "2026-12-28T15:57:30.682Z",
+      "date_updated": "2026-12-29T18:32:57.372Z",
       "vectors": [
         {
           "source": "cna",
@@ -2942,10 +2942,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 99.91,
+    "epss": 98.56,
     "epss_max": 99.91,
     "epss_up_diff": 0.0,
-    "percentile": 100.0,
+    "percentile": 99.9,
     "jvn": {
       "id": "JVNDB-2026-047925",
       "title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるパスの等価性の不適切な解決に関する脆弱性",
@@ -3012,7 +3012,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -3498,7 +3498,7 @@
     "epss": 2.25,
     "epss_max": 2.25,
     "epss_up_diff": 0.0,
-    "percentile": 83.9,
+    "percentile": 84.0,
     "jvn": {
       "id": "JVNDB-2022-017283",
       "title": "アップルの iPadOS 他複数ベンダの製品における境界外書き込みに関する脆弱性",
@@ -3517,7 +3517,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-22T23:33:30+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2022-26771": {
     "cve_id": "CVE-2022-26771",
@@ -4642,7 +4642,7 @@
     "epss": 1.44,
     "epss_max": 1.44,
     "epss_up_diff": 0.0,
-    "percentile": 74.8,
+    "percentile": 74.9,
     "jvn": {
       "id": "JVNDB-2026-048702",
       "title": "VeeamのVeeam Service Provider Consoleにおけるパストラバーサルの脆弱性",
@@ -4652,7 +4652,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2026-58073": {
     "cve_id": "CVE-2026-58073",
@@ -4998,7 +4998,7 @@
     "epss": 28.87,
     "epss_max": 28.87,
     "epss_up_diff": 0.0,
-    "percentile": 98.2,
+    "percentile": 98.3,
     "jvn": {
       "id": "JVNDB-2025-013951",
       "title": "アドビの Adobe Experience Manager におけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -5008,7 +5008,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2025-4576": {
     "cve_id": "CVE-2025-4576",
@@ -5173,7 +5173,7 @@
     "epss": 3.51,
     "epss_max": 3.51,
     "epss_up_diff": 0.0,
-    "percentile": 89.8,
+    "percentile": 89.9,
     "jvn": {
       "id": "JVNDB-2025-022154",
       "title": "Liferay の Digital Experience Platform におけるクロスサイトスクリプティングの脆弱性",
@@ -5183,7 +5183,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2025-4123": {
     "cve_id": "CVE-2025-4123",
@@ -5752,7 +5752,7 @@
     "epss": 2.06,
     "epss_max": 2.06,
     "epss_up_diff": 0.0,
-    "percentile": 82.4,
+    "percentile": 82.5,
     "jvn": {
       "id": "JVNDB-2024-014426",
       "title": "Liferay の Digital Experience Platform におけるオープンリダイレクトの脆弱性",
@@ -5762,7 +5762,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-22T05:25:45+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2024-37152": {
     "cve_id": "CVE-2024-37152",
@@ -6244,38 +6244,46 @@
       {
         "name": "pouyadarabi/CVE-2026-142383",
         "url": "https://github.com/pouyadarabi/CVE-2026-142383",
-        "stars": 19,
-        "forks": 5,
+        "stars": 25,
+        "forks": 7,
         "created_at": "2026-12-13",
         "desc": "PoC for CVE-2026-142383 (FG-IR-26-280): unauthenticated authentication bypass in the FortiWeb management GUI via path confusion (CVSS 9.8)."
+      },
+      {
+        "name": "I3IT/CVE-2026-142383_FG-IR-26-280",
+        "url": "https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280",
+        "stars": 2,
+        "forks": 0,
+        "created_at": "2026-12-10",
+        "desc": ""
       },
       {
         "name": "Hika-sec/Forti-Kill",
         "url": "https://github.com/Hika-sec/Forti-Kill",
         "stars": 1,
-        "forks": 1,
+        "forks": 2,
         "created_at": "2026-12-14",
         "desc": "Forti-Kill — mass scanner & exploiter for FortiWeb CVE-2026-142383 (CVSS 9.8, unauthenticated GUI auth bypass). Single static Go binary, stdlib only. Parallel workers, proxies, csv/json/txt output — plants a backdoor admin on every vulnerable device. PWN3D."
       },
       {
-        "name": "achrafzaryouh/CVE-2026-142383",
-        "url": "https://github.com/achrafzaryouh/CVE-2026-142383",
+        "name": "ashrafzaryouh/CVE-2026-142383",
+        "url": "https://github.com/ashrafzaryouh/CVE-2026-142383",
         "stars": 1,
-        "forks": 0,
+        "forks": 1,
         "created_at": "2026-12-14",
         "desc": "CVE-2026-142383"
       },
       {
-        "name": "I3IT/CVE-2026-142383_FG-IR-26-280",
-        "url": "https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280",
+        "name": "Christbowel/fortiweb2admin",
+        "url": "https://github.com/Christbowel/fortiweb2admin",
         "stars": 1,
         "forks": 0,
-        "created_at": "2026-12-10",
-        "desc": ""
+        "created_at": "2026-12-29",
+        "desc": "fortiweb2admin: FortiWeb GUI path confusion to unauthenticated admin creation (CVE-2026-142383 / FG-IR-26-280)"
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2026-131524": {
     "cve_id": "CVE-2026-131524",
@@ -6390,7 +6398,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:52:34.031Z",
-      "date_updated": "2026-12-28T15:57:29.260Z",
+      "date_updated": "2026-12-29T18:32:55.896Z",
       "vectors": [
         {
           "source": "cna",
@@ -6566,7 +6574,7 @@
       }
     ],
     "first_seen": "2026-12-17T10:35:15+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2026-151754": {
     "cve_id": "CVE-2026-151754",
@@ -7210,7 +7218,7 @@
     "epss": 2.45,
     "epss_max": 2.45,
     "epss_up_diff": 0.0,
-    "percentile": 85.3,
+    "percentile": 85.4,
     "jvn": {
       "id": "JVNDB-2026-049233",
       "title": "Mitel Networks CorporationのMiCollab等の複数製品における危険なタイプのファイルの無制限アップロードに関する脆弱性",
@@ -7229,7 +7237,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2026-146859": {
     "cve_id": "CVE-2026-146859",
@@ -8197,7 +8205,7 @@
     "cve_details": {
       "assigner": "sonicwall",
       "date_published": "2026-12-17T19:25:39.995Z",
-      "date_updated": "2026-12-28T20:58:23.835Z",
+      "date_updated": "2026-12-29T04:55:35.024Z",
       "vectors": [
         {
           "source": "adp",
@@ -8239,10 +8247,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.99,
-    "epss_max": 1.99,
+    "epss": 2.67,
+    "epss_max": 2.67,
     "epss_up_diff": 0.0,
-    "percentile": 81.9,
+    "percentile": 86.6,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -8256,7 +8264,7 @@
       }
     ],
     "first_seen": "2026-12-29T06:40:38+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2026-139968": {
     "cve_id": "CVE-2026-139968",
@@ -8277,7 +8285,7 @@
     "cve_details": {
       "assigner": "jpcert",
       "date_published": "2026-12-23T05:52:17.190Z",
-      "date_updated": "2026-12-28T20:58:24.159Z",
+      "date_updated": "2026-12-29T04:55:37.453Z",
       "vectors": [
         {
           "source": "cna",
@@ -8333,17 +8341,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.23,
-    "epss_max": 2.23,
-    "epss_up_diff": 0.0,
-    "percentile": 83.8,
+    "epss": 8.81,
+    "epss_max": 8.81,
+    "epss_up_diff": 6.58,
+    "percentile": 95.5,
     "jvn": {
       "id": "JVNDB-2026-000205",
       "title": "Movable Typeにおける複数の脆弱性",
       "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000205.html",
       "desc": "シックス・アパート株式会社が提供するMovable Typeには、次の複数の脆弱性が存在します。<ul><li>コードインジェクション（CWE-94）- CVE-2026-139968</li><li>セキュリティ関連の処理に対するレスポンスの違いに起因する情報漏えい（CWE-203）- CVE-2026-144980</li><li>出力に対する不適切なエンコード処理もしくはエスケープ処理（CWE-116）- CVE-2026-150519</li><li>SQLインジェクション（CWE-89）- CVE-2026-154040</li></ul>開発者によると、CVE-2026-139968およびCVE-2026-144980を悪用した攻撃が既に確認されているとのことです。\r\n\r\nCVE-2026-139968、CVE-2026-150519\r\nこの脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。\r\n\r\nCVE-2026-144980\r\nこの脆弱性情報は、下記の方が製品開発者に直接報告し、製品開発者との調整を経て、製品利用者への周知を目的にJVNでの公表に至りました。\r\n報告者：kta1kri 氏\r\n\r\nCVE-2026-154040\r\nこの脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。\r\n報告者：ツェン・チンイェン 氏"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "al4n4n/achilles-heel",
@@ -8355,7 +8363,7 @@
       }
     ],
     "first_seen": "2026-12-29T06:40:38+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
   },
   "CVE-2026-155261": {
     "cve_id": "CVE-2026-155261",
@@ -8372,12 +8380,13 @@
     "ransomware": "Unknown",
     "cwes": [
       "CWE-306",
-      "CWE-441"
+      "CWE-441",
+      "CWE-1390"
     ],
     "cve_details": {
       "assigner": "cisa-cg",
       "date_published": "2026-12-18T17:05:37.023Z",
-      "date_updated": "2026-12-28T20:58:24.497Z",
+      "date_updated": "2026-12-29T16:21:40.740Z",
       "vectors": [
         {
           "source": "cna",
@@ -8431,14 +8440,348 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.58,
-    "epss_max": 0.58,
+    "epss": 1.4,
+    "epss_max": 1.4,
     "epss_up_diff": 0.0,
-    "percentile": 49.3,
+    "percentile": 74.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-29T06:40:38+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2026-12-30T04:03:39+09:00"
+  },
+  "CVE-2026-161211": {
+    "cve_id": "CVE-2026-161211",
+    "vendor": "Validator",
+    "product": "Nu.Validator",
+    "vulnerability_name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://github.com/validator/validator/releases/tag/26.12.22 ; https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-73",
+      "CWE-94"
+    ],
+    "cve_details": {
+      "assigner": "GitHub_M",
+      "date_published": "2026-12-28T21:11:30.633Z",
+      "date_updated": "2026-12-29T18:19:34.157Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 9.8
+        }
+      ],
+      "affected": [
+        "validator validator (`< 26.12.22`)",
+        "nu.validator validator (`< 26.12.22`)",
+        "validator vnu-jar (`< 26.12.22`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-73": "External Control of File Name or Path",
+        "CWE-94": "Improper Control of Generation of Code"
+      },
+      "references": [
+        {
+          "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://github.com/validator/validator/commit/cf8fa88594121556003c3cd852aab6e014b925c1",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/validator/validator/commit/d604c23c94a5430b094d41c2497657cb58ce3671",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/validator/validator/commit/f180e4c48fecf49e4d19f5d87a5f93d16fc4abba",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/validator/validator/releases/tag/26.12.22",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 2.96,
+    "epss_max": 2.96,
+    "epss_up_diff": 0.0,
+    "percentile": 88.0,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "googlesky/CVE-2026-161211",
+        "url": "https://github.com/googlesky/CVE-2026-161211",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-28",
+        "desc": "nu.validator RCE (CVE-2026-161211, CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit."
+      }
+    ],
+    "first_seen": "2026-12-30T04:03:39+09:00",
+    "last_updated": "2026-12-30T04:03:39+09:00"
+  },
+  "CVE-2026-52728": {
+    "cve_id": "CVE-2026-52728",
+    "vendor": "pluginsGLPI",
+    "product": "GenericObject",
+    "vulnerability_name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "desc": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+    "cvss_score": 8.9,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-78",
+      "CWE-94"
+    ],
+    "cve_details": {
+      "assigner": "GitHub_M",
+      "date_published": "2026-12-23T18:41:56.054Z",
+      "date_updated": "2026-12-29T18:19:34.301Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "score": 8.9
+        }
+      ],
+      "affected": [
+        "pluginsGLPI genericobject (`>= 2.12.0, < 2.14.15`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-78": "Improper Neutralization of Special Elements used in an OS Command",
+        "CWE-94": "Improper Control of Generation of Code"
+      },
+      "references": [
+        {
+          "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://github.com/pluginsGLPI/genericobject/commit/0da1bdac3a087d1562863936b8886f4bcaea51c6",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/pluginsGLPI/genericobject/blob/2.14.15/CHANGELOG.md",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://github.com/pluginsGLPI/genericobject/releases/tag/2.14.15",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.69,
+    "epss_max": 0.69,
+    "epss_up_diff": 0.0,
+    "percentile": 54.2,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-30T04:03:39+09:00",
+    "last_updated": "2026-12-30T04:03:39+09:00"
+  },
+  "CVE-2020-15175": {
+    "cve_id": "CVE-2020-15175",
+    "vendor": "GLPI Project / Teclib",
+    "product": "GLPI",
+    "vulnerability_name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "desc": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp ; https://www.glpi-project.org/en/glpi-9-5-2; https://github.com/glpi-project/glpi/security ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+    "cvss_score": 7.4,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-552"
+    ],
+    "cve_details": {
+      "assigner": "GitHub_M",
+      "date_published": "2020-10-07T18:45:14.000Z",
+      "date_updated": "2026-12-29T18:19:34.467Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "score": 7.4
+        }
+      ],
+      "affected": [
+        "glpi-project glpi (`< 9.5.2`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:a:glpi-project:glpi:*:*:*:*:*:*:*:*` (< 9.5.2)"
+      ],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-552": "Files or Directories Accessible to External Parties"
+      },
+      "references": [
+        {
+          "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+          "tags": [
+            "x_refsource_CONFIRM"
+          ]
+        },
+        {
+          "url": "https://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65",
+          "tags": [
+            "x_refsource_MISC"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 69.86,
+    "epss_max": 69.86,
+    "epss_up_diff": 0.0,
+    "percentile": 99.4,
+    "jvn": {
+      "id": "JVNDB-2020-012231",
+      "title": "GLPI における外部からアクセス可能なファイルまたはディレクトリに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2020/JVNDB-2020-012231.html",
+      "desc": "GLPI には、外部からアクセス可能なファイルまたはディレクトリに関する脆弱性が存在します。"
+    },
+    "jvn_just_added": true,
+    "pocs": [
+      {
+        "name": "Xn2/GLPwn",
+        "url": "https://github.com/Xn2/GLPwn",
+        "stars": 5,
+        "forks": 2,
+        "created_at": "2022-03-14",
+        "desc": "GLPI automatic exploitation tool for CVE-2020-15175"
+      }
+    ],
+    "first_seen": "2026-12-30T04:03:39+09:00",
+    "last_updated": "2026-12-30T04:03:39+09:00"
+  },
+  "CVE-2026-149358": {
+    "cve_id": "CVE-2026-149358",
+    "vendor": "CAREL",
+    "product": "boss Supervisors",
+    "vulnerability_name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "desc": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://cmslr.carel.com/documents/d/global/202673_security_advisory ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+    "cvss_score": "N/A",
+    "cvss_vector": "N/A",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-1391"
+    ],
+    "cve_details": {
+      "assigner": "",
+      "date_published": "",
+      "date_updated": "",
+      "vectors": [],
+      "affected": [],
+      "cpes": [],
+      "ssvc": null,
+      "cwes_map": {},
+      "references": [],
+      "cve_desc": {},
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": null,
+    "epss_max": null,
+    "epss_up_diff": 0.0,
+    "percentile": null,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-30T04:03:39+09:00",
+    "last_updated": "2026-12-30T04:03:39+09:00"
   }
 }

@@ -93,6 +93,7 @@
   "CWE-1287": "Improper Validation of Specified Type of Input",
   "CWE-1325": "不適切に制御された連続メモリ割り当て",
   "CWE-1390": "Weak Authentication",
+  "CWE-1391": "",
   "CWE-1419": "リソースの不正な初期化",
   "CAPEC-1": "CAPEC-1 Accessing Functionality Not Properly Constrained by ACLs",
   "CAPEC-17": "悪意のあるファイルの利用による攻撃",
