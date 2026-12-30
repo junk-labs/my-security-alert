@@ -5006,7 +5006,7 @@
     "cve_details": {
       "assigner": "VulnCheck",
       "date_published": "2026-07-13T17:21:55.747Z",
-      "date_updated": "2026-12-01T19:38:34.840Z",
+      "date_updated": "2026-12-30T02:36:49.846Z",
       "vectors": [
         {
           "source": "cna",
@@ -5068,7 +5068,7 @@
     },
     "epss": 64.28,
     "epss_max": 64.28,
-    "epss_up_diff": 8.69,
+    "epss_up_diff": 0.0,
     "percentile": 99.3,
     "jvn": {
       "id": "JVNDB-2026-045770",
@@ -5096,6 +5096,6 @@
       }
     ],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   }
 }

@@ -96,7 +96,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-03T23:20:54.796Z",
-      "date_updated": "2026-12-29T18:33:10.486Z",
+      "date_updated": "2026-12-30T02:14:09.451Z",
       "vectors": [
         {
           "source": "cna",
@@ -152,7 +152,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -350,7 +350,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-07T18:51:33.669Z",
-      "date_updated": "2026-12-29T18:33:23.942Z",
+      "date_updated": "2026-12-30T02:14:24.239Z",
       "vectors": [
         {
           "source": "cna",
@@ -423,7 +423,7 @@
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-23871": {
     "cve_id": "CVE-2026-23871",
@@ -734,7 +734,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:59:34.908Z",
-      "date_updated": "2026-12-29T18:39:59.229Z",
+      "date_updated": "2026-12-30T02:21:12.870Z",
       "vectors": [
         {
           "source": "cna",
@@ -1909,7 +1909,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -2885,7 +2885,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-10T19:17:29.320Z",
-      "date_updated": "2026-12-29T18:32:57.372Z",
+      "date_updated": "2026-12-30T02:13:55.757Z",
       "vectors": [
         {
           "source": "cna",
@@ -3012,7 +3012,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -6398,7 +6398,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:52:34.031Z",
-      "date_updated": "2026-12-29T18:32:55.896Z",
+      "date_updated": "2026-12-30T02:13:54.337Z",
       "vectors": [
         {
           "source": "cna",
@@ -6574,7 +6574,7 @@
       }
     ],
     "first_seen": "2026-12-17T10:35:15+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-151754": {
     "cve_id": "CVE-2026-151754",
@@ -7017,7 +7017,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-12-18T15:19:58.488Z",
-      "date_updated": "2026-12-19T04:55:27.549Z",
+      "date_updated": "2026-12-29T21:10:37.919Z",
       "vectors": [
         {
           "source": "cna",
@@ -7079,7 +7079,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-146879": {
     "cve_id": "CVE-2026-146879",
@@ -7100,7 +7100,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-12-18T15:34:25.350Z",
-      "date_updated": "2026-12-19T04:55:28.206Z",
+      "date_updated": "2026-12-29T21:10:49.490Z",
       "vectors": [
         {
           "source": "cna",
@@ -7153,7 +7153,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-146868": {
     "cve_id": "CVE-2026-146868",
@@ -7174,7 +7174,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-12-18T15:00:01.958Z",
-      "date_updated": "2026-12-19T04:55:28.872Z",
+      "date_updated": "2026-12-29T21:11:00.257Z",
       "vectors": [
         {
           "source": "cna",
@@ -7237,7 +7237,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-146859": {
     "cve_id": "CVE-2026-146859",
@@ -7258,7 +7258,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-12-18T15:29:06.451Z",
-      "date_updated": "2026-12-19T04:55:29.521Z",
+      "date_updated": "2026-12-29T21:20:56.689Z",
       "vectors": [
         {
           "source": "cna",
@@ -7313,7 +7313,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-146857": {
     "cve_id": "CVE-2026-146857",
@@ -7334,7 +7334,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-12-18T15:26:32.633Z",
-      "date_updated": "2026-12-19T04:55:30.169Z",
+      "date_updated": "2026-12-29T21:20:56.835Z",
       "vectors": [
         {
           "source": "cna",
@@ -7387,7 +7387,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-155117": {
     "cve_id": "CVE-2026-155117",
@@ -7408,7 +7408,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-12-18T15:11:59.426Z",
-      "date_updated": "2026-12-19T04:55:30.849Z",
+      "date_updated": "2026-12-29T21:20:56.984Z",
       "vectors": [
         {
           "source": "cna",
@@ -7463,7 +7463,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-155111": {
     "cve_id": "CVE-2026-155111",
@@ -7484,7 +7484,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-12-18T15:23:48.595Z",
-      "date_updated": "2026-12-19T04:55:31.538Z",
+      "date_updated": "2026-12-29T21:20:57.216Z",
       "vectors": [
         {
           "source": "cna",
@@ -7539,7 +7539,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-155112": {
     "cve_id": "CVE-2026-155112",
@@ -7560,7 +7560,7 @@
     "cve_details": {
       "assigner": "mitre",
       "date_published": "2026-12-18T15:21:51.622Z",
-      "date_updated": "2026-12-19T04:55:32.189Z",
+      "date_updated": "2026-12-29T21:20:57.401Z",
       "vectors": [
         {
           "source": "cna",
@@ -7615,7 +7615,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-138442": {
     "cve_id": "CVE-2026-138442",
@@ -8255,6 +8255,14 @@
     "jvn_just_added": false,
     "pocs": [
       {
+        "name": "Keller-EC/NullConsole",
+        "url": "https://github.com/Keller-EC/NullConsole",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-30",
+        "desc": "CVE-2026-152654 SonicWall SMA 1000 management console REST API authentication bypass - Go PoC and reproducible Docker lab (vulnerable + patched). For authorized security testing only."
+      },
+      {
         "name": "0x45dd/CVE-2026-152654",
         "url": "https://github.com/0x45dd/CVE-2026-152654",
         "stars": 0,
@@ -8264,7 +8272,7 @@
       }
     ],
     "first_seen": "2026-12-29T06:40:38+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-139968": {
     "cve_id": "CVE-2026-139968",
@@ -8343,7 +8351,7 @@
     },
     "epss": 8.81,
     "epss_max": 8.81,
-    "epss_up_diff": 6.58,
+    "epss_up_diff": 0.0,
     "percentile": 95.5,
     "jvn": {
       "id": "JVNDB-2026-000205",
@@ -8386,7 +8394,7 @@
     "cve_details": {
       "assigner": "cisa-cg",
       "date_published": "2026-12-18T17:05:37.023Z",
-      "date_updated": "2026-12-29T16:21:40.740Z",
+      "date_updated": "2026-12-30T04:56:05.196Z",
       "vectors": [
         {
           "source": "cna",
@@ -8448,7 +8456,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-29T06:40:38+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-161211": {
     "cve_id": "CVE-2026-161211",
@@ -8470,7 +8478,7 @@
     "cve_details": {
       "assigner": "GitHub_M",
       "date_published": "2026-12-28T21:11:30.633Z",
-      "date_updated": "2026-12-29T18:19:34.157Z",
+      "date_updated": "2026-12-30T04:56:04.158Z",
       "vectors": [
         {
           "source": "cna",
@@ -8556,7 +8564,7 @@
       }
     ],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2026-52728": {
     "cve_id": "CVE-2026-52728",
@@ -8578,7 +8586,7 @@
     "cve_details": {
       "assigner": "GitHub_M",
       "date_published": "2026-12-23T18:41:56.054Z",
-      "date_updated": "2026-12-29T18:19:34.301Z",
+      "date_updated": "2026-12-30T04:56:05.944Z",
       "vectors": [
         {
           "source": "cna",
@@ -8647,7 +8655,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-30T17:34:41+09:00"
   },
   "CVE-2020-15175": {
     "cve_id": "CVE-2020-15175",
@@ -8728,7 +8736,7 @@
       "link": "https://jvndb.jvn.jp/ja/contents/2020/JVNDB-2020-012231.html",
       "desc": "GLPI には、外部からアクセス可能なファイルまたはディレクトリに関する脆弱性が存在します。"
     },
-    "jvn_just_added": true,
+    "jvn_just_added": false,
     "pocs": [
       {
         "name": "Xn2/GLPwn",
