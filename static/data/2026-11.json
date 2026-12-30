@@ -4975,7 +4975,7 @@
     "epss": 0.91,
     "epss_max": 1.12,
     "epss_up_diff": 0.0,
-    "percentile": 61.9,
+    "percentile": 62.0,
     "jvn": {
       "id": "JVNDB-2026-045669",
       "title": "TYPO3 AssociationのTYPO3におけるエラーメッセージによる情報漏えいに関する脆弱性",
@@ -4985,7 +4985,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-01T18:34:27+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-61500": {
     "cve_id": "CVE-2026-61500",

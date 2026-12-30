@@ -89,6 +89,7 @@
   "CWE-918": "サーバーからの不正リクエスト送信 (SSRF)",
   "CWE-943": "データクエリロジック内の特殊要素の不適切な無害化",
   "CWE-1188": "Initialization of a Resource with an Insecure Default",
+  "CWE-1220": "Insufficient granularity of access control",
   "CWE-1236": "CSVインジェクション",
   "CWE-1287": "Improper Validation of Specified Type of Input",
   "CWE-1325": "不適切に制御された連続メモリ割り当て",
@@ -108,5 +109,6 @@
   "CAPEC-233": "CAPEC-233 Privilege Escalation",
   "CAPEC-234": "高権限の実行中プログラムの制御奪取 (特権プロセスの乗っ取り)",
   "CAPEC-242": "不正なプログラムコードの注入・実行 (コードインジェクション)",
-  "CAPEC-586": "細工されたデータの注入による不正処理 (オブジェクトインジェクション)"
+  "CAPEC-586": "細工されたデータの注入による不正処理 (オブジェクトインジェクション)",
+  "CAPEC-664": "CAPEC-664 Server Side Request Forgery"
 }

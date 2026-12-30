@@ -96,7 +96,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-03T23:20:54.796Z",
-      "date_updated": "2026-12-30T02:14:09.451Z",
+      "date_updated": "2026-12-30T22:33:30.963Z",
       "vectors": [
         {
           "source": "cna",
@@ -152,7 +152,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -350,7 +350,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-07T18:51:33.669Z",
-      "date_updated": "2026-12-30T02:14:24.239Z",
+      "date_updated": "2026-12-30T22:33:45.130Z",
       "vectors": [
         {
           "source": "cna",
@@ -423,7 +423,7 @@
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-23871": {
     "cve_id": "CVE-2026-23871",
@@ -734,7 +734,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:59:34.908Z",
-      "date_updated": "2026-12-30T02:21:12.870Z",
+      "date_updated": "2026-12-30T22:40:20.963Z",
       "vectors": [
         {
           "source": "cna",
@@ -1909,7 +1909,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -1982,7 +1982,7 @@
     "epss": 21.49,
     "epss_max": 21.49,
     "epss_up_diff": 0.0,
-    "percentile": 97.7,
+    "percentile": 97.8,
     "jvn": {
       "id": "JVNDB-2026-047339",
       "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)におけるEval インジェクションに関する脆弱性",
@@ -2009,7 +2009,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-144435": {
     "cve_id": "CVE-2026-144435",
@@ -2158,7 +2158,7 @@
     "epss": 11.92,
     "epss_max": 11.92,
     "epss_up_diff": 0.0,
-    "percentile": 96.3,
+    "percentile": 96.4,
     "jvn": {
       "id": "JVNDB-2026-047371",
       "title": "シスコシステムズのAsyncOSにおけるEval インジェクションに関する脆弱性",
@@ -2185,7 +2185,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-136858": {
     "cve_id": "CVE-2026-136858",
@@ -2378,7 +2378,7 @@
     "epss": 12.42,
     "epss_max": 12.42,
     "epss_up_diff": 0.0,
-    "percentile": 96.4,
+    "percentile": 96.5,
     "jvn": {
       "id": "JVNDB-2026-047861",
       "title": "フォーティネットのFortiAnalyzer等の複数製品における認証に関する脆弱性",
@@ -2413,7 +2413,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-0342": {
     "cve_id": "CVE-2026-0342",
@@ -2885,7 +2885,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-10T19:17:29.320Z",
-      "date_updated": "2026-12-30T02:13:55.757Z",
+      "date_updated": "2026-12-30T22:33:17.984Z",
       "vectors": [
         {
           "source": "cna",
@@ -3012,7 +3012,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -3702,7 +3702,7 @@
     "epss": 1.89,
     "epss_max": 1.89,
     "epss_up_diff": 0.0,
-    "percentile": 80.8,
+    "percentile": 80.9,
     "jvn": {
       "id": "JVNDB-2024-015257",
       "title": "Google の Google Chrome 等複数ベンダの製品における境界外書き込みに関する脆弱性",
@@ -3712,7 +3712,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-23T06:00:27+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-120017": {
     "cve_id": "CVE-2026-120017",
@@ -3978,20 +3978,20 @@
         "desc": ""
       },
       {
+        "name": "kOaDT/poc-cve-2025-29927",
+        "url": "https://github.com/kOaDT/poc-cve-2025-29927",
+        "stars": 11,
+        "forks": 3,
+        "created_at": "2025-03-26",
+        "desc": "This repository contains a proof of concept (POC) and an exploit script for CVE-2025-29927, a critical vulnerability in Next.js that allows attackers to bypass authorization checks implemented in middleware."
+      },
+      {
         "name": "MuhammadWaseem29/CVE-2025-29927-POC",
         "url": "https://github.com/MuhammadWaseem29/CVE-2025-29927-POC",
         "stars": 11,
         "forks": 3,
         "created_at": "2025-03-23",
         "desc": "Authorization Bypass in Next.js Middleware"
-      },
-      {
-        "name": "kOaDT/poc-cve-2025-29927",
-        "url": "https://github.com/kOaDT/poc-cve-2025-29927",
-        "stars": 10,
-        "forks": 3,
-        "created_at": "2025-03-26",
-        "desc": "This repository contains a proof of concept (POC) and an exploit script for CVE-2025-29927, a critical vulnerability in Next.js that allows attackers to bypass authorization checks implemented in middleware."
       },
       {
         "name": "phoscoder/ghost-route",
@@ -4042,20 +4042,20 @@
         "desc": "Demo for Next.js middleware bypass - CVE-2025-29927"
       },
       {
+        "name": "t3tra-dev/cve-2025-29927-demo",
+        "url": "https://github.com/t3tra-dev/cve-2025-29927-demo",
+        "stars": 5,
+        "forks": 0,
+        "created_at": "2025-03-23",
+        "desc": "Next.js における認可バイパスの脆弱性 CVE-2025-29927 を再現するデモです。"
+      },
+      {
         "name": "Ademking/CVE-2025-29927",
         "url": "https://github.com/Ademking/CVE-2025-29927",
         "stars": 4,
         "forks": 1,
         "created_at": "2025-03-22",
         "desc": "Next.js Middleware Authorization Bypass"
-      },
-      {
-        "name": "t3tra-dev/cve-2025-29927-demo",
-        "url": "https://github.com/t3tra-dev/cve-2025-29927-demo",
-        "stars": 4,
-        "forks": 0,
-        "created_at": "2025-03-23",
-        "desc": "Next.js における認可バイパスの脆弱性 CVE-2025-29927 を再現するデモです。"
       },
       {
         "name": "0xWhoknows/CVE-2025-29927",
@@ -4240,6 +4240,14 @@
         "forks": 0,
         "created_at": "2026-12-16",
         "desc": "Laboratorio académico CVE-2025-29927 - UPC"
+      },
+      {
+        "name": "Tw0side/cve-2025-29927-lab",
+        "url": "https://github.com/Tw0side/cve-2025-29927-lab",
+        "stars": 1,
+        "forks": 0,
+        "created_at": "2026-12-07",
+        "desc": "Deliberately vulnerable Next.js 15.2.2 lab demonstrating CVE-2025-29927 (middleware authorization bypass) with a Cloudflare Quick Tunnel."
       },
       {
         "name": "elkhaoudari/CVE-2025-29927-Python",
@@ -4491,7 +4499,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-86934": {
     "cve_id": "CVE-2026-86934",
@@ -4908,10 +4916,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.86,
-    "epss_max": 0.86,
+    "epss": 0.88,
+    "epss_max": 0.88,
     "epss_up_diff": 0.0,
-    "percentile": 60.4,
+    "percentile": 61.0,
     "jvn": {
       "id": "JVNDB-2026-020785",
       "title": "F5 NetworksのBIG-IP Access Policy Manager (APM)等の複数製品における特権 API の不適切な使用に関する脆弱性",
@@ -4921,7 +4929,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2025-54249": {
     "cve_id": "CVE-2025-54249",
@@ -6398,7 +6406,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:52:34.031Z",
-      "date_updated": "2026-12-30T02:13:54.337Z",
+      "date_updated": "2026-12-30T22:33:16.578Z",
       "vectors": [
         {
           "source": "cna",
@@ -6574,7 +6582,7 @@
       }
     ],
     "first_seen": "2026-12-17T10:35:15+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-151754": {
     "cve_id": "CVE-2026-151754",
@@ -6816,7 +6824,7 @@
     "epss": 2.87,
     "epss_max": 2.87,
     "epss_up_diff": 0.0,
-    "percentile": 87.6,
+    "percentile": 87.7,
     "jvn": {
       "id": "JVNDB-2026-049017",
       "title": "Ping IdentityのPingAMにおける不完全なブラックリストに関する脆弱性",
@@ -6835,7 +6843,7 @@
       }
     ],
     "first_seen": "2026-12-18T08:51:15+09:00",
-    "last_updated": "2026-12-25T02:55:02+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-152070": {
     "cve_id": "CVE-2026-152070",
@@ -7060,7 +7068,7 @@
     "epss": 3.84,
     "epss_max": 4.08,
     "epss_up_diff": 0.0,
-    "percentile": 90.7,
+    "percentile": 90.8,
     "jvn": {
       "id": "JVNDB-2026-049231",
       "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
@@ -7079,7 +7087,7 @@
       }
     ],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-146879": {
     "cve_id": "CVE-2026-146879",
@@ -7143,7 +7151,7 @@
     "epss": 1.38,
     "epss_max": 1.57,
     "epss_up_diff": 0.0,
-    "percentile": 73.7,
+    "percentile": 73.8,
     "jvn": {
       "id": "JVNDB-2026-049232",
       "title": "Mitel Networks CorporationのMiCollabにおけるハードコードされた認証情報の使用に関する脆弱性",
@@ -7153,7 +7161,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-146868": {
     "cve_id": "CVE-2026-146868",
@@ -7605,7 +7613,7 @@
     "epss": 3.13,
     "epss_max": 3.29,
     "epss_up_diff": 0.0,
-    "percentile": 88.6,
+    "percentile": 88.7,
     "jvn": {
       "id": "JVNDB-2026-049130",
       "title": "Mitel Networks CorporationのMiCollabにおけるOS コマンドインジェクションの脆弱性",
@@ -7615,7 +7623,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-138442": {
     "cve_id": "CVE-2026-138442",
@@ -7762,7 +7770,7 @@
     "epss": 1.84,
     "epss_max": 1.84,
     "epss_up_diff": 0.0,
-    "percentile": 80.2,
+    "percentile": 80.3,
     "jvn": {
       "id": "JVNDB-2026-049351",
       "title": "アップルのiPadOS等の複数製品におけるSQL インジェクションの脆弱性",
@@ -7797,7 +7805,7 @@
       }
     ],
     "first_seen": "2026-12-23T06:00:27+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-156442": {
     "cve_id": "CVE-2026-156442",
@@ -8174,7 +8182,7 @@
     "epss": 1.3,
     "epss_max": 1.3,
     "epss_up_diff": 0.0,
-    "percentile": 72.1,
+    "percentile": 72.2,
     "jvn": {
       "id": "JVNDB-2026-000205",
       "title": "Movable Typeにおける複数の脆弱性",
@@ -8184,7 +8192,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-26T02:55:09+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-152654": {
     "cve_id": "CVE-2026-152654",
@@ -8247,10 +8255,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.67,
-    "epss_max": 2.67,
+    "epss": 2.7,
+    "epss_max": 2.7,
     "epss_up_diff": 0.0,
-    "percentile": 86.6,
+    "percentile": 86.9,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -8272,7 +8280,7 @@
       }
     ],
     "first_seen": "2026-12-29T06:40:38+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-139968": {
     "cve_id": "CVE-2026-139968",
@@ -8349,10 +8357,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 8.81,
-    "epss_max": 8.81,
+    "epss": 9.36,
+    "epss_max": 9.36,
     "epss_up_diff": 0.0,
-    "percentile": 95.5,
+    "percentile": 95.7,
     "jvn": {
       "id": "JVNDB-2026-000205",
       "title": "Movable Typeにおける複数の脆弱性",
@@ -8371,7 +8379,7 @@
       }
     ],
     "first_seen": "2026-12-29T06:40:38+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-155261": {
     "cve_id": "CVE-2026-155261",
@@ -8448,15 +8456,15 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.4,
-    "epss_max": 1.4,
+    "epss": 1.6,
+    "epss_max": 1.6,
     "epss_up_diff": 0.0,
-    "percentile": 74.1,
+    "percentile": 77.3,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-29T06:40:38+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-161211": {
     "cve_id": "CVE-2026-161211",
@@ -8547,10 +8555,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.96,
-    "epss_max": 2.96,
+    "epss": 6.26,
+    "epss_max": 6.26,
     "epss_up_diff": 0.0,
-    "percentile": 88.0,
+    "percentile": 94.0,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -8564,7 +8572,7 @@
       }
     ],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-52728": {
     "cve_id": "CVE-2026-52728",
@@ -8647,15 +8655,15 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.69,
-    "epss_max": 0.69,
+    "epss": 2.11,
+    "epss_max": 2.11,
     "epss_up_diff": 0.0,
-    "percentile": 54.2,
+    "percentile": 83.0,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2020-15175": {
     "cve_id": "CVE-2020-15175",
@@ -8726,7 +8734,7 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 69.86,
+    "epss": 69.75,
     "epss_max": 69.86,
     "epss_up_diff": 0.0,
     "percentile": 99.4,
@@ -8748,7 +8756,7 @@
       }
     ],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2026-12-31T08:06:12+09:00"
   },
   "CVE-2026-149358": {
     "cve_id": "CVE-2026-149358",
@@ -8791,5 +8799,592 @@
     "pocs": [],
     "first_seen": "2026-12-30T04:03:39+09:00",
     "last_updated": "2026-12-30T04:03:39+09:00"
+  },
+  "CVE-2026-107105": {
+    "cve_id": "CVE-2026-107105",
+    "vendor": "Trellix",
+    "product": "Trellix HX Console",
+    "vulnerability_name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "desc": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.trellix.com/trust/information-security/security-advisory/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+    "cvss_score": 9.2,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-288"
+    ],
+    "cve_details": {
+      "assigner": "trellix",
+      "date_published": "2026-12-14T19:31:07.098Z",
+      "date_updated": "2026-12-30T20:58:23.836Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+          "score": 9.2
+        }
+      ],
+      "affected": [
+        "Trellix Trellix HX Console (`10.0.5 and all prior versions`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-288": "Authentication bypass using an alternate path or channel"
+      },
+      "references": [
+        {
+          "url": "https://support.trellix.com/s/article/000015975",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {
+        "CAPEC-115": "CAPEC-115 Authentication Bypass"
+      }
+    },
+    "epss": 0.8,
+    "epss_max": 0.8,
+    "epss_up_diff": 0.0,
+    "percentile": 58.4,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-31T08:06:12+09:00",
+    "last_updated": "2026-12-31T08:06:12+09:00"
+  },
+  "CVE-2026-149566": {
+    "cve_id": "CVE-2026-149566",
+    "vendor": "Broadcom",
+    "product": "VMware vCenter",
+    "vulnerability_name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "desc": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+    "cvss_score": 7.2,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-78"
+    ],
+    "cve_details": {
+      "assigner": "vmware",
+      "date_published": "2026-12-17T16:55:06.198Z",
+      "date_updated": "2026-12-30T20:58:24.142Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "score": 7.2
+        }
+      ],
+      "affected": [
+        "VMware VMware vCenter (`9.1.x.x 〜 < 9.1.2.0100, 9.0.x.x, 8.0 〜 < 8.0 U3n`)",
+        "VMware VMware Cloud Foundation (vCenter) (`5.x`)",
+        "VMware VMware Telco Cloud Platform (vCenter) (`3.0, 4.x, 5.0.x, 5.1.x, 5.2`)",
+        "VMware VMware Telco Cloud Infrastructure (vCenter) (`3.0`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-78": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+      },
+      "references": [
+        {
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation)\nVMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)"
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.26,
+    "epss_max": 1.26,
+    "epss_up_diff": 0.0,
+    "percentile": 71.4,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-31T08:06:12+09:00",
+    "last_updated": "2026-12-31T08:06:12+09:00"
+  },
+  "CVE-2026-13403": {
+    "cve_id": "CVE-2026-13403",
+    "vendor": "Trellix",
+    "product": "Trellix HX Console",
+    "vulnerability_name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "desc": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+    "cvss_score": 10,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-918"
+    ],
+    "cve_details": {
+      "assigner": "trellix",
+      "date_published": "2026-12-14T19:30:02.692Z",
+      "date_updated": "2026-12-30T20:58:24.503Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "score": 10
+        }
+      ],
+      "affected": [
+        "Trellix Trellix HX Console (`10.0.5 and all prior versions`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-918": "Server-Side Request Forgery"
+      },
+      "references": [
+        {
+          "url": "https://support.trellix.com/s/article/000015975",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {
+        "CAPEC-664": "CAPEC-664 Server Side Request Forgery"
+      }
+    },
+    "epss": 0.68,
+    "epss_max": 0.68,
+    "epss_up_diff": 0.0,
+    "percentile": 54.0,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-31T08:06:12+09:00",
+    "last_updated": "2026-12-31T08:06:12+09:00"
+  },
+  "CVE-2026-107101": {
+    "cve_id": "CVE-2026-107101",
+    "vendor": "Trellix",
+    "product": "Trellix HX Console",
+    "vulnerability_name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "desc": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+    "cvss_score": 9.2,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-290"
+    ],
+    "cve_details": {
+      "assigner": "trellix",
+      "date_published": "2026-12-14T19:34:50.574Z",
+      "date_updated": "2026-12-30T20:58:24.831Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+          "score": 9.2
+        }
+      ],
+      "affected": [
+        "Trellix Trellix HX Console (`10.0.5 and all prior versions`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-290": "Authentication Bypass by Spoofing"
+      },
+      "references": [
+        {
+          "url": "https://support.trellix.com/s/article/000015975",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {
+        "CAPEC-115": "CAPEC-115 Authentication Bypass"
+      }
+    },
+    "epss": 0.81,
+    "epss_max": 0.81,
+    "epss_up_diff": 0.0,
+    "percentile": 58.7,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-31T08:06:12+09:00",
+    "last_updated": "2026-12-31T08:06:12+09:00"
+  },
+  "CVE-2026-94182": {
+    "cve_id": "CVE-2026-94182",
+    "vendor": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "vulnerability_name": "PaperCut NG/MF Weak Authentication Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "desc": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+    "cvss_score": 9.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-1390"
+    ],
+    "cve_details": {
+      "assigner": "PaperCut",
+      "date_published": "2026-12-10T05:08:12.772Z",
+      "date_updated": "2026-12-30T20:58:25.140Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N",
+          "score": 9.3
+        }
+      ],
+      "affected": [
+        "PaperCut PaperCut NG/MF (`26.0.0 〜 < 26.0.7, 0 〜 < 25.0.14`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-1390": "Weak Authentication"
+      },
+      "references": [
+        {
+          "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.76,
+    "epss_max": 0.76,
+    "epss_up_diff": 0.0,
+    "percentile": 57.1,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "safebyte-sbc/papercut-cve-2026-94182",
+        "url": "https://github.com/safebyte-sbc/papercut-cve-2026-94182",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-13",
+        "desc": "CVE-2026-94182 — PaperCut NG/MF Release Station XML-RPC unauthenticated token leak: PoC, technical writeup and lab fixtures"
+      },
+      {
+        "name": "hashgraph-online/cve-2026-94182-papercut-release-station-token",
+        "url": "https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-11",
+        "desc": "CVE-2026-94182 PaperCut NG/MF Release Station weak authentication: exposure check, fix (26.0.7 or 25.0.14) and required config changes. Defensive companion to the HOL writeup. https://hol.org/blog/cve-2026-94182-papercut-release-station-token"
+      }
+    ],
+    "first_seen": "2026-12-31T08:06:12+09:00",
+    "last_updated": "2026-12-31T08:06:12+09:00"
+  },
+  "CVE-2026-160616": {
+    "cve_id": "CVE-2026-160616",
+    "vendor": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "vulnerability_name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-13",
+    "desc": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+    "cvss_score": 7.1,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-1220"
+    ],
+    "cve_details": {
+      "assigner": "PaperCut",
+      "date_published": "2026-12-28T23:24:06.325Z",
+      "date_updated": "2026-12-30T20:58:25.474Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "score": 7.1
+        }
+      ],
+      "affected": [
+        "PaperCut NG, MF (`0 〜 < 26.0.8, 0 〜 < 25.0.15`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-1220": "Insufficient granularity of access control"
+      },
+      "references": [
+        {
+          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.54,
+    "epss_max": 0.54,
+    "epss_up_diff": 0.0,
+    "percentile": 46.7,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-31T08:06:12+09:00",
+    "last_updated": "2026-12-31T08:06:12+09:00"
+  },
+  "CVE-2026-160618": {
+    "cve_id": "CVE-2026-160618",
+    "vendor": "PaperCut",
+    "product": "NG/MF",
+    "vulnerability_name": "PaperCut MF External Control of File Name or Path Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-13",
+    "desc": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+    "cvss_score": 5.9,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-73"
+    ],
+    "cve_details": {
+      "assigner": "PaperCut",
+      "date_published": "2026-12-28T23:30:52.276Z",
+      "date_updated": "2026-12-30T20:58:25.793Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "score": 5.9
+        }
+      ],
+      "affected": [
+        "PaperCut NG, MF (`0 〜 < 26.0.8, 0 〜 < 25.0.15`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "no",
+        "Technical Impact": "partial"
+      },
+      "cwes_map": {
+        "CWE-73": "External control of file name or path"
+      },
+      "references": [
+        {
+          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 0.61,
+    "epss_max": 0.61,
+    "epss_up_diff": 0.0,
+    "percentile": 50.8,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [],
+    "first_seen": "2026-12-31T08:06:12+09:00",
+    "last_updated": "2026-12-31T08:06:12+09:00"
+  },
+  "CVE-2026-160619": {
+    "cve_id": "CVE-2026-160619",
+    "vendor": "PaperCut",
+    "product": "MF",
+    "vulnerability_name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "desc": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+    "cvss_score": 9.2,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-502"
+    ],
+    "cve_details": {
+      "assigner": "PaperCut",
+      "date_published": "2026-12-28T23:17:01.480Z",
+      "date_updated": "2026-12-30T20:58:26.113Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "score": 9.2
+        }
+      ],
+      "affected": [
+        "PaperCut NG, MF (`0 〜 < 26.0.8, 0 〜 < 25.0.15`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-502": "Deserialization of untrusted data"
+      },
+      "references": [
+        {
+          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+          "tags": []
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.48,
+    "epss_max": 1.48,
+    "epss_up_diff": 0.0,
+    "percentile": 75.5,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "foxcornlab/papercut-scanner",
+        "url": "https://github.com/foxcornlab/papercut-scanner",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-29",
+        "desc": "Detection-only PaperCut NG/MF triage for CVE-2026-160619, CVE-2026-160620 + 5 more exploited-chain flaws (fixed 26.0.8/25.0.15) and CVE-2026-94182. Per-CVE grading, no token requests."
+      }
+    ],
+    "first_seen": "2026-12-31T08:06:12+09:00",
+    "last_updated": "2026-12-31T08:06:12+09:00"
   }
 }
