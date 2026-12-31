@@ -96,7 +96,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-03T23:20:54.796Z",
-      "date_updated": "2026-12-30T22:33:30.963Z",
+      "date_updated": "2026-12-31T15:46:05.442Z",
       "vectors": [
         {
           "source": "cna",
@@ -152,7 +152,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-05T04:53:21+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-80325": {
     "cve_id": "CVE-2026-80325",
@@ -350,7 +350,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-07T18:51:33.669Z",
-      "date_updated": "2026-12-30T22:33:45.130Z",
+      "date_updated": "2026-12-31T15:46:18.933Z",
       "vectors": [
         {
           "source": "cna",
@@ -423,7 +423,7 @@
       }
     ],
     "first_seen": "2026-12-08T05:09:24+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-23871": {
     "cve_id": "CVE-2026-23871",
@@ -734,7 +734,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:59:34.908Z",
-      "date_updated": "2026-12-30T22:40:20.963Z",
+      "date_updated": "2026-12-31T15:52:55.632Z",
       "vectors": [
         {
           "source": "cna",
@@ -1909,7 +1909,7 @@
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-145717": {
     "cve_id": "CVE-2026-145717",
@@ -1992,24 +1992,32 @@
     "jvn_just_added": false,
     "pocs": [
       {
-        "name": "CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717",
-        "url": "https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717",
-        "stars": 4,
+        "name": "dinosn/CVE-2026-145717",
+        "url": "https://github.com/dinosn/CVE-2026-145717",
+        "stars": 5,
+        "forks": 2,
+        "created_at": "2026-12-17",
+        "desc": "CVE-2026-145717: unauthenticated Tcl eval injection in F5 BIG-IP APM VDI profile - injected Tcl runs in TMM. Authorised testing only."
+      },
+      {
+        "name": "GoubaLab/BIG-IP-F5-CVE-2026-145717",
+        "url": "https://github.com/GoubaLab/BIG-IP-F5-CVE-2026-145717",
+        "stars": 0,
         "forks": 2,
         "created_at": "2026-12-24",
         "desc": "CVE-2026-145717 full-chain exploit: unauthenticated BIG-IP APM VDI TMM Tcl injection to root reverse shell. Detailed analysis: https://captainai.xin"
       },
       {
-        "name": "dinosn/CVE-2026-145717",
-        "url": "https://github.com/dinosn/CVE-2026-145717",
-        "stars": 4,
-        "forks": 2,
-        "created_at": "2026-12-17",
-        "desc": "CVE-2026-145717: unauthenticated Tcl eval injection in F5 BIG-IP APM VDI profile - injected Tcl runs in TMM. Authorised testing only."
+        "name": "ashrafzaryouh/CVE-2026-145717",
+        "url": "https://github.com/ashrafzaryouh/CVE-2026-145717",
+        "stars": 0,
+        "forks": 1,
+        "created_at": "2026-12-27",
+        "desc": "CVE-2026-145717"
       }
     ],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-144435": {
     "cve_id": "CVE-2026-144435",
@@ -2082,7 +2090,7 @@
     "epss": 5.1,
     "epss_max": 5.1,
     "epss_up_diff": 0.0,
-    "percentile": 92.8,
+    "percentile": 92.9,
     "jvn": {
       "id": "JVNDB-2026-047267",
       "title": "F5 NetworksのF5 AI Guardrails等の複数製品におけるサーバサイドのリクエストフォージェリの脆弱性",
@@ -2092,7 +2100,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-10T14:55:38+09:00",
-    "last_updated": "2026-12-18T02:19:46+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-131530": {
     "cve_id": "CVE-2026-131530",
@@ -2845,7 +2853,7 @@
     "epss": 5.1,
     "epss_max": 5.1,
     "epss_up_diff": 0.0,
-    "percentile": 92.8,
+    "percentile": 92.9,
     "jvn": {
       "id": "JVNDB-2026-047570",
       "title": "Palo Alto NetworksのPAN-OS等の複数製品におけるデジタル署名の検証に関する脆弱性",
@@ -2864,7 +2872,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-105519": {
     "cve_id": "CVE-2026-105519",
@@ -2885,7 +2893,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-10T19:17:29.320Z",
-      "date_updated": "2026-12-30T22:33:17.984Z",
+      "date_updated": "2026-12-31T15:45:52.233Z",
       "vectors": [
         {
           "source": "cna",
@@ -3012,7 +3020,7 @@
       }
     ],
     "first_seen": "2026-12-11T08:28:19+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-140097": {
     "cve_id": "CVE-2026-140097",
@@ -4730,7 +4738,7 @@
     "epss": 1.63,
     "epss_max": 1.63,
     "epss_up_diff": 0.0,
-    "percentile": 77.7,
+    "percentile": 77.8,
     "jvn": {
       "id": "JVNDB-2026-048701",
       "title": "VeeamのVeeam Service Provider Consoleにおける代替パスまたはチャネルを使用した認証回避に関する脆弱性",
@@ -4749,7 +4757,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-25T17:03:06+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-41225": {
     "cve_id": "CVE-2026-41225",
@@ -5506,7 +5514,7 @@
     "epss": 1.6,
     "epss_max": 1.6,
     "epss_up_diff": 0.0,
-    "percentile": 77.3,
+    "percentile": 77.4,
     "jvn": {
       "id": "JVNDB-2025-026302",
       "title": "The ADOdb Community等の複数ベンダの製品におけるSQL インジェクションの脆弱性",
@@ -5525,7 +5533,7 @@
       }
     ],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2024-38474": {
     "cve_id": "CVE-2024-38474",
@@ -6406,7 +6414,7 @@
     "cve_details": {
       "assigner": "microsoft",
       "date_published": "2026-12-08T17:52:34.031Z",
-      "date_updated": "2026-12-30T22:33:16.578Z",
+      "date_updated": "2026-12-31T15:45:50.791Z",
       "vectors": [
         {
           "source": "cna",
@@ -6582,7 +6590,7 @@
       }
     ],
     "first_seen": "2026-12-17T10:35:15+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-151754": {
     "cve_id": "CVE-2026-151754",
@@ -7537,7 +7545,7 @@
     "epss": 1.74,
     "epss_max": 1.77,
     "epss_up_diff": 0.0,
-    "percentile": 79.1,
+    "percentile": 79.2,
     "jvn": {
       "id": "JVNDB-2026-049131",
       "title": "Mitel Networks CorporationのMiCollabにおけるリソースの安全ではないデフォルト値への初期化に関する脆弱性",
@@ -7547,7 +7555,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-19T08:52:07+09:00",
-    "last_updated": "2026-12-30T17:34:41+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-155112": {
     "cve_id": "CVE-2026-155112",
@@ -7687,7 +7695,7 @@
     "epss": 3.33,
     "epss_max": 3.33,
     "epss_up_diff": 0.0,
-    "percentile": 89.3,
+    "percentile": 89.4,
     "jvn": {
       "id": "JVNDB-2026-049359",
       "title": "ServiceNowにおけるクラスまたはコードを選択する外部から制御された入力の使用に関する脆弱性",
@@ -7696,6 +7704,14 @@
     },
     "jvn_just_added": false,
     "pocs": [
+      {
+        "name": "koalstingkdelaney-gif/ghostcorp-servicenow-mitigation",
+        "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-servicenow-mitigation",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-31",
+        "desc": "Free defensive remediation kit for CVE-2026-138442 (ServiceNow AI Platform): build verification, evidence, instance review checklist, upgrade + verify."
+      },
       {
         "name": "foxcornlab/servicenow-scanner",
         "url": "https://github.com/foxcornlab/servicenow-scanner",
@@ -7706,7 +7722,7 @@
       }
     ],
     "first_seen": "2026-12-23T06:00:27+09:00",
-    "last_updated": "2026-12-27T01:58:47+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-145459": {
     "cve_id": "CVE-2026-145459",
@@ -7879,7 +7895,7 @@
     "epss": 2.17,
     "epss_max": 2.17,
     "epss_up_diff": 0.0,
-    "percentile": 83.4,
+    "percentile": 83.5,
     "jvn": {
       "id": "JVNDB-2026-049699",
       "title": "クアンタムのCatDV ServerにおけるSQL インジェクションの脆弱性",
@@ -7889,7 +7905,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-24T09:45:07+09:00",
-    "last_updated": "2026-12-29T06:40:38+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-156441": {
     "cve_id": "CVE-2026-156441",
@@ -8255,13 +8271,34 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.7,
-    "epss_max": 2.7,
+    "epss": 7.39,
+    "epss_max": 7.39,
     "epss_up_diff": 0.0,
-    "percentile": 86.9,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 94.8,
+    "jvn": {
+      "id": "JVNDB-2026-049957",
+      "title": "SonicWALLのSMA6210 ファームウェア等の複数製品における代替パスまたはチャネルを使用した認証回避に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049957.html",
+      "desc": "ファームウェアバージョン12.4.xを実行しているSonicWall SMA 1000シリーズアプライアンスの管理コンソールREST APIには認証バイパスの脆弱性があります。管理インターフェースにアクセス可能なリモートの未認証攻撃者は、アプライアンスの設定を読み取ることができるほか、セキュリティに関連する設定を変更することも可能です。さらに、SSHが利用可能なアプライアンスでは、攻撃者が基盤となるオペレーティングシステムを制御する可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
+      {
+        "name": "foxcornlab/sonicwall-sma1000-scanner",
+        "url": "https://github.com/foxcornlab/sonicwall-sma1000-scanner",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-31",
+        "desc": "Detection-only triage for CVE-2026-152654 (SonicWall SMA 1000 management REST API auth bypass, CVSS 9.8, CISA KEV 2026-12-28 due 2026-12-31): grade 6210/7210/8200v firmware against the 12.4.3-04052 fix. No API calls, no login attempts."
+      },
+      {
+        "name": "koalstingkdelaney-gif/ghostcorp-sma1000-remediation",
+        "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-sma1000-remediation",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-31",
+        "desc": "Free public remediation kit for SonicWall SMA 1000 CVE-2026-152654: ordered runbook (close, copy, hunt, patch, verify), IoC hunt checklist, post-patch verification"
+      },
       {
         "name": "Keller-EC/NullConsole",
         "url": "https://github.com/Keller-EC/NullConsole",
@@ -8269,18 +8306,10 @@
         "forks": 0,
         "created_at": "2026-12-30",
         "desc": "CVE-2026-152654 SonicWall SMA 1000 management console REST API authentication bypass - Go PoC and reproducible Docker lab (vulnerable + patched). For authorized security testing only."
-      },
-      {
-        "name": "0x45dd/CVE-2026-152654",
-        "url": "https://github.com/0x45dd/CVE-2026-152654",
-        "stars": 0,
-        "forks": 0,
-        "created_at": "2026-12-19",
-        "desc": "CVE-2026-152654 - analysis and detection. The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentic"
       }
     ],
     "first_seen": "2026-12-29T06:40:38+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-139968": {
     "cve_id": "CVE-2026-139968",
@@ -8460,11 +8489,16 @@
     "epss_max": 1.6,
     "epss_up_diff": 0.0,
     "percentile": 77.3,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-050008",
+      "title": "Rocket SoftwareのRocket Terminal Emulator (RTE)における複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050008.html",
+      "desc": "Rocket Terminal Emulator Web Edition (RTE Web) と Rocket Web Deployment Manager (WDM) は、リモートの認証されていない攻撃者が、脆弱なシステムによってアクセス可能な任意のアドレスおよびポートにWebSocket TCP接続をプロキシすることを許可してしまいます。バージョン10.3.xでは、アドレスおよびポートは既存の接続プロファイルに制限されていますが、攻撃者は他の脆弱性を悪用してこれらのプロファイルを変更できる可能性があります。その結果、攻撃者は本来到達不能なネットワークやホストを列挙し、TCP接続を行うことが可能となります。この問題はバージョン10.3.1.5で修正されました。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-29T06:40:38+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-161211": {
     "cve_id": "CVE-2026-161211",
@@ -8559,8 +8593,13 @@
     "epss_max": 6.26,
     "epss_up_diff": 0.0,
     "percentile": 94.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-050007",
+      "title": "The Nu Html Checker (vnu)のThe Nu Html Checkerにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050007.html",
+      "desc": "Nu Html Checker（vnu）は、HTML、CSS、およびSVGドキュメントの適合性をチェックします。26.12.22以前のバージョンでは、nu.validator.servlet.Main、vnu.war、またはDockerイメージを使用したウェブサービスの展開において、schemaおよびpresetリクエストパラメータを通じて信頼されていないスキーマの位置を受け入れていました。チェッカーは参照されたスキーマを取得してコンパイルしていました。バンドルされたSaxon 9.1を用いたSchematronスキーマの処理時に、認証されていないリモートの攻撃者がチェッカーサービスアカウントの権限でコマンドを実行したり、そのアカウントが読み取り可能なローカルファイルを開示させる可能性がありました。nu.validator:validator Mavenアーティファクトは宣言されたSaxon-HE依存関係を通じてJava拡張によるコマンド実行をブロックしますが、ローカルファイルの開示に関しては影響を受けたままです。信頼できるオペレーターのみがスキーマを選択するスタンドアロンのコマンドライン使用では影響がありませんが、信頼されていないスキーマの位置をコマンドラインチェッカーやSimpleDocumentValidatorに渡すサービスは影響を受けます。この問題はバージョン26.12.22で修正されました。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "googlesky/CVE-2026-161211",
@@ -8572,7 +8611,7 @@
       }
     ],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-52728": {
     "cve_id": "CVE-2026-52728",
@@ -8659,11 +8698,16 @@
     "epss_max": 2.11,
     "epss_up_diff": 0.0,
     "percentile": 83.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "jvn": {
+      "id": "JVNDB-2026-050006",
+      "title": "GLPI-PROJECT.ORGのGenericObjectにおける複数の脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050006.html",
+      "desc": "GenericObjectは、ユーザーがカスタム資産タイプを定義および管理できるGLPI用のプラグインです。バージョン2.12.0から2.14.14までの間、GLPIのGenericObjectプラグインはカスタムオブジェクトタイプの名前を生成されるPHPロケールコードにデータとして安全に扱うことなく組み込んでいました。オブジェクトタイプの更新権限を持つ認証済みユーザーは、サーバー上で実行されるPHPコードをインジェクトすることが可能でした。このインジェクションは、カスタムタイプの名前が変更された後にロケールファイルが生成される際に発生します。バージョン2.14.15でこの問題は修正されました。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2020-15175": {
     "cve_id": "CVE-2020-15175",
@@ -8796,9 +8840,18 @@
     "percentile": null,
     "jvn": null,
     "jvn_just_added": false,
-    "pocs": [],
+    "pocs": [
+      {
+        "name": "koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation",
+        "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-31",
+        "desc": "Free public remediation kit for CAREL boss CVE-2026-149358 — predictable privileged credentials, boss mini hotfix trap, hunt checklist"
+      }
+    ],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-107105": {
     "cve_id": "CVE-2026-107105",
@@ -8819,7 +8872,7 @@
     "cve_details": {
       "assigner": "trellix",
       "date_published": "2026-12-14T19:31:07.098Z",
-      "date_updated": "2026-12-30T20:58:23.836Z",
+      "date_updated": "2026-12-31T04:55:49.676Z",
       "vectors": [
         {
           "source": "cna",
@@ -8861,15 +8914,20 @@
         "CAPEC-115": "CAPEC-115 Authentication Bypass"
       }
     },
-    "epss": 0.8,
-    "epss_max": 0.8,
+    "epss": 1.4,
+    "epss_max": 1.4,
     "epss_up_diff": 0.0,
-    "percentile": 58.4,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 74.2,
+    "jvn": {
+      "id": "JVNDB-2026-050153",
+      "title": "TrellixのEndpoint Security (HX) Serverにおける代替パスまたはチャネルを使用した認証回避に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050153.html",
+      "desc": "認証されていないリモート攻撃者がHX Console 10.0.5にアクセスできる場合、特別に細工されたデータをHXコンソールに送信することで、アプリケーション全体のすべての認可制御を回避する可能性があります。この回避により、制限なく任意のファイルをセキュリティコンテンツの更新ディレクトリにアップロードできるようになります。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-31T08:06:12+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-149566": {
     "cve_id": "CVE-2026-149566",
@@ -8890,7 +8948,7 @@
     "cve_details": {
       "assigner": "vmware",
       "date_published": "2026-12-17T16:55:06.198Z",
-      "date_updated": "2026-12-30T20:58:24.142Z",
+      "date_updated": "2026-12-31T04:55:48.357Z",
       "vectors": [
         {
           "source": "cna",
@@ -8933,15 +8991,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.26,
-    "epss_max": 1.26,
+    "epss": 2.21,
+    "epss_max": 2.21,
     "epss_up_diff": 0.0,
-    "percentile": 71.4,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 83.7,
+    "jvn": {
+      "id": "JVNDB-2026-050127",
+      "title": "VMwareのVMware Cloud Foundation等の複数製品におけるOS コマンドインジェクションの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050127.html",
+      "desc": "VMware vCenterには、sendmailワークフローに認証済みのコマンドインジェクションの脆弱性があります。vCenterへのネットワークアクセス権および管理者権限を持つ悪意のある攻撃者が、vCenter上で任意のコマンドを実行できる可能性があります。以下のバージョンで修正や影響があります。- VMware vCenter 9.1.x.x: 9.1.2.0100で修正済みです。- VMware vCenter 9.0.x.x: 影響があり、修正方法についてはアドバイザリを参照してください。- VMware vCenter 8.0: 8.0 U3nで修正済みです。- VMware Cloud Foundation (vCenter) 5.x: 影響があり、修正方法についてはアドバイザリを参照してください。- VMware Telco Cloud Platform (vCenter) 3.0: 影響があり、修正方法についてはアドバイザリを参照してください。- VMware Telco Cloud Platform (vCenter) 4.x: 影響があり、修正方法についてはアドバイザリを参照してください。- VMware Telco Cloud Platform (vCenter) 5.0.x: 影響があり、修正方法についてはアドバイザリを参照してください。- VMware Telco Cloud Platform (vCenter) 5.1.x: 影響があり、修正方法についてはアドバイザリを参照してください。- VMware Telco Cloud Platform (vCenter) 5.2: 影響があり、修正方法についてはアドバイザリを参照してください。- VMware Telco Cloud Infrastructure (vCenter) 3.0: 影響があり、修正方法についてはアドバイザリを参照してください。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-31T08:06:12+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-13403": {
     "cve_id": "CVE-2026-13403",
@@ -8962,7 +9025,7 @@
     "cve_details": {
       "assigner": "trellix",
       "date_published": "2026-12-14T19:30:02.692Z",
-      "date_updated": "2026-12-30T20:58:24.503Z",
+      "date_updated": "2026-12-31T04:55:50.492Z",
       "vectors": [
         {
           "source": "cna",
@@ -9004,15 +9067,20 @@
         "CAPEC-664": "CAPEC-664 Server Side Request Forgery"
       }
     },
-    "epss": 0.68,
-    "epss_max": 0.68,
+    "epss": 1.67,
+    "epss_max": 1.67,
     "epss_up_diff": 0.0,
-    "percentile": 54.0,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 78.3,
+    "jvn": {
+      "id": "JVNDB-2026-050152",
+      "title": "TrellixのEndpoint Security (HX) Serverにおけるサーバサイドのリクエストフォージェリの脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050152.html",
+      "desc": "認証されていないユーザーが Trellix HX Console 10.0.5 上で任意のコマンドを実行できます。これは、PDF生成エンドポイントが公開されており、任意のコードを含むクエリパラメータを提供することで認証なしにアクセスでき、サーバーサイドリクエストフォージェリを引き起こすためです。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-31T08:06:12+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-107101": {
     "cve_id": "CVE-2026-107101",
@@ -9033,7 +9101,7 @@
     "cve_details": {
       "assigner": "trellix",
       "date_published": "2026-12-14T19:34:50.574Z",
-      "date_updated": "2026-12-30T20:58:24.831Z",
+      "date_updated": "2026-12-31T04:55:51.134Z",
       "vectors": [
         {
           "source": "cna",
@@ -9075,15 +9143,20 @@
         "CAPEC-115": "CAPEC-115 Authentication Bypass"
       }
     },
-    "epss": 0.81,
-    "epss_max": 0.81,
+    "epss": 1.35,
+    "epss_max": 1.35,
     "epss_up_diff": 0.0,
-    "percentile": 58.7,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 73.2,
+    "jvn": {
+      "id": "JVNDB-2026-050154",
+      "title": "TrellixのEndpoint Security (HX) Serverにおけるスプーフィングによる認証回避に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050154.html",
+      "desc": "HXバージョン10.0.5には、ホストヘッダーインジェクションを介して認証をバイパスできる脆弱性が存在します。これにより、攻撃者が保護された情報を取得できる可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-31T08:06:12+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-94182": {
     "cve_id": "CVE-2026-94182",
@@ -9104,7 +9177,7 @@
     "cve_details": {
       "assigner": "PaperCut",
       "date_published": "2026-12-10T05:08:12.772Z",
-      "date_updated": "2026-12-30T20:58:25.140Z",
+      "date_updated": "2026-12-31T04:55:47.371Z",
       "vectors": [
         {
           "source": "cna",
@@ -9144,12 +9217,17 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.76,
-    "epss_max": 0.76,
+    "epss": 1.69,
+    "epss_max": 1.69,
     "epss_up_diff": 0.0,
-    "percentile": 57.1,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 78.6,
+    "jvn": {
+      "id": "JVNDB-2026-050118",
+      "title": "PaperCut Software International PtyのPaperCut MF等の複数製品における弱い認証に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050118.html",
+      "desc": "PaperCut NG/MFのXML-RPCシステムには認証が脆弱な脆弱性が存在します。特定の状況下で攻撃者が有効なトークンを取得でき、そのトークンを使用して制限された機能を悪用する可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
       {
         "name": "safebyte-sbc/papercut-cve-2026-94182",
@@ -9169,7 +9247,7 @@
       }
     ],
     "first_seen": "2026-12-31T08:06:12+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-160616": {
     "cve_id": "CVE-2026-160616",
@@ -9190,7 +9268,7 @@
     "cve_details": {
       "assigner": "PaperCut",
       "date_published": "2026-12-28T23:24:06.325Z",
-      "date_updated": "2026-12-30T20:58:25.474Z",
+      "date_updated": "2026-12-31T04:55:51.765Z",
       "vectors": [
         {
           "source": "cna",
@@ -9230,15 +9308,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.54,
-    "epss_max": 0.54,
+    "epss": 0.98,
+    "epss_max": 0.98,
     "epss_up_diff": 0.0,
-    "percentile": 46.7,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 64.3,
+    "jvn": {
+      "id": "JVNDB-2026-050126",
+      "title": "PaperCut Software International PtyのPaperCut MF等の複数製品におけるアクセス制御の不十分な粒度に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050126.html",
+      "desc": "PaperCut MF/NG の外部 API はすべての権限チェックを強制していません。このため、認証済みで特権を持たない攻撃者が API へのネットワークアクセスを利用して、制限された設定や統合設定を変更したり、セキュリティコントロールを削除したりすることが可能になります。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-31T08:06:12+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-160618": {
     "cve_id": "CVE-2026-160618",
@@ -9259,7 +9342,7 @@
     "cve_details": {
       "assigner": "PaperCut",
       "date_published": "2026-12-28T23:30:52.276Z",
-      "date_updated": "2026-12-30T20:58:25.793Z",
+      "date_updated": "2026-12-31T04:55:52.729Z",
       "vectors": [
         {
           "source": "cna",
@@ -9299,15 +9382,20 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 0.61,
-    "epss_max": 0.61,
+    "epss": 1.02,
+    "epss_max": 1.02,
     "epss_up_diff": 0.0,
-    "percentile": 50.8,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 65.5,
+    "jvn": {
+      "id": "JVNDB-2026-050125",
+      "title": "PaperCut Software International PtyのPaperCut MF等の複数製品におけるファイル名やパス名の外部制御に関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050125.html",
+      "desc": "PaperCut MFは、外部APIを通じて送信されたスキャンジョブに指定された宛先フォルダを十分に検証していません。スキャン先フォルダのアクションが設定されているサーバーにおいて、特権アクセスとAPIへのネットワークアクセスを持つ攻撃者が、アプリケーションサーバーアカウントで書き込み可能な任意のフォルダに攻撃者が制御する内容のファイルを書き込むことが可能です。"
+    },
+    "jvn_just_added": true,
     "pocs": [],
     "first_seen": "2026-12-31T08:06:12+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
   },
   "CVE-2026-160619": {
     "cve_id": "CVE-2026-160619",
@@ -9328,7 +9416,7 @@
     "cve_details": {
       "assigner": "PaperCut",
       "date_published": "2026-12-28T23:17:01.480Z",
-      "date_updated": "2026-12-30T20:58:26.113Z",
+      "date_updated": "2026-12-31T04:55:49.003Z",
       "vectors": [
         {
           "source": "cna",
@@ -9368,13 +9456,26 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 1.48,
-    "epss_max": 1.48,
+    "epss": 3.89,
+    "epss_max": 3.89,
     "epss_up_diff": 0.0,
-    "percentile": 75.5,
-    "jvn": null,
-    "jvn_just_added": false,
+    "percentile": 90.9,
+    "jvn": {
+      "id": "JVNDB-2026-050124",
+      "title": "PaperCut Software International PtyのPaperCut MF等の複数製品における信頼できないデータのデシリアライゼーションに関する脆弱性",
+      "link": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050124.html",
+      "desc": "特定の状況下で、PaperCut MFデバイスの統合機能が信頼されていないデータを逆シリアライズします。これにより、ネットワークアクセス権を持ち、かつ機密性の高い場所に細工されたファイルを書き込むことができる認証されていない攻撃者が、アプリケーションサーバーの権限で任意のコードを実行する可能性があります。"
+    },
+    "jvn_just_added": true,
     "pocs": [
+      {
+        "name": "koalstingkdelaney-gif/ghostcorp-papercut-mitigation",
+        "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-papercut-mitigation",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-31",
+        "desc": "Free defensive remediation kit for the PaperCut NG/MF December 2026 chain (CVE-2026-160619/160620): containment, evidence, hunt checklist, patch + verify."
+      },
       {
         "name": "foxcornlab/papercut-scanner",
         "url": "https://github.com/foxcornlab/papercut-scanner",
@@ -9385,6 +9486,123 @@
       }
     ],
     "first_seen": "2026-12-31T08:06:12+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-01T03:58:40+09:00"
+  },
+  "CVE-2026-160777": {
+    "cve_id": "CVE-2026-160777",
+    "vendor": "Halo Service Solutions",
+    "product": "HaloPSA",
+    "vulnerability_name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "date_added": "2026-12-31",
+    "due_date": "2027-01-03",
+    "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "notes": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306 ; https://www.usehalo.com/checking-for-a-halo2shell-exploit ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+    "cvss_score": 9.8,
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "ransomware": "Unknown",
+    "cwes": [
+      "CWE-288"
+    ],
+    "cve_details": {
+      "assigner": "VulnCheck",
+      "date_published": "2026-12-28T21:24:52.319Z",
+      "date_updated": "2026-12-31T17:37:18.532Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "score": 9.3
+        },
+        {
+          "source": "cna",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "score": 9.8
+        }
+      ],
+      "affected": [
+        "Halo Service Solutions HaloPSA (`0 〜 < 2.250.115, 2.251.0 〜 < 2.264.9`)"
+      ],
+      "cpes": [],
+      "ssvc": {
+        "Exploitation": "active",
+        "Automatable": "yes",
+        "Technical Impact": "total"
+      },
+      "cwes_map": {
+        "CWE-288": "Authentication Bypass Using an Alternate Path or Channel"
+      },
+      "references": [
+        {
+          "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell",
+          "tags": [
+            "exploit"
+          ]
+        },
+        {
+          "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://blog.previdian.com/halo2shell-halopsa/",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-unauthenticated-authentication-bypass-via-slack-import-in-api-tickets",
+          "tags": [
+            "third-party-advisory"
+          ]
+        },
+        {
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777",
+          "tags": [
+            "government-resource"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets."
+      },
+      "exploits": [],
+      "workarounds": [],
+      "solutions": [],
+      "capec": {}
+    },
+    "epss": 1.45,
+    "epss_max": 1.45,
+    "epss_up_diff": 0.0,
+    "percentile": 74.9,
+    "jvn": null,
+    "jvn_just_added": false,
+    "pocs": [
+      {
+        "name": "koalstingkdelaney-gif/ghostcorp-halopsa-mitigation",
+        "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-31",
+        "desc": "Free defensive remediation kit for Halo2Shell (CVE-2026-160777/160778, self-hosted HaloPSA): containment, evidence, hunt checklist, patch + verify."
+      },
+      {
+        "name": "foxcornlab/halopsa-scanner",
+        "url": "https://github.com/foxcornlab/halopsa-scanner",
+        "stars": 0,
+        "forks": 0,
+        "created_at": "2026-12-30",
+        "desc": "Detection-only triage for HaloPSA Halo2Shell: CVE-2026-160777 (9.8 auth bypass, exploited) and CVE-2026-160778, per-CVE per-channel grading (stable 2.250.115 / beta 2.264.9) plus IIS log sequence hunt. Never sends a ticket."
+      }
+    ],
+    "first_seen": "2027-01-01T03:58:40+09:00",
+    "last_updated": "2027-01-01T03:58:40+09:00"
   }
 }
