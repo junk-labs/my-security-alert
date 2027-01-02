@@ -8829,26 +8829,61 @@
     "desc": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
     "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
     "notes": "https://cmslr.carel.com/documents/d/global/202673_security_advisory ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
-    "cvss_score": "N/A",
-    "cvss_vector": "N/A",
+    "cvss_score": 9.3,
+    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y",
     "ransomware": "Unknown",
     "cwes": [
       "CWE-1391"
     ],
     "cve_details": {
-      "assigner": "",
-      "date_published": "",
-      "date_updated": "",
-      "vectors": [],
-      "affected": [],
-      "cpes": [],
+      "assigner": "ENISA",
+      "date_published": "2027-01-01T11:31:05.100Z",
+      "date_updated": "2027-01-01T11:31:05.100Z",
+      "vectors": [
+        {
+          "source": "cna",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y",
+          "score": 9.3
+        }
+      ],
+      "affected": [
+        "CAREL Industries S.p.A. boss (`0 〜 < 1.15.0`)",
+        "CAREL Industries S.p.A. boss one (`0 〜 < 1.15.0`)",
+        "CAREL Industries S.p.A. boss micro (`0 〜 < 1.15.0`)",
+        "CAREL Industries S.p.A. boss mini (`0 〜 < 1.15.0 hotfix 20260501`)"
+      ],
+      "cpes": [
+        "`cpe:2.3:o:carel:boss_mini_firmware:*:*:*:*:*:*:*:*`"
+      ],
       "ssvc": null,
-      "cwes_map": {},
-      "references": [],
-      "cve_desc": {},
+      "cwes_map": {
+        "CWE-1391": "Use of Weak Credentials"
+      },
+      "references": [
+        {
+          "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+          "tags": [
+            "vendor-advisory"
+          ]
+        },
+        {
+          "url": "https://www.acn.gov.it/portale/w/d5a7aad7-c573-6919-99c8-f0c7fd2c4812",
+          "tags": [
+            "government-resource",
+            "third-party-advisory"
+          ]
+        }
+      ],
+      "cve_desc": {
+        "en": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026."
+      },
       "exploits": [],
-      "workarounds": [],
-      "solutions": [],
+      "workarounds": [
+        "Do not expose the device to the Internet; allow remote access only through a VPN and restrict the web management interface to authorised addresses, as described in the CAREL Security Hardening Guide."
+      ],
+      "solutions": [
+        "Install Service Pack 1.15.0 (boss, boss one, boss micro; released on 10 April 2026) or Service Pack 1.15.0 hotfix 20260501 (boss mini; released on 26 May 2026), or a later release containing the fix, available through CAREL official channels."
+      ],
       "capec": {}
     },
     "epss": null,
@@ -8868,7 +8903,7 @@
       }
     ],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2027-01-01T03:58:40+09:00"
+    "last_updated": "2027-01-02T10:35:39+09:00"
   },
   "CVE-2026-107105": {
     "cve_id": "CVE-2026-107105",
@@ -9597,7 +9632,7 @@
     },
     "epss": 8.55,
     "epss_max": 8.55,
-    "epss_up_diff": 7.1,
+    "epss_up_diff": 0.0,
     "percentile": 95.4,
     "jvn": null,
     "jvn_just_added": false,
