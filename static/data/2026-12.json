@@ -3615,7 +3615,7 @@
     "epss": 2.8,
     "epss_max": 2.8,
     "epss_up_diff": 0.0,
-    "percentile": 87.3,
+    "percentile": 87.4,
     "jvn": {
       "id": "JVNDB-2022-011250",
       "title": "複数の Apple 製品における境界外書き込みに関する脆弱性",
@@ -3625,7 +3625,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-24T03:10:58+09:00"
+    "last_updated": "2027-01-03T02:31:35+09:00"
   },
   "CVE-2024-3157": {
     "cve_id": "CVE-2024-3157",
@@ -4658,7 +4658,7 @@
     "epss": 1.44,
     "epss_max": 1.44,
     "epss_up_diff": 0.0,
-    "percentile": 74.9,
+    "percentile": 75.0,
     "jvn": {
       "id": "JVNDB-2026-048702",
       "title": "VeeamのVeeam Service Provider Consoleにおけるパストラバーサルの脆弱性",
@@ -4668,7 +4668,7 @@
     "jvn_just_added": false,
     "pocs": [],
     "first_seen": "2026-12-17T05:25:04+09:00",
-    "last_updated": "2026-12-30T04:03:39+09:00"
+    "last_updated": "2027-01-03T02:31:35+09:00"
   },
   "CVE-2026-58073": {
     "cve_id": "CVE-2026-58073",
@@ -7692,10 +7692,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 3.33,
-    "epss_max": 3.33,
-    "epss_up_diff": 0.0,
-    "percentile": 89.4,
+    "epss": 8.34,
+    "epss_max": 8.34,
+    "epss_up_diff": 5.01,
+    "percentile": 95.3,
     "jvn": {
       "id": "JVNDB-2026-049359",
       "title": "ServiceNowにおけるクラスまたはコードを選択する外部から制御された入力の使用に関する脆弱性",
@@ -7722,7 +7722,7 @@
       }
     ],
     "first_seen": "2026-12-23T06:00:27+09:00",
-    "last_updated": "2027-01-01T03:58:40+09:00"
+    "last_updated": "2027-01-03T02:31:35+09:00"
   },
   "CVE-2026-145459": {
     "cve_id": "CVE-2026-145459",
@@ -8597,10 +8597,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 6.26,
-    "epss_max": 6.26,
+    "epss": 6.49,
+    "epss_max": 6.49,
     "epss_up_diff": 0.0,
-    "percentile": 94.0,
+    "percentile": 94.2,
     "jvn": {
       "id": "JVNDB-2026-050007",
       "title": "The Nu Html Checker (vnu)のThe Nu Html Checkerにおける複数の脆弱性",
@@ -8619,7 +8619,7 @@
       }
     ],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2027-01-01T03:58:40+09:00"
+    "last_updated": "2027-01-03T02:31:35+09:00"
   },
   "CVE-2026-52728": {
     "cve_id": "CVE-2026-52728",
@@ -8702,10 +8702,10 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 2.11,
-    "epss_max": 2.11,
+    "epss": 2.4,
+    "epss_max": 2.4,
     "epss_up_diff": 0.0,
-    "percentile": 83.0,
+    "percentile": 85.1,
     "jvn": {
       "id": "JVNDB-2026-050006",
       "title": "GLPI-PROJECT.ORGのGenericObjectにおける複数の脆弱性",
@@ -8724,7 +8724,7 @@
       }
     ],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2027-01-01T17:53:14+09:00"
+    "last_updated": "2027-01-03T02:31:35+09:00"
   },
   "CVE-2020-15175": {
     "cve_id": "CVE-2020-15175",
@@ -8795,8 +8795,8 @@
       "solutions": [],
       "capec": {}
     },
-    "epss": 69.75,
-    "epss_max": 69.86,
+    "epss": 70.53,
+    "epss_max": 70.53,
     "epss_up_diff": 0.0,
     "percentile": 99.4,
     "jvn": {
@@ -8817,7 +8817,7 @@
       }
     ],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2026-12-31T08:06:12+09:00"
+    "last_updated": "2027-01-03T02:31:35+09:00"
   },
   "CVE-2026-149358": {
     "cve_id": "CVE-2026-149358",
@@ -8886,10 +8886,10 @@
       ],
       "capec": {}
     },
-    "epss": null,
-    "epss_max": null,
+    "epss": 2.27,
+    "epss_max": 2.27,
     "epss_up_diff": 0.0,
-    "percentile": null,
+    "percentile": 84.1,
     "jvn": null,
     "jvn_just_added": false,
     "pocs": [
@@ -8903,7 +8903,7 @@
       }
     ],
     "first_seen": "2026-12-30T04:03:39+09:00",
-    "last_updated": "2027-01-02T10:35:39+09:00"
+    "last_updated": "2027-01-03T02:31:35+09:00"
   },
   "CVE-2026-107105": {
     "cve_id": "CVE-2026-107105",
